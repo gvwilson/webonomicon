@@ -16,7 +16,6 @@
 | Web framework | FastAPI |
 | Database | SQLite |
 | SQL query builder | PyPika |
-| Database execution | Python sqlite3 |
 | HTML generation | htpy |
 | Server-driven interactions | HTMX |
 | Browser interactions | Alpine.js |
@@ -25,6 +24,21 @@
 | Version control | Git |
 
 No Django, PostgreSQL, SQLAlchemy, Jinja2, Tailwind CSS, React, Vue or mandatory Docker infrastructure.
+
+## The learner
+
+- Harper, 28, has a master's degree in animal physiology
+  and now works for a mid-sized veterinary pharmaceutical company.
+- She learned a bit of Unix shell and R in an undergraduate biostatistics course,
+  then picked up Python in grad school.
+  She spends several hours a week analyzing data with Polars
+  and visualizing it with Altair,
+  and is comfortable with basic Git commands.
+- Harper recently became responsible for maintaining a small dashboard application.
+  She believes a better understanding of how web applications work in general
+  will help her debug and extend it.
+- Harper has tried doing asynchronous online courses a couple of times,
+  but strongly prefers learning in real time with other people.
 
 ## Part 1: How to use this curriculum
 
@@ -51,7 +65,7 @@ The AI should not immediately start writing code.
 
 If the topic is HTML, the AI might explain:
 
-> "HTML is the language used to describe the contents of a webpage. Think of it as the structure of a house. HTML defines the walls, doors and rooms, while CSS determines the colours and decoration."
+> HTML is the language used to describe the contents of a webpage. Think of it as the structure of a house. HTML defines the walls, doors and rooms, while CSS determines the colours and decoration.
 
 It should then show a small example and explain each part.
 
@@ -74,7 +88,7 @@ The AI should act as a practical development guide.
 
 If the topic is HTML, the AI might say:
 
-> "Create a file called index.html. Add a basic HTML document containing a heading, paragraph and button. Save the file and open it in your browser."
+> Create a file called index.html. Add a basic HTML document containing a heading, paragraph and button. Save the file and open it in your browser.
 
 It should then provide the complete code and explain each line.
 
@@ -93,7 +107,7 @@ The AI should act as a testing coach.
 
 **Example of a good answer:**
 
-> "If the page displays the heading, paragraph and button in your browser, the HTML is working. If the browser displays raw code, check that the file has an .html extension rather than .txt."
+> If the page displays the heading, paragraph and button in your browser, the HTML is working. If the browser displays raw code, check that the file has an .html extension rather than .txt.
 
 ### Rules for the AI throughout the curriculum
 
@@ -2821,7 +2835,7 @@ We deliberately avoid PostgreSQL because a separate database server introduces i
 
 SQLite is suitable for learning and many small applications. Its write-concurrency and hosting-storage limitations must be considered when deploying.
 
-### PyPika and sqlite3
+### PyPika
 
 PyPika constructs SQL queries.
 
@@ -2867,7 +2881,6 @@ The project should remain simple.
 
 ```text
 project/
-│
 ├── app/
 │   ├── main.py
 │   ├── config.py
@@ -2875,22 +2888,17 @@ project/
 │   ├── queries.py
 │   ├── components.py
 │   ├── pages.py
-│   │
 │   ├── routes/
 │   │   ├── auth.py
 │   │   ├── users.py
 │   │   └── dashboard.py
-│   │
 │   └── static/
 │       ├── css/
 │       ├── js/
 │       └── images/
-│
 ├── database/
 │   └── app.db
-│
 ├── tests/
-│
 ├── .env.example
 ├── .gitignore
 ├── requirements.txt
@@ -2944,15 +2952,3 @@ Use these instructions alongside every one of the 300 prompts.
 - The next section to complete.
 
 This progress record should be retained in the project documentation so that a new AI conversation can continue the learning journey without losing context.
-
-## Final philosophy
-
-This curriculum is designed around a simple progression:
-
-**Understand → Build → Test → Understand → Build → Test.**
-
-The learner should never be asked to build something they do not yet understand, and should never be asked to move on without knowing whether the previous step works.
-
-The objective is not merely to get AI to generate 100 features.
-
-The objective is to help a beginner gradually become someone who understands the application they have built, can explain how it works, can identify problems and can confidently make changes.
