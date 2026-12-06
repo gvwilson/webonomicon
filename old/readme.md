@@ -1,0 +1,86 @@
+<p class="subtitle">An Introduction to Web Programming for the Cautious and Weary</p>
+
+This tutorial is a short introduction to web programming using modern tools and practices
+for data scientists who are comfortable using Python
+but have never built interactive websites before.
+All of the material is available under open licenses,
+and contributions through our GitHub repository are welcome.
+All contributors are required to respect our Code of Conduct.
+
+## Learner Persona
+
+-   Harper, 28, has a master's degree in animal physiology
+    and now works for a mid-sized veterinary pharmaceutical company.
+-   She learned a bit of R in an undergraduate biostatistics course,
+    then picked up Python in grad school.
+    She spends several hours a week analyzing data with Pandas
+    and visualizing it with Plotly Express,
+    and is comfortable with basic Git commands.
+-   Harper recently became responsible for maintaining a dashboard application built with Dash.
+    She believes a better understanding of how web applications work in general
+    will help her debug and extend it.
+-   Harper has tried doing asynchronous online courses a couple of times,
+    but strongly prefers learning in real time with other people.
+
+<div class="row" markdown="1">
+<div class="col-6" markdown="1">
+
+## Lessons
+
+<div id="lessons" markdown="1">
+
+1.  [Introduction](@/01_intro/)
+1.  [HTML and CSS](@/02_htmlcss/)
+1.  [An Hour of JavaScript](@/03_js/)
+1.  [JavaScript in the Browser](@/04_browser/)
+1.  [HTTP](@/05_http/)
+1.  [A Server](@/06_server/)
+1.  [Using a Database](@/07_db/)
+1.  [Testing the Server](@/08_test/)
+1.  [Serving HTML](@/09_view/)
+1.  [Using Forms](@/10_forms/)
+1.  [Using HTMX](@/11_htmx/)
+1.  [Database Migration](@/12_migrate/)
+1.  [Authentication](@/13_auth/)
+1.  [Testing in the Browser](@/14_automate/)
+1.  [Encryption](@/15_crypt/)
+1.  [Uploading Files](@/16_upload/)
+1.  [Logging and Auditing](@/17_log/)
+1.  [Permissions](@/18_perm/)
+1.  [Accessibility](@/19_access/)
+1.  [A Graphical User Interface](@/20_gui/)
+1.  [Dynamic Graphics](@/21_graphics/)
+1.  [Internationalization](@/22_intl/)
+1.  [Sessions](@/23_sessions/)
+1.  [Caching](@/24_cache/)
+
+</div>
+
+</div>
+<div class="col-6" markdown="1">
+
+##  Appendices
+
+<div id="appendices" markdown="1">
+
+1.  [Designing a Workflow](@/98_workflow/)
+1.  [Certificates](@/99_cert/)
+1.  [License](@/license/)
+1.  [Code of Conduct](@/conduct/)
+1.  [Contributing](@/contributing/)
+1.  [Bibliography](@/bibliography/)
+1.  [Glossary](@/glossary/)
+
+</div>
+</div>
+</div>
+
+<p class="center">
+  <em>
+    start where you are
+    &middot;
+    use what you have
+    &middot;
+    help who you can
+  </em>
+</p>

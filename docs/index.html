@@ -1,157 +1,3320 @@
 <!DOCTYPE html>
-
-<html lang="en">
+<html xmlns="http://www.w3.org/1999/xhtml">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>The Webonomicon</title>
-<meta content="The Webonomicon" name="description"/>
-<link href="./_static/favicon.ico" rel="icon" type="image/x-icon"/>
-<link href="./_static/pygments.css" rel="stylesheet" type="text/css"/>
-<link href="./_static/chota.css" rel="stylesheet" type="text/css"/>
-<link href="./_static/mccole.css" rel="stylesheet" type="text/css"/>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>README</title>
+  <link rel="stylesheet" href="https://unpkg.com/chota@latest">
+  <style>
+    body {
+	margin: 2rem;
+	width: 70rem;
+    }
+    table {
+	width: auto !important;
+    }
+  </style>
 </head>
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<nav aria-label="Site navigation" class="nav">
-<div class="nav-left">
-<a class="brand" href="./">The Webonomicon</a>
-<div class="dropdown">
-<button aria-controls="nav-lessons" aria-haspopup="true">Lessons</button>
-<ul class="dropdown-content" id="nav-lessons">
-<li><a href="./01_intro/">Introduction</a></li>
-<li><a href="./02_htmlcss/">HTML and CSS</a></li>
-<li><a href="./03_js/">An Hour of JavaScript</a></li>
-<li><a href="./04_browser/">JavaScript in the Browser</a></li>
-<li><a href="./05_http/">HTTP</a></li>
-<li><a href="./06_server/">A Server</a></li>
-<li><a href="./07_db/">Using a Database</a></li>
-<li><a href="./08_test/">Testing the Server</a></li>
-<li><a href="./09_view/">Serving HTML</a></li>
-<li><a href="./10_forms/">Using Forms</a></li>
-<li><a href="./11_htmx/">Using HTMX</a></li>
-<li><a href="./12_migrate/">Database Migration</a></li>
-<li><a href="./13_auth/">Authentication</a></li>
-<li><a href="./14_automate/">Testing in the Browser</a></li>
-<li><a href="./15_crypt/">Encryption</a></li>
-<li><a href="./16_upload/">Uploading Files</a></li>
-<li><a href="./17_log/">Logging and Auditing</a></li>
-<li><a href="./18_perm/">Permissions</a></li>
-<li><a href="./19_access/">Accessibility</a></li>
-<li><a href="./20_gui/">A Graphical User Interface</a></li>
-<li><a href="./21_graphics/">Dynamic Graphics</a></li>
-<li><a href="./22_intl/">Internationalization</a></li>
-<li><a href="./23_sessions/">Sessions</a></li>
-<li><a href="./24_cache/">Caching</a></li>
-</ul>
-</div>
-<div class="dropdown">
-<button aria-controls="nav-appendices" aria-haspopup="true">Appendices</button>
-<ul class="dropdown-content" id="nav-appendices">
-<li><a href="./98_workflow/">Designing a Workflow</a></li>
-<li><a href="./99_cert/">Certificates</a></li>
-<li><a href="./license/">License</a></li>
-<li><a href="./conduct/">Code of Conduct</a></li>
-<li><a href="./contributing/">Contributing</a></li>
-<li><a href="./bibliography/">Bibliography</a></li>
-<li><a href="./glossary/">Glossary</a></li>
-</ul>
-</div>
-</div>
-</nav>
-<main id="main-content">
-<h1>The Webonomicon</h1>
-<p class="subtitle">An Introduction to Web Programming for the Cautious and Weary</p>
-<p>This tutorial is a short introduction to web programming using modern tools and practices
-for data scientists who are comfortable using Python
-but have never built interactive websites before.
-All of the material is available under open licenses,
-and contributions through our GitHub repository are welcome.
-All contributors are required to respect our Code of Conduct.</p>
-<h2>Learner Persona</h2>
+<h1 id="the-webonomicon">The Webonomicon</h1>
+<p><strong>Project:</strong> Build a complete, maintainable Python web
+application.</p>
+<p><strong>Learner:</strong> A beginner who wants to use AI to learn and
+build software without first becoming an experienced programmer.</p>
+<p><strong>Development approach:</strong> Learn a concept, build
+something using it, and verify that it works before moving on.</p>
+<h2 id="the-technology-stack">The technology stack</h2>
+<table>
+<thead>
+<tr>
+<th>Purpose</th>
+<th>Technology</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Programming language</td>
+<td><a href="https://www.python.org/">Python</a></td>
+</tr>
+<tr>
+<td>Web framework</td>
+<td><a href="https://fastapi.tiangolo.com/">FastAPI</a></td>
+</tr>
+<tr>
+<td>Database</td>
+<td><a href="https://sqlite.org/">SQLite</a></td>
+</tr>
+<tr>
+<td>SQL query builder</td>
+<td><a href="https://pypika.readthedocs.io/">PyPika</a></td>
+</tr>
+<tr>
+<td>HTML generation</td>
+<td><a href="https://htpy.dev/">htpy</a></td>
+</tr>
+<tr>
+<td>Server-driven interactions</td>
+<td><a href="https://htmx.org/">HTMX</a></td>
+</tr>
+<tr>
+<td>Browser interactions</td>
+<td><a href="https://alpinejs.dev/">Alpine.js</a></td>
+</tr>
+<tr>
+<td>CSS framework</td>
+<td><a href="https://jenil.github.io/chota/">Chota</a></td>
+</tr>
+<tr>
+<td>Automated testing</td>
+<td><a href="https://docs.pytest.org/en/stable/">pytest</a></td>
+</tr>
+<tr>
+<td>Browser automation</td>
+<td><a href="https://playwright.dev/python/">Playwright</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-learner">The learner</h2>
 <ul>
-<li>Harper, 28, has a master's degree in animal physiology
-    and now works for a mid-sized veterinary pharmaceutical company.</li>
-<li>She learned a bit of R in an undergraduate biostatistics course,
-    then picked up Python in grad school.
-    She spends several hours a week analyzing data with Pandas
-    and visualizing it with Plotly Express,
-    and is comfortable with basic Git commands.</li>
-<li>Harper recently became responsible for maintaining a dashboard application built with Dash.
-    She believes a better understanding of how web applications work in general
-    will help her debug and extend it.</li>
-<li>Harper has tried doing asynchronous online courses a couple of times,
-    but strongly prefers learning in real time with other people.</li>
+<li>Harper, 28, has a master’s degree in animal physiology and now works
+for a mid-sized veterinary pharmaceutical company.</li>
+<li>She learned a bit of Unix shell and R in an undergraduate
+biostatistics course, then picked up Python in grad school. She spends
+several hours a week analyzing data with Polars and visualizing it with
+Altair, and is comfortable with basic Git commands.</li>
+<li>Harper recently became responsible for maintaining a small dashboard
+application. She believes a better understanding of how web applications
+work in general will help her debug and extend it.</li>
+<li>Harper has tried doing asynchronous online courses a couple of
+times, but strongly prefers learning in real time with other
+people.</li>
 </ul>
-<div class="row">
-<div class="col-6">
-<h2>Lessons</h2>
-<div id="lessons">
-<ol>
-<li><a href="./01_intro/">Introduction</a></li>
-<li><a href="./02_htmlcss/">HTML and CSS</a></li>
-<li><a href="./03_js/">An Hour of JavaScript</a></li>
-<li><a href="./04_browser/">JavaScript in the Browser</a></li>
-<li><a href="./05_http/">HTTP</a></li>
-<li><a href="./06_server/">A Server</a></li>
-<li><a href="./07_db/">Using a Database</a></li>
-<li><a href="./08_test/">Testing the Server</a></li>
-<li><a href="./09_view/">Serving HTML</a></li>
-<li><a href="./10_forms/">Using Forms</a></li>
-<li><a href="./11_htmx/">Using HTMX</a></li>
-<li><a href="./12_migrate/">Database Migration</a></li>
-<li><a href="./13_auth/">Authentication</a></li>
-<li><a href="./14_automate/">Testing in the Browser</a></li>
-<li><a href="./15_crypt/">Encryption</a></li>
-<li><a href="./16_upload/">Uploading Files</a></li>
-<li><a href="./17_log/">Logging and Auditing</a></li>
-<li><a href="./18_perm/">Permissions</a></li>
-<li><a href="./19_access/">Accessibility</a></li>
-<li><a href="./20_gui/">A Graphical User Interface</a></li>
-<li><a href="./21_graphics/">Dynamic Graphics</a></li>
-<li><a href="./22_intl/">Internationalization</a></li>
-<li><a href="./23_sessions/">Sessions</a></li>
-<li><a href="./24_cache/">Caching</a></li>
-</ol>
-</div>
-</div>
-<div class="col-6">
-<h2>Appendices</h2>
-<div id="appendices">
-<ol>
-<li><a href="./98_workflow/">Designing a Workflow</a></li>
-<li><a href="./99_cert/">Certificates</a></li>
-<li><a href="./license/">License</a></li>
-<li><a href="./conduct/">Code of Conduct</a></li>
-<li><a href="./contributing/">Contributing</a></li>
-<li><a href="./bibliography/">Bibliography</a></li>
-<li><a href="./glossary/">Glossary</a></li>
-</ol>
-</div>
-</div>
-</div>
-<p class="center">
-<em>
-    start where you are
-    ·
-    use what you have
-    ·
-    help who you can
-  </em>
-</p>
-</main>
-<footer aria-label="Page navigation">
-<div class="row">
-<div class="col-3 left">
-</div>
-<div class="col-6 center">
-<a href="./">The Webonomicon</a>
-	  ©
-	  <a href="./#acknowledgments">the authors</a>
-</div>
-<div class="col-3 right">
-</div>
-</div>
-</footer>
+<h2 id="part-1-how-to-use-this-curriculum">Part 1: How to use this
+curriculum</h2>
+<h3 id="the-three-prompt-learning-method">The three-prompt learning
+method</h3>
+<p>Every section contains three prompts. They must be completed in
+order.</p>
+<h4 id="prompt-a-what-is-the-next-concept-i-need-to-understand">Prompt
+A: What is the next concept I need to understand?</h4>
+<p>The AI should act as a teacher.</p>
+<p><strong>It should:</strong></p>
+<ul>
+<li>Introduce the next concept.</li>
+<li>Explain why the concept matters.</li>
+<li>Explain unfamiliar terminology.</li>
+<li>Use everyday examples and analogies.</li>
+<li>Explain how the concept relates to what we have already
+learned.</li>
+<li>Avoid introducing technologies or concepts that belong to later
+sections.</li>
+</ul>
+<p>The AI should not immediately start writing code.</p>
+<p><strong>Example of a good answer:</strong></p>
+<p>If the topic is HTML, the AI might explain:</p>
+<blockquote>
+<p>HTML is the language used to describe the contents of a webpage.
+Think of it as the structure of a house. HTML defines the walls, doors
+and rooms, while CSS determines the colours and decoration.</p>
+</blockquote>
+<p>It should then show a small example and explain each part.</p>
+<h4 id="prompt-b-what-is-the-next-thing-i-should-build">Prompt B: What
+is the next thing I should build?</h4>
+<p>The AI should act as a practical development guide.</p>
+<p><strong>It should:</strong></p>
+<ul>
+<li>Explain the objective.</li>
+<li>Identify the files involved.</li>
+<li>Provide manageable instructions.</li>
+<li>Write code in small steps.</li>
+<li>Explain the code as it is introduced.</li>
+<li>Reuse existing working code.</li>
+<li>Avoid unnecessary dependencies.</li>
+<li>Avoid making unrelated changes.</li>
+</ul>
+<p><strong>Example of a good answer:</strong></p>
+<p>If the topic is HTML, the AI might say:</p>
+<blockquote>
+<p>Create a file called index.html. Add a basic HTML document containing
+a heading, paragraph and button. Save the file and open it in your
+browser.</p>
+</blockquote>
+<p>It should then provide the complete code and explain each line.</p>
+<h4 id="prompt-c-how-do-i-tell-its-working">Prompt C: How do I tell it’s
+working?</h4>
+<p>The AI should act as a testing coach.</p>
+<p><strong>It should:</strong></p>
+<ul>
+<li>Explain what success looks like.</li>
+<li>Give precise instructions for testing.</li>
+<li>Explain expected results.</li>
+<li>Identify common errors.</li>
+<li>Explain how to diagnose those errors.</li>
+<li>Confirm that the current step is complete before moving on.</li>
+</ul>
+<p><strong>Example of a good answer:</strong></p>
+<blockquote>
+<p>If the page displays the heading, paragraph and button in your
+browser, the HTML is working. If the browser displays raw code, check
+that the file has an .html extension rather than .txt.</p>
+</blockquote>
+<h3 id="rules-for-the-ai-throughout-the-curriculum">Rules for the AI
+throughout the curriculum</h3>
+<p><strong>The following instructions apply to every
+prompt:</strong></p>
+<ul>
+<li>Assume I am a complete beginner.</li>
+<li>Never assume I know a technical term.</li>
+<li>Introduce each technology before asking me to use it.</li>
+<li>Explain the theory before providing implementation
+instructions.</li>
+<li>Never refer to future concepts as though I already understand
+them.</li>
+<li>Explain every new file and dependency.</li>
+<li>Give complete, working examples.</li>
+<li>Explain how new code connects to existing code.</li>
+<li>Do not rewrite working code unnecessarily.</li>
+<li>Do not introduce unnecessary frameworks or abstractions.</li>
+<li>Do not proceed when a previous step has not been verified.</li>
+<li>When something fails, help diagnose it before continuing.</li>
+<li>Keep a record of the current project structure and completed
+functionality.</li>
+<li>Prefer simple, understandable solutions over clever solutions.</li>
+<li>Do not silently change the agreed technology stack.</li>
+</ul>
+<h2 id="part-2-the-100-sections-and-300-prompts">Part 2: The 100
+sections and 300 prompts</h2>
+<h3 id="phase-1-understanding-web-applications">Phase 1: Understanding
+web applications</h3>
+<p><strong>Objective:</strong> Understand the fundamental concepts
+behind a web application before writing code.</p>
+<h4 id="section-1-what-is-a-web-application">Section 1: What is a web
+application?</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand">1A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>I want to build a web application with your assistance, but I am a
+beginner.</li>
+<li>Explain what a web application is.</li>
+<li>Introduce the difference between a website and a web application.
+Explain what a web browser, web server, user and application are.</li>
+<li>Use an everyday example of an application that allows people to
+register, log in and manage information.</li>
+<li>Explain every technical term in plain English. Do not write code
+yet.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A website primarily presents information. A web application allows
+people to interact with information and perform tasks.</p>
+<p>For example, a simple customer-management application lets someone
+log in, view customer records, add new customers and edit existing
+records.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build">1B. What is the next
+thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Help me sketch the basic structure of the application we intend to
+build.</li>
+<li>Describe its main screens and what users will be able to do.</li>
+<li>Do not write code. Create a simple written description of the
+application, including a homepage, login page, dashboard and records
+page.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>Our initial application will have four screens:</p>
+<ul>
+<li>Homepage: introduces the application.</li>
+<li>Login: allows an existing user to sign in.</li>
+<li>Dashboard: displays a summary.</li>
+<li>Records: allows users to view and manage information.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working">1C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review the application description.</li>
+<li>Give me a checklist to verify that I understand the difference
+between a website and a web application and can describe the purpose of
+each proposed screen.</li>
+<li>Ask me a few beginner-friendly questions and correct any
+misunderstandings.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>Success means I can explain that the dashboard is a screen within the
+application and that the application must process information, not
+simply display static text.</p>
+<h4 id="section-2-how-the-internet-works">Section 2: How the internet
+works</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-1">2A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how information travels between a web browser and a web
+server.</li>
+<li>Introduce URLs, HTTP, requests and responses.</li>
+<li>Explain each term using an analogy.</li>
+<li>Show a simple diagram of a browser requesting a webpage and
+receiving it from a server.</li>
+<li>Do not introduce FastAPI or any programming framework yet.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A URL is the address of a webpage. An HTTP request is a message
+asking a server to do something. An HTTP response is the server’s
+reply.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-1">2B. What is the next
+thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Help me create a simple diagram showing how someone opens our
+application in a browser.</li>
+<li>Show the browser, internet connection, server and returned
+webpage.</li>
+<li>Explain what each part does.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>Browser → HTTP request → Web server → HTTP response → Browser
+displays webpage.</p>
+<h5 id="c.-how-do-i-tell-its-working-1">2C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how I can observe requests and responses when visiting an
+ordinary website.</li>
+<li>Show me how to use the browser’s developer tools to inspect a
+webpage request and its response status.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A successful page request commonly returns HTTP status 200, meaning
+the request succeeded.</p>
+<h4 id="section-3-introduction-to-html">Section 3: Introduction to
+HTML</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-2">3A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce HTML (HyperText Markup Language).</li>
+<li>Explain that HTML describes the structure and content of
+webpages.</li>
+<li>Explain elements, tags, attributes and nesting using simple
+examples.</li>
+<li>Introduce headings, paragraphs, links, buttons and forms.</li>
+<li>Do not assume I know HTML terminology.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A heading is represented by an HTML heading element such as h1. A
+paragraph uses p. An opening tag and closing tag surround the
+content.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-2">3B. What is the next
+thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Help me create my first HTML page.</li>
+<li>Create a file called index.html containing:
+<ul>
+<li>A page title.</li>
+<li>A main heading.</li>
+<li>Two paragraphs.</li>
+<li>A link.</li>
+<li>A button.</li>
+</ul></li>
+<li>Explain every line of code.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<div class="sourceCode" id="cb1"><pre
+class="sourceCode html"><code class="sourceCode html"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;!doctype</span> html<span class="dt">&gt;</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">html</span><span class="dt">&gt;</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">head</span><span class="dt">&gt;</span></span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>    <span class="dt">&lt;</span><span class="kw">title</span><span class="dt">&gt;</span>My First Application<span class="dt">&lt;/</span><span class="kw">title</span><span class="dt">&gt;</span></span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">head</span><span class="dt">&gt;</span></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">body</span><span class="dt">&gt;</span></span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>    <span class="dt">&lt;</span><span class="kw">h1</span><span class="dt">&gt;</span>Welcome<span class="dt">&lt;/</span><span class="kw">h1</span><span class="dt">&gt;</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>    <span class="dt">&lt;</span><span class="kw">p</span><span class="dt">&gt;</span>This is my first webpage.<span class="dt">&lt;/</span><span class="kw">p</span><span class="dt">&gt;</span></span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a>    <span class="dt">&lt;</span><span class="kw">a</span><span class="ot"> href</span><span class="op">=</span><span class="st">&quot;#&quot;</span><span class="dt">&gt;</span>Learn more<span class="dt">&lt;/</span><span class="kw">a</span><span class="dt">&gt;</span></span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="dt">&lt;</span><span class="kw">button</span><span class="dt">&gt;</span>Click me<span class="dt">&lt;/</span><span class="kw">button</span><span class="dt">&gt;</span></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">body</span><span class="dt">&gt;</span></span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">html</span><span class="dt">&gt;</span></span></code></pre></div>
+<h5 id="c.-how-do-i-tell-its-working-2">3C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to open the HTML file in my browser.</li>
+<li>Explain what I should see and how to diagnose problems if the page
+does not display correctly.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>The browser should display the heading, paragraph, link and button.
+The browser should not display the HTML tags as ordinary text.</p>
+<h4 id="section-4-introduction-to-css">Section 4: Introduction to
+CSS</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-3">4A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce CSS (Cascading Style Sheets).</li>
+<li>Explain that CSS controls the appearance of HTML.</li>
+<li>Introduce selectors, properties and values.</li>
+<li>Explain colours, fonts, backgrounds, borders and spacing.</li>
+<li>Use examples that build on our existing HTML page.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>HTML creates a heading. CSS can make that heading blue, larger and
+centered.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-3">4B. What is the next
+thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Add a CSS file called style.css to our project.</li>
+<li>Use it to change the colours, fonts, spacing and appearance of the
+existing HTML page.</li>
+<li>Explain how the HTML file connects to the CSS file.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode css"><code class="sourceCode css"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>body {</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    <span class="kw">font-family</span><span class="ch">:</span> <span class="dv">Arial</span><span class="op">,</span> <span class="dv">sans-serif</span><span class="op">;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>    <span class="kw">margin</span><span class="ch">:</span> <span class="dv">30</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>h1 {</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>    <span class="kw">color</span><span class="ch">:</span> <span class="cn">blue</span><span class="op">;</span></span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div>
+<h5 id="c.-how-do-i-tell-its-working-3">4C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to verify that the CSS file is loading.</li>
+<li>Explain how to use the browser’s developer tools to inspect an
+element and identify styling problems.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>The heading should appear blue. If it does not, check that the
+stylesheet filename and path in the HTML file are correct.</p>
+<h4 id="section-5-responsive-web-design">Section 5: Responsive web
+design</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-4">5A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain responsive web design.</li>
+<li>Explain why a webpage must adapt to different screen sizes.</li>
+<li>Introduce viewport settings, flexible widths and CSS media
+queries.</li>
+<li>Use examples suitable for a beginner.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A responsive page adapts its layout to the available screen space. A
+navigation bar might appear horizontally on a desktop and vertically on
+a phone.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-4">5B. What is the next
+thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Modify our existing webpage so that it works on desktop and
+mobile.</li>
+<li>Use a flexible layout and a simple CSS media query.</li>
+<li>Explain every change.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>Create a media query that reduces margins and stacks content
+vertically on narrow screens.</p>
+<h5 id="c.-how-do-i-tell-its-working-4">5C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to test the page at different screen widths using
+browser developer tools.</li>
+<li>Explain what successful responsive behaviour looks like.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>At a narrow mobile width, text should remain readable, content should
+fit the screen and horizontal scrolling should not be necessary.</p>
+<h4 id="section-6-introduction-to-javascript">Section 6: Introduction to
+JavaScript</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-5">6A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce JavaScript.</li>
+<li>Explain how it allows webpages to respond to user actions.</li>
+<li>Introduce events, functions, variables and simple browser
+interactions.</li>
+<li>Explain how JavaScript differs from HTML and CSS.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>HTML creates a button. CSS styles it. JavaScript can make something
+happen when someone clicks it.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-5">6B. What is the next
+thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Add a small JavaScript file to our existing webpage.</li>
+<li>Create a button that displays a message when clicked.</li>
+<li>Create another interaction that shows and hides a paragraph.</li>
+<li>Explain every line.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode javascript"><code class="sourceCode javascript"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">function</span> <span class="fu">showMessage</span>() {</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="fu">alert</span>(<span class="st">&quot;Hello!&quot;</span>)<span class="op">;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div>
+<h5 id="c.-how-do-i-tell-its-working-5">6C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to test both JavaScript interactions.</li>
+<li>Explain how to identify JavaScript errors in the browser
+console.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>Clicking the button should display a message. The browser console
+should not show an uncaught JavaScript error.</p>
+<h4 id="section-7-understanding-frontend-and-backend">Section 7:
+Understanding frontend and backend</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-6">7A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain frontend and backend development.</li>
+<li>Introduce the browser as the place where the frontend runs and the
+server as the place where backend code runs.</li>
+<li>Explain what each part is responsible for.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>The frontend displays a login form. The backend checks the submitted
+credentials and decides whether access should be granted.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-6">7B. What is the next
+thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a diagram illustrating the frontend and backend of our
+planned application.</li>
+<li>Show where HTML, CSS and JavaScript run, and where Python and the
+database will eventually run.</li>
+<li>Do not implement the backend yet.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<ul>
+<li>Browser: HTML, CSS and JavaScript.</li>
+<li>Server: Python application and database access.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-6">7C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Ask me to describe the responsibilities of the frontend and backend
+using our login example.</li>
+<li>Correct any misunderstandings.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>I should understand that displaying the login form is a frontend
+task, while verifying the password is a backend task.</p>
+<h4 id="section-8-introduction-to-databases">Section 8: Introduction to
+databases</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-7">8A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what a database is and why applications need one.</li>
+<li>Introduce tables, rows, columns, records and primary keys.</li>
+<li>Use a user database as an example.</li>
+<li>Do not introduce SQL yet.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A database is an organized place to store information. A table is
+similar to a spreadsheet, with columns describing fields and rows
+containing individual records.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-7">8B. What is the next
+thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Design a simple users table on paper.</li>
+<li>Include an ID, name, email address and account creation date.</li>
+<li>Show three example records.</li>
+<li>Explain why each column exists.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Alex</td>
+<td>alex@example.com</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Sam</td>
+<td>sam@example.com</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Taylor</td>
+<td>taylor@example.com</td>
+</tr>
+</tbody>
+</table>
+<h5 id="c.-how-do-i-tell-its-working-7">8C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Give me a small exercise to check that I understand tables, rows,
+columns and primary keys.</p>
+<p><strong>Example answer:</strong></p>
+<p>I should be able to explain that ID 2 identifies one particular user
+record and that the email column stores email addresses.</p>
+<h4 id="section-9-introduction-to-python">Section 9: Introduction to
+Python</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-8">9A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce Python as the programming language we will use for the
+backend.</li>
+<li>Explain what programming means and introduce variables, strings,
+numbers, Boolean values and functions.</li>
+<li>Use small examples.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A variable is a named place to keep a value. name = “Alex” stores a
+text value under the name name.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-8">9B. What is the next
+thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a simple Python program that stores a user’s name, age and
+email address.</li>
+<li>Display those values on the screen.</li>
+<li>Explain every line.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>name <span class="op">=</span> <span class="st">&quot;Alex&quot;</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>age <span class="op">=</span> <span class="dv">25</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>email <span class="op">=</span> <span class="st">&quot;alex@example.com&quot;</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(name, age, email)</span></code></pre></div>
+<h5 id="c.-how-do-i-tell-its-working-8">9C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to run the program and verify its output.</li>
+<li>Explain how to recognize common errors such as misspelled variable
+names.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>The terminal should display Alex, 25 and the example email
+address.</p>
+<h4 id="section-10-putting-the-concepts-together">Section 10: Putting
+the concepts together</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-9">10A. What is
+the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review everything learned so far.</li>
+<li>Explain how a browser, HTML, CSS, JavaScript, Python, a server and a
+database eventually work together.</li>
+<li>Use the example of someone registering for an application.</li>
+<li>Do not introduce any new technology.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>The browser displays a registration form. Python processes the
+submitted information. The database stores the new account. The server
+sends a response to the browser.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-9">10B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a simple written blueprint for our application.</li>
+<li>Describe the pages, information and actions it will support.</li>
+<li>Keep the initial scope small.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>The first version will allow users to register, log in, view a
+dashboard and manage records.</p>
+<h5 id="c.-how-do-i-tell-its-working-9">10C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review the blueprint and create a list of requirements that can be
+tested later.</li>
+<li>Explain how we will know when each feature is complete.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A registration feature will be complete when a valid user can submit
+the form and the account is stored successfully.</p>
+<h3 id="phase-2-preparing-the-development-environment">Phase 2:
+Preparing the development environment</h3>
+<p><strong>Objective:</strong> Install and understand the tools required
+to build the application.</p>
+<h4 id="section-11-understanding-the-terminal">Section 11: Understanding
+the terminal</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-10">11A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what a terminal is.</li>
+<li>Introduce commands, directories, file paths and the current working
+directory.</li>
+<li>Explain why developers use terminals.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A terminal is a text-based way of giving instructions to a computer.
+The command pwd shows the current directory on many Unix-like
+systems.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-10">11B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Guide me through creating a project folder using the terminal.</li>
+<li>Show how to enter the folder, list its contents and create another
+folder inside it.</li>
+<li>Provide operating-system-specific instructions.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>On macOS or Linux:</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mkdir</span> my-application</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="bu">cd</span> my-application</span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="fu">mkdir</span> notes</span></code></pre></div>
+<h5 id="c.-how-do-i-tell-its-working-10">11C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to verify that the project folder and notes folder
+exist.</li>
+<li>Explain what to do if a command is not recognized.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>Running ls should display the notes folder inside the project
+directory.</p>
+<h4 id="section-12-installing-python">Section 12: Installing Python</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-11">12A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how Python is installed and how the computer executes Python
+programs.</li>
+<li>Explain the difference between Python source code and the Python
+interpreter.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>The interpreter reads Python instructions and executes them.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-11">12B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Guide me through installing Python on my operating system.</li>
+<li>Show me how to create a file called hello.py containing a simple
+message.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<div class="sourceCode" id="cb6"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="st">&quot;Hello, world!&quot;</span>)</span></code></pre></div>
+<h5 id="c.-how-do-i-tell-its-working-11">12C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to run the Python program from the terminal.</li>
+<li>Explain how to verify the Python version.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>Running python hello.py or the appropriate operating-system command
+should display Hello, world!.</p>
+<h4 id="section-13-installing-a-code-editor">Section 13: Installing a
+code editor</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-12">13A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what a code editor is and why developers use one.</li>
+<li>Introduce Visual Studio Code as our chosen editor.</li>
+<li>Explain the difference between editing code and executing code.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A code editor helps us write and organize files. Python executes the
+files; the editor itself does not normally execute the program.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-12">13B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Guide me through installing Visual Studio Code.</li>
+<li>Open our project folder, create a Python file and enter a simple
+program.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>Create hello.py and enter print(“Hello from VS Code”).</p>
+<h5 id="c.-how-do-i-tell-its-working-12">13C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to save the file and run it from the terminal.</li>
+<li>Explain how to confirm that the correct project folder is open.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>The terminal should display the message from the file in our project
+folder.</p>
+<h4 id="section-14-understanding-python-packages">Section 14:
+Understanding Python packages</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-13">14A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what a Python package is.</li>
+<li>Introduce reusable libraries and explain why programmers install
+packages instead of writing every feature themselves.</li>
+<li>Introduce pip as Python’s package installer.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A package is reusable code written by other developers. Pip downloads
+and installs packages into our Python environment.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-13">14B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Demonstrate installing a small, harmless Python package in our
+project environment.</li>
+<li>Show how to check that it is installed.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<div class="sourceCode" id="cb7"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> pip install requests</span></code></pre></div>
+<h5 id="c.-how-do-i-tell-its-working-13">14C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to inspect the installed package and import it from
+Python.</li>
+<li>Explain how to diagnose an installation failure.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>python -m pip show requests should display package information.</p>
+<h4 id="section-15-understanding-virtual-environments">Section 15:
+Understanding virtual environments</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-14">15A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what a Python virtual environment is.</li>
+<li>Explain why different projects may need different package
+versions.</li>
+<li>Use a simple analogy.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A virtual environment is like a separate toolbox for one project.
+Installing a package in one project’s environment does not automatically
+install it in another project’s environment.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-14">15B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a virtual environment for our application.</li>
+<li>Show how to activate and deactivate it on my operating system.</li>
+<li>Explain how package installation works inside it.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<div class="sourceCode" id="cb8"><pre
+class="sourceCode bash"><code class="sourceCode bash"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> venv .venv</span></code></pre></div>
+<p>Then activate the environment using the command appropriate for the
+operating system.</p>
+<h5 id="c.-how-do-i-tell-its-working-14">15C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Show me how to confirm that the virtual environment is active and
+that Python packages are being installed into it.</p>
+<p><strong>Example answer:</strong></p>
+<p>The terminal should indicate the environment is active, and the
+Python executable should point to the project’s virtual environment.</p>
+<h4 id="section-16-organizing-project-files">Section 16: Organizing
+project files</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-15">16A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain why applications use folders and separate files.</li>
+<li>Introduce Python files, HTML files, CSS files, JavaScript files and
+configuration files.</li>
+<li>Explain what each is for.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-15">16B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a simple project folder structure.</li>
+<li>Include only the files and folders that we currently need.</li>
+<li>Explain the purpose of each one.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-15">16C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Check the project structure and verify that each file is in the
+correct location.</li>
+<li>Explain how to open and edit each file in Visual Studio Code.</li>
+</ul>
+<h4 id="section-17-understanding-application-configuration">Section 17:
+Understanding application configuration</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-16">17A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain application configuration and environment variables.</li>
+<li>Introduce the idea that settings such as application mode, database
+location and secret keys should be configurable without changing source
+code.</li>
+<li>Explain why secrets must be protected.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-16">17B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create an example .env.example file and a simple configuration
+approach.</li>
+<li>Explain which values belong in configuration and which belong in
+application code.</li>
+<li>Do not introduce a configuration framework unnecessarily.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-16">17C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Demonstrate changing a harmless application setting and verifying
+that the application reads the new value.</li>
+<li>Explain how to ensure real secret files are excluded from version
+control.</li>
+</ul>
+<h4 id="section-18-verify-the-development-environment">Section 18:
+Verify the development environment</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-17">18A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how all our development tools fit together.</li>
+<li>Review Python, the virtual environment, Visual Studio Code and the
+terminal.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-17">18B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a simple Python program in our project.</li>
+<li>Save it and document how to run it.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-17">18C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Perform a complete environment check.</li>
+<li>Verify that Python runs, the virtual environment activates and the
+editor opens the project.</li>
+<li>Produce a checklist of successful results.</li>
+</ul>
+<h3 id="phase-3-learning-python-through-practical-examples">Phase 3:
+Learning Python through practical examples</h3>
+<p><strong>Objective:</strong> Become comfortable with the Python
+concepts needed to understand our application.</p>
+<h4 id="section-19-python-data-types">Section 19: Python data types</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-18">19A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain Python data types.</li>
+<li>Introduce strings, integers, floating-point numbers and Boolean
+values.</li>
+<li>Explain why different kinds of information have different
+types.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-18">19B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a Python program that stores a person’s name, age, email
+address and account status.</li>
+<li>Display each value with a descriptive label.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-18">19C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the program and verify that each value displays correctly.</li>
+<li>Demonstrate what happens when a number is accidentally treated as
+text.</li>
+</ul>
+<h4 id="section-20-python-decisions">Section 20: Python decisions</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-19">20A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain conditional statements using if, elif and else.</li>
+<li>Show how a program chooses between different actions.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-19">20B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a program that checks whether a user is old enough to access
+a fictional service.</li>
+<li>Use simple conditions and explain the code.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-19">20C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test the program with values above, below and equal to the required
+age.</li>
+<li>Explain the expected output.</li>
+</ul>
+<h4 id="section-21-python-loops">Section 21: Python loops</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-20">21A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what loops are.</li>
+<li>Introduce for and while loops.</li>
+<li>Use an everyday example of repeating a task.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-20">21B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a program that displays a list of five users using a
+loop.</li>
+<li>Explain how the loop processes each user.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-20">21C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the program and verify that every user is displayed once.</li>
+<li>Explain what could cause an infinite loop.</li>
+</ul>
+<h4 id="section-22-python-functions">Section 22: Python functions</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-21">22A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain functions and why they are useful.</li>
+<li>Introduce function names, arguments, return values and function
+calls.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-21">22B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create functions that:
+<ul>
+<li>Format a person’s name.</li>
+<li>Check whether an email field is empty.</li>
+<li>Return a greeting.</li>
+</ul></li>
+<li>Explain each function.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-21">22C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Call each function with different values.</li>
+<li>Show me how to recognize a correct return value and a missing return
+statement.</li>
+</ul>
+<h4 id="section-23-lists-and-dictionaries">Section 23: Lists and
+dictionaries</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-22">23A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain Python lists and dictionaries.</li>
+<li>Show how lists hold multiple items and dictionaries associate names
+with values.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-22">23B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a list of dictionaries representing five users.</li>
+<li>Demonstrate adding a user, finding a user and updating a user’s
+information.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-22">23C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Run the program and verify that additions and updates produce the
+expected results.</p>
+<h4 id="section-24-python-modules">Section 24: Python modules</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-23">24A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain Python modules.</li>
+<li>Explain how functions can be placed in separate files and imported
+into another file.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-23">24B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create two Python files.</li>
+<li>Put a few reusable functions in one file and import them into the
+other.</li>
+<li>Explain the import statement.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-23">24C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the main file and verify that the imported functions work.</li>
+<li>Explain common import-path errors.</li>
+</ul>
+<h4 id="section-25-python-error-handling">Section 25: Python error
+handling</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-24">25A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain Python errors and exceptions.</li>
+<li>Introduce try, except and finally.</li>
+<li>Explain why programs should handle expected errors gracefully.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-24">25B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a program that asks for a number and handles invalid input
+without crashing.</li>
+<li>Explain how the error-handling code works.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-24">25C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test valid input, invalid text and empty input.</li>
+<li>Explain the expected result in each case.</li>
+</ul>
+<h4 id="section-26-reading-and-writing-files">Section 26: Reading and
+writing files</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-25">26A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how Python reads and writes files.</li>
+<li>Introduce file paths, opening files, reading contents and saving
+contents.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-25">26B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a program that writes a person’s name to a text file and then
+reads it back.</li>
+<li>Explain the file operations.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-25">26C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the program and verify that the file is created and contains the
+expected information.</li>
+<li>Explain what happens if the file cannot be found.</li>
+</ul>
+<h4 id="section-27-input-validation">Section 27: Input validation</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-26">27A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain why programs must validate information supplied by
+users.</li>
+<li>Introduce required fields, allowed values and basic email
+validation.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-26">27B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a Python function that checks whether a registration record
+contains a name and a valid-looking email address.</li>
+<li>Explain the limitations of simple email validation.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-26">27C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test valid information, missing information and incorrectly
+formatted email addresses.</li>
+<li>Show the expected results.</li>
+</ul>
+<h4 id="section-28-build-a-command-line-application">Section 28: Build a
+command-line application</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-27">28A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain CRUD operations: Create, Read, Update and Delete.</li>
+<li>Explain why most information-management applications need these four
+operations.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-27">28B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Build a small command-line application that allows someone to add,
+view, edit and delete records.</li>
+<li>Use lists, dictionaries, functions and loops.</li>
+<li>Keep the code beginner-friendly.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-27">28C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Provide a complete test sequence demonstrating all four
+operations.</li>
+<li>Explain the expected output after each action.</li>
+</ul>
+<h3 id="phase-4-learning-sqlite-and-database-queries">Phase 4: Learning
+SQLite and database queries</h3>
+<p><strong>Objective:</strong> Store and retrieve information using a
+simple local database.</p>
+<h4 id="section-29-understanding-sql">Section 29: Understanding SQL</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-28">29A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce SQL.</li>
+<li>Explain that it is a language used to communicate with relational
+databases.</li>
+<li>Introduce SELECT, INSERT, UPDATE and DELETE.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-28">29B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Write a few simple SQL statements using a hypothetical users
+table.</li>
+<li>Explain each statement without executing it yet.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-28">29C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Give me small SQL reading exercises.</li>
+<li>Ask me to identify what each query would do and explain the correct
+answer.</li>
+</ul>
+<h4 id="section-30-introduction-to-sqlite">Section 30: Introduction to
+SQLite</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-29">30A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce SQLite.</li>
+<li>Explain that it is a relational database stored in a file.</li>
+<li>Explain why we do not need to install and administer a separate
+database server.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-29">30B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a SQLite database file for our application.</li>
+<li>Use a simple Python example to open the database.</li>
+<li>Explain what the database file represents.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-29">30C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to verify that the database file exists and that Python
+can open it.</li>
+<li>Explain how to diagnose permission and file-path problems.</li>
+</ul>
+<h4 id="section-31-database-tables">Section 31: Database tables</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-30">31A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain database tables, columns, rows, primary keys and data
+types.</li>
+<li>Introduce basic SQL table creation.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-30">31B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a users table in our SQLite database.</li>
+<li>Include an integer ID, name, email address and creation date.</li>
+<li>Explain every SQL statement.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-30">31C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Show me how to inspect the database and verify that the users table
+exists with the correct columns.</p>
+<h4 id="section-32-adding-records">Section 32: Adding records</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-31">32A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how INSERT statements add records to a database.</li>
+<li>Explain the difference between a column and the value inserted into
+it.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-31">32B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Insert three example users into our SQLite users table.</li>
+<li>Explain the SQL statement and how SQLite generates primary
+keys.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-31">32C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Retrieve the inserted records and verify that all three appear
+correctly.</p>
+<h4 id="section-33-retrieving-records">Section 33: Retrieving
+records</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-32">33A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain SQL SELECT statements.</li>
+<li>Introduce WHERE, ORDER BY and LIMIT.</li>
+<li>Use examples involving our users table.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-32">33B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Create queries that retrieve all users, retrieve one user by ID and
+retrieve users in alphabetical order.</p>
+<h5 id="c.-how-do-i-tell-its-working-32">33C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run each query and verify that the correct records are
+returned.</li>
+<li>Explain how to identify incorrect filtering conditions.</li>
+</ul>
+<h4 id="section-34-updating-and-deleting-records">Section 34: Updating
+and deleting records</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-33">34A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain SQL UPDATE and DELETE.</li>
+<li>Explain why WHERE conditions are important and what can happen if
+they are omitted.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-33">34B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Update one user’s email address and delete another user’s
+record.</li>
+<li>Use explicit WHERE conditions.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-33">34C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Retrieve the affected records and verify that the update and
+deletion occurred correctly.</li>
+<li>Explain how to avoid accidental changes to every record.</li>
+</ul>
+<h4 id="section-35-python-sqlite3">Section 35: Python sqlite3</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-34">35A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce Python’s built-in sqlite3 library.</li>
+<li>Explain that it allows Python programs to connect to SQLite and
+execute SQL.</li>
+<li>Introduce connections, cursors and transactions.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-34">35B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a Python file that connects to our database, retrieves users
+and displays them.</li>
+<li>Explain every line.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-34">35C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the Python program and compare its output with the records
+stored in SQLite.</li>
+<li>Explain how to diagnose database connection errors.</li>
+</ul>
+<h4 id="section-36-safe-database-queries">Section 36: Safe database
+queries</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-35">36A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain SQL injection.</li>
+<li>Show why directly combining user-supplied text with SQL statements
+can be dangerous.</li>
+<li>Introduce parameterized queries.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-35">36B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Modify our database functions to use sqlite3 placeholders and bound
+parameters for all user-supplied values.</li>
+<li>Explain the difference between SQL code and parameter values.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-35">36C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test ordinary input, input containing apostrophes and unusual
+characters.</li>
+<li>Verify that the input is treated as data rather than executable
+SQL.</li>
+</ul>
+<h4 id="section-37-introduction-to-pypika">Section 37: Introduction to
+PyPika</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-36">37A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce PyPika as a Python SQL query builder.</li>
+<li>Explain that it constructs SQL statements through Python
+expressions.</li>
+<li>Explain the difference between writing SQL manually and building it
+with PyPika.</li>
+<li>Explain what a query builder does and does not do.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-36">37B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Install PyPika.</li>
+<li>Create a small example that constructs a SELECT query for the users
+table.</li>
+<li>Display the generated SQL.</li>
+<li>Explain each part of the Python expression.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-36">37C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the example and verify that PyPika generates the expected
+SQL.</li>
+<li>Compare the generated SQL with the equivalent statement written
+manually.</li>
+</ul>
+<h4 id="section-38-combine-pypika-and-sqlite3">Section 38: Combine
+PyPika and sqlite3</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-37">38A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how PyPika and sqlite3 work together.</li>
+<li>Explain that PyPika constructs SQL while sqlite3 executes it.</li>
+<li>Explain parameter binding and why generated SQL must not be treated
+as automatically safe for arbitrary user input.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-37">38B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a small database module that uses PyPika to build suitable
+queries and sqlite3 to execute them.</li>
+<li>Support retrieving users and adding records.</li>
+<li>Use safe parameter binding for user-provided values. If a particular
+query-builder operation cannot produce a safely parameterized query, use
+a simple parameterized sqlite3 statement instead.</li>
+<li>Do not introduce an ORM, model classes or repository framework.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-37">38C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test retrieving and inserting records.</li>
+<li>Verify that the generated SQL is correct and that user-supplied
+values are safely bound.</li>
+<li>Explain the difference between query construction and
+execution.</li>
+</ul>
+<h3 id="phase-5-learning-fastapi">Phase 5: Learning FastAPI</h3>
+<p><strong>Objective:</strong> Turn our Python program into a working
+web application.</p>
+<h4 id="section-39-what-is-fastapi">Section 39: What is FastAPI?</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-38">39A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce FastAPI as our Python web framework.</li>
+<li>Explain what a framework does and how FastAPI receives browser
+requests and returns responses.</li>
+<li>Explain why we are choosing it.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-38">39B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a simple FastAPI application that returns a welcome
+message.</li>
+<li>Explain the structure of the application.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-38">39C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Show me how to verify that the application can respond to a browser
+request.</li>
+<li>Explain the expected response.</li>
+</ul>
+<h4 id="section-40-installing-fastapi">Section 40: Installing
+FastAPI</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-39">40A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how FastAPI is installed as a Python package.</li>
+<li>Explain how it relates to our virtual environment.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-39">40B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Install FastAPI in our virtual environment.</li>
+<li>Create the smallest possible application with one route.</li>
+<li>Explain every line.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-39">40C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Verify that FastAPI is installed and that the application imports
+successfully.</li>
+<li>Explain common installation errors.</li>
+</ul>
+<h4 id="section-41-running-the-server">Section 41: Running the
+server</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-40">41A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce Uvicorn.</li>
+<li>Explain that it runs our FastAPI application as a web server.</li>
+<li>Explain the difference between our Python application and the
+program that serves it over HTTP.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-40">41B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Install Uvicorn and run our application locally.</li>
+<li>Explain the command used to start the server.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-40">41C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Open the application in a browser.</li>
+<li>Explain how to recognize successful startup and how to diagnose port
+conflicts.</li>
+</ul>
+<h4 id="section-42-application-routes">Section 42: Application
+routes</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-41">42A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what a route is in a web application.</li>
+<li>Explain how URLs connect to Python functions.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-41">42B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create homepage, about and contact routes in FastAPI.</li>
+<li>Return a simple response from each route.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-41">42C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Visit each URL and verify that it displays the correct
+response.</li>
+<li>Test an unknown URL and explain the result.</li>
+</ul>
+<h4 id="section-43-http-methods">Section 43: HTTP methods</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-42">43A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain HTTP GET and POST.</li>
+<li>Explain why retrieving information and submitting information are
+different operations.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-42">43B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create one GET route and one POST route.</li>
+<li>Demonstrate sending information to the POST route.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-42">43C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test both routes and explain the expected responses.</li>
+<li>Show how to inspect the request method in browser developer
+tools.</li>
+</ul>
+<h4 id="section-44-html-forms-and-fastapi">Section 44: HTML forms and
+FastAPI</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-43">44A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how HTML forms send information to a web server.</li>
+<li>Introduce form fields, input names and submitted values.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-43">44B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a contact form that submits a name and email address to
+FastAPI.</li>
+<li>Display the submitted information in the response.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-43">44C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Submit different values and verify that FastAPI receives them
+correctly.</li>
+<li>Explain how to diagnose missing form fields.</li>
+</ul>
+<h4 id="section-45-understanding-pydantic">Section 45: Understanding
+Pydantic</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-44">45A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce Pydantic.</li>
+<li>Explain that it checks whether incoming information has the expected
+structure and data types.</li>
+<li>Explain how FastAPI uses it.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-44">45B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a simple Pydantic data model for a user with a name and email
+address.</li>
+<li>Use it to validate a submitted request.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-44">45C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test valid and invalid data.</li>
+<li>Explain the validation response and what information it
+provides.</li>
+</ul>
+<h4 id="section-46-connecting-fastapi-to-sqlite">Section 46: Connecting
+FastAPI to SQLite</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-45">46A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how a web request can cause Python to retrieve information
+from SQLite.</li>
+<li>Introduce the idea of a database connection used by a route.</li>
+<li>Explain how connections and transactions are managed.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-45">46B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Connect our FastAPI application to the existing SQLite
+database.</li>
+<li>Create a route that retrieves users and returns their
+information.</li>
+<li>Use our existing database functions.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-45">46C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Open the route in a browser and verify that the database records are
+returned.</li>
+<li>Explain how to diagnose database path and connection problems.</li>
+</ul>
+<h4 id="section-47-saving-information-through-fastapi">Section 47:
+Saving information through FastAPI</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-46">47A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain the process of saving browser-submitted information to a
+database.</li>
+<li>Explain the responsibilities of form handling, validation and
+database execution.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-46">47B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a user registration form that sends information to FastAPI
+and saves a record in SQLite.</li>
+<li>Use safe parameterized SQL.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-46">47C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Submit a new user and verify that the record appears in SQLite.</li>
+<li>Submit invalid information and verify that it is rejected.</li>
+</ul>
+<h4 id="section-48-first-database-backed-web-application">Section 48:
+First database-backed web application</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-47">48A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how the components we have built work together.</li>
+<li>Review FastAPI, Python, SQLite, sqlite3 and PyPika.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-47">48B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Build a simple web application that allows users to add, view, edit
+and delete records.</li>
+<li>Use our existing technologies and keep the HTML simple.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-47">48C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Provide an end-to-end test sequence covering all four
+operations.</li>
+<li>Verify that changes persist after restarting the application.</li>
+</ul>
+<h3 id="phase-6-introducing-htpy">Phase 6: Introducing htpy</h3>
+<p><strong>Objective:</strong> Generate HTML directly from Python
+instead of using a separate template language.</p>
+<h4 id="section-49-what-is-htpy">Section 49: What is htpy?</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-48">49A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce htpy.</li>
+<li>Explain that it allows Python to construct HTML elements and
+pages.</li>
+<li>Compare generating HTML using Python functions with writing HTML in
+separate template files.</li>
+<li>Explain why we are choosing htpy rather than Jinja2.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-48">49B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Install htpy.</li>
+<li>Create a simple Python function that generates a heading and
+paragraph.</li>
+<li>Display the resulting HTML through FastAPI.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-48">49C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Open the route in a browser and verify that the heading and
+paragraph display correctly.</li>
+<li>Explain how to inspect the generated HTML.</li>
+</ul>
+<h4 id="section-50-creating-html-elements">Section 50: Creating HTML
+elements</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-49">50A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how htpy represents HTML elements.</li>
+<li>Introduce element names, nested elements and text content.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-49">50B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Use htpy to create a heading, paragraph, list and button.</li>
+<li>Explain the Python syntax.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-49">50C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Display the generated page in a browser and inspect the resulting
+HTML.</li>
+<li>Verify that the elements are nested correctly.</li>
+</ul>
+<h4 id="section-51-html-attributes">Section 51: HTML attributes</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-50">51A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain HTML attributes.</li>
+<li>Introduce IDs, classes, links, input types and form attributes.</li>
+<li>Explain how htpy represents these attributes.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-50">51B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a link, button and form using htpy.</li>
+<li>Add appropriate attributes to each element.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-50">51C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Inspect the generated HTML and verify that all attributes have the
+expected values.</li>
+<li>Click the link and test the form.</li>
+</ul>
+<h4 id="section-52-nested-html-structures">Section 52: Nested HTML
+structures</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-51">52A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how webpages contain nested elements.</li>
+<li>Use an example of a page containing a header, navigation, main
+section and footer.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-51">52B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Create a Python function using htpy that generates a complete basic
+page layout.</p>
+<h5 id="c.-how-do-i-tell-its-working-51">52C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Display the page and inspect the generated HTML.</li>
+<li>Verify that all sections appear in the correct order.</li>
+</ul>
+<h4 id="section-53-reusable-page-layouts">Section 53: Reusable page
+layouts</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-52">53A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain why applications reuse common page layouts.</li>
+<li>Introduce reusable Python functions and explain how they reduce
+duplication.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-52">53B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a reusable layout function containing the application header,
+navigation, main content and footer.</li>
+<li>Use it on two different pages.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-52">53C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Open both pages.</li>
+<li>Verify that they share the same layout but display different main
+content.</li>
+</ul>
+<h4 id="section-54-reusable-html-components">Section 54: Reusable HTML
+components</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-53">54A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain reusable interface components.</li>
+<li>Use buttons, form fields and notification messages as examples.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-53">54B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create reusable htpy functions for buttons, form fields and
+notifications.</li>
+<li>Explain how each function accepts information and produces
+HTML.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-53">54C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Use the same components on multiple pages.</li>
+<li>Verify that changing the component function updates every place
+where it is used.</li>
+</ul>
+<h4 id="section-55-display-database-records-with-htpy">Section 55:
+Display database records with htpy</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-54">55A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how information retrieved from SQLite can be displayed as
+HTML.</li>
+<li>Introduce the idea of looping through database records while
+generating elements.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-54">55B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a user table using htpy.</li>
+<li>Retrieve users from SQLite and generate one table row for each
+user.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-54">55C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Compare the records in SQLite with the rows displayed in the
+browser.</li>
+<li>Verify that all records appear correctly.</li>
+</ul>
+<h4 id="section-56-forms-using-htpy">Section 56: Forms using htpy</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-55">56A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how htpy can generate HTML forms.</li>
+<li>Review input fields, labels, form actions and submission
+methods.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-55">56B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Replace one existing HTML form with a form generated by htpy.</li>
+<li>Connect it to the existing FastAPI route.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-55">56C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Submit the form and verify that FastAPI receives the information and
+processes it correctly.</p>
+<h4 id="section-57-generating-partial-html">Section 57: Generating
+partial HTML</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-56">57A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain the difference between a complete HTML page and a small HTML
+fragment.</li>
+<li>Explain why returning only part of a page can be useful.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-56">57B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a Python function that generates only the user list portion
+of our application.</li>
+<li>Create a FastAPI route that returns this fragment.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-56">57C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Inspect the response and verify that it contains only the user list
+rather than a complete page.</p>
+<h4 id="section-58-consolidate-htpy">Section 58: Consolidate htpy</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-57">58A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review how htpy generates HTML and how it integrates with
+FastAPI.</li>
+<li>Explain its advantages and limitations.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-57">58B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Convert the remaining application pages to use htpy.</li>
+<li>Remove Jinja2 and unnecessary template files if any were
+introduced.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-57">58C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test every application page and verify that all HTML is generated
+correctly.</li>
+<li>Confirm that no Jinja2 dependency remains.</li>
+</ul>
+<h3 id="phase-7-introducing-chota">Phase 7: Introducing Chota</h3>
+<p><strong>Objective:</strong> Give the application a consistent
+appearance without a complicated CSS framework.</p>
+<h4 id="section-59-what-is-chota">Section 59: What is Chota?</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-58">59A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce Chota as a lightweight CSS framework.</li>
+<li>Explain how a CSS framework provides predefined styles for common
+webpage elements.</li>
+<li>Compare Chota with writing all CSS ourselves and explain why we are
+choosing it instead of Tailwind.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-58">59B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Add Chota’s stylesheet to our application.</li>
+<li>Explain how the browser loads CSS from a stylesheet.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-58">59C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Display a basic page and verify that Chota’s styles are being
+applied.</li>
+<li>Explain how to identify a missing stylesheet.</li>
+</ul>
+<h4 id="section-60-basic-chota-styling">Section 60: Basic Chota
+styling</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-59">60A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how Chota styles common HTML elements.</li>
+<li>Introduce its basic typography, spacing and button styles.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-59">60B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Style our homepage using Chota.</li>
+<li>Apply basic styling to headings, paragraphs, links and buttons.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-59">60C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Compare the page before and after Chota is applied.</li>
+<li>Verify that the styles load without additional build tools.</li>
+</ul>
+<h4 id="section-61-buttons-and-links">Section 61: Buttons and links</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-60">61A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how buttons and links differ.</li>
+<li>Introduce Chota’s button styling and common button variations.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-60">61B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Create a small button library using HTML generated by htpy and
+classes provided by Chota.</p>
+<h5 id="c.-how-do-i-tell-its-working-60">61C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Display the buttons and verify their appearance, text and
+behaviour.</p>
+<h4 id="section-62-styling-forms">Section 62: Styling forms</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-61">62A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain form styling and why consistent labels, inputs and buttons
+matter.</li>
+<li>Introduce Chota’s form-related styles.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-61">62B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Style our registration and contact forms using Chota.</li>
+<li>Keep the HTML generation in htpy.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-61">62C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test the forms at desktop and mobile widths.</li>
+<li>Verify that labels and inputs remain readable.</li>
+</ul>
+<h4 id="section-63-layout-and-grid">Section 63: Layout and grid</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-62">63A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain webpage layout and grid systems.</li>
+<li>Introduce Chota’s layout utilities and responsive grid
+features.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-62">63B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Create a basic application layout with a header, navigation and
+content area using Chota.</p>
+<h5 id="c.-how-do-i-tell-its-working-62">63C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>View the layout at several screen widths.</li>
+<li>Verify that it remains readable and does not overflow.</li>
+</ul>
+<h4 id="section-64-navigation">Section 64: Navigation</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-63">64A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what application navigation is.</li>
+<li>Describe how users move between different pages.</li>
+<li>Explain the difference between navigation links and action
+buttons.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-63">64B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a simple navigation menu using htpy and Chota.</li>
+<li>Include links to the homepage, dashboard and records page.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-63">64C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Click every navigation link and verify that the correct page
+opens.</p>
+<h4 id="section-65-tables">Section 65: Tables</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-64">65A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain HTML tables and when they are useful.</li>
+<li>Introduce table headings, rows and cells.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-64">65B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Improve the appearance of our user table using Chota.</li>
+<li>Keep the table generated by htpy.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-64">65C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Verify that table headings and records are aligned and readable at
+different screen widths.</p>
+<h4 id="section-66-notifications-and-messages">Section 66: Notifications
+and messages</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-65">66A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how applications communicate success, warnings and errors to
+users.</li>
+<li>Introduce the idea of notification messages.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-65">66B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Create reusable notification components using htpy and Chota
+styles.</p>
+<h5 id="c.-how-do-i-tell-its-working-65">66C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Display examples of success, warning and error notifications.</li>
+<li>Verify that each is understandable and visually
+distinguishable.</li>
+</ul>
+<h4 id="section-67-accessibility-and-visual-clarity">Section 67:
+Accessibility and visual clarity</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-66">67A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce web accessibility.</li>
+<li>Explain why applications should be usable by people with different
+abilities and assistive technologies.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-66">67B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review our forms, buttons, navigation and tables.</li>
+<li>Improve labels, contrast, keyboard accessibility and page
+structure.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-66">67C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test navigation using only the keyboard.</li>
+<li>Verify that forms have labels and that important controls can
+receive keyboard focus.</li>
+</ul>
+<h4 id="section-68-consolidate-chota">Section 68: Consolidate Chota</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-67">68A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review how Chota provides styling and how it works with htpy.</li>
+<li>Explain which styling responsibilities belong to Chota and which
+belong to our own CSS.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-67">68B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Apply consistent styling to every application page.</li>
+<li>Remove unnecessary custom CSS and any unused styling
+dependencies.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-67">68C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review all pages for consistency.</li>
+<li>Verify that no Tailwind dependency or unnecessary frontend build
+system has been introduced.</li>
+</ul>
+<h3 id="phase-8-introducing-htmx">Phase 8: Introducing HTMX</h3>
+<p><strong>Objective:</strong> Make the application interactive using
+server-generated HTML.</p>
+<h4 id="section-69-what-is-htmx">Section 69: What is HTMX?</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-68">69A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce HTMX.</li>
+<li>Explain how it allows HTML elements to send requests to the server
+and update part of a webpage.</li>
+<li>Explain how this differs from a normal page reload.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-68">69B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a simple HTMX demonstration in our application.</li>
+<li>Use a button to request information from FastAPI and display the
+response.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-68">69C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Click the button and verify that the requested content appears
+without a full-page reload.</p>
+<h4 id="section-70-adding-htmx">Section 70: Adding HTMX</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-69">70A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how the browser loads and uses the HTMX library.</li>
+<li>Explain what an HTML attribute is and how HTMX uses attributes to
+describe requests.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-69">70B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Add HTMX to our common page layout.</li>
+<li>Create a basic demonstration element using it.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-69">70C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Inspect the browser network activity and verify that the HTMX request
+reaches FastAPI.</p>
+<h4 id="section-71-server-driven-buttons">Section 71: Server-driven
+buttons</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-70">71A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how an HTML button can trigger a server request using
+HTMX.</li>
+<li>Introduce the idea of a response target.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-70">71B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a button that requests a small HTML fragment from
+FastAPI.</li>
+<li>Generate the fragment using htpy.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-70">71C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Click the button and verify that the response is inserted into the
+intended part of the page.</p>
+<h4 id="section-72-understanding-htmx-attributes">Section 72:
+Understanding HTMX attributes</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-71">72A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain the HTMX attributes hx-get, hx-post, hx-target and
+hx-swap.</li>
+<li>Show what each one does.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-71">72B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create four small examples demonstrating these attributes.</li>
+<li>Explain the HTML and FastAPI code.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-71">72C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Test each example separately and verify that the correct request is
+sent and the correct content is updated.</p>
+<h4 id="section-73-htmx-forms">Section 73: HTMX forms</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-72">73A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how HTMX changes the way forms are submitted.</li>
+<li>Explain how the browser can send form data and receive an HTML
+response without reloading the whole page.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-72">73B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Modify our user registration form to submit through HTMX.</li>
+<li>Generate the server response using htpy.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-72">73C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Submit the form and verify that the new user appears without a
+complete page reload.</p>
+<h4 id="section-74-htmx-validation-feedback">Section 74: HTMX validation
+feedback</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-73">74A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how server-side validation results can be returned as
+HTML.</li>
+<li>Explain why validation must happen on the server even when the
+browser performs its own checks.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-73">74B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Modify the registration form to display validation messages using
+HTMX.</li>
+<li>Use FastAPI for validation and htpy to generate the messages.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-73">74C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Submit invalid information.</li>
+<li>Verify that useful error messages appear and that invalid records
+are not saved.</li>
+</ul>
+<h4 id="section-75-dynamic-search">Section 75: Dynamic search</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-74">75A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how dynamic search works.</li>
+<li>Introduce the idea of sending search text to the server and
+returning matching records.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-74">75B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a search field for our user list.</li>
+<li>Use HTMX to send search requests to FastAPI.</li>
+<li>Retrieve matching records from SQLite and generate the results using
+htpy.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-74">75C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Search for existing names, partial names and names that do not
+exist.</li>
+<li>Verify that results update correctly.</li>
+</ul>
+<h4 id="section-76-pagination">Section 76: Pagination</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-75">76A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain pagination.</li>
+<li>Describe why applications divide large collections of records into
+smaller pages.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-75">76B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create pagination for the user list.</li>
+<li>Use HTMX to request the next page and update the displayed
+records.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-75">76C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create enough sample records to fill multiple pages.</li>
+<li>Verify that moving between pages displays the correct records
+without a full-page reload.</li>
+</ul>
+<h4 id="section-77-inline-editing">Section 77: Inline editing</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-76">77A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain inline editing.</li>
+<li>Describe how an application can allow someone to edit a record
+directly within a table or list.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-76">77B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Allow a user record to be edited directly in our table.</li>
+<li>Use HTMX to display an editing form and submit the changes.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-76">77C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Edit a record and verify that the new information appears in the
+table and persists in SQLite.</p>
+<h4 id="section-78-consolidate-htmx">Section 78: Consolidate HTMX</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-77">78A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review the role of HTMX.</li>
+<li>Explain when we should use HTMX and when a normal page request is
+simpler.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-77">78B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review the application and implement any remaining useful
+server-driven interactions.</li>
+<li>Avoid adding unnecessary AJAX or JavaScript code.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-77">78C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test forms, search, pagination and inline editing.</li>
+<li>Verify that every HTMX endpoint returns the correct HTML
+fragment.</li>
+</ul>
+<h3 id="phase-9-introducing-alpine.js">Phase 9: Introducing
+Alpine.js</h3>
+<p><strong>Objective:</strong> Add small interactive features that do
+not require a server request.</p>
+<h4 id="section-79-what-is-alpine.js">Section 79: What is
+Alpine.js?</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-78">79A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce Alpine.js.</li>
+<li>Explain that it adds small interactive behaviours directly to
+HTML.</li>
+<li>Explain the difference between HTMX, which communicates with the
+server, and Alpine.js, which manages local browser interactions.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-78">79B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Create a small Alpine.js example that opens and closes a message when
+a button is clicked.</p>
+<h5 id="c.-how-do-i-tell-its-working-78">79C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Open the page and test the button.</li>
+<li>Verify that the message appears and disappears without a server
+request.</li>
+</ul>
+<h4 id="section-80-adding-alpine.js">Section 80: Adding Alpine.js</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-79">80A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how Alpine.js is loaded in the browser.</li>
+<li>Introduce its basic declarative HTML attributes.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-79">80B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Add Alpine.js to our common application layout.</li>
+<li>Create a simple interactive component.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-79">80C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Verify that the component responds to user actions.</li>
+<li>Check the browser console for errors.</li>
+</ul>
+<h4 id="section-81-dropdown-menus">Section 81: Dropdown menus</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-80">81A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how dropdown menus work.</li>
+<li>Introduce the idea of an open or closed state.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-80">81B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a dropdown menu using Alpine.js and Chota.</li>
+<li>Allow the menu to open and close.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-80">81C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Click the menu button several times.</li>
+<li>Verify that the menu opens and closes correctly and can be operated
+using the keyboard.</li>
+</ul>
+<h4 id="section-82-modal-dialogs">Section 82: Modal dialogs</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-81">82A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what a modal dialog is and when applications use one.</li>
+<li>Explain the importance of keyboard focus and accessible
+controls.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-81">82B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a modal dialog using Alpine.js.</li>
+<li>Allow the user to open and close it.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-81">82C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Verify that the modal opens and closes, and that keyboard users can
+interact with it appropriately.</p>
+<h4 id="section-83-tabs-and-accordions">Section 83: Tabs and
+accordions</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-82">83A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain tabs and accordions.</li>
+<li>Describe how they organize information without displaying everything
+simultaneously.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-82">83B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Create a tab interface and an expandable accordion using
+Alpine.js.</p>
+<h5 id="c.-how-do-i-tell-its-working-82">83C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Select each tab and expand and collapse each section.</li>
+<li>Verify that the correct content is displayed.</li>
+</ul>
+<h4 id="section-84-confirmation-dialogs">Section 84: Confirmation
+dialogs</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-83">84A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain why applications ask users to confirm destructive actions
+such as deleting records.</li>
+<li>Explain the difference between showing a dialog and performing the
+deletion.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-83">84B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Add a delete confirmation dialog to our records table.</li>
+<li>Use Alpine.js to control the dialog and HTMX to send the deletion
+request.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-83">84C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test cancelling and confirming deletion.</li>
+<li>Verify that cancelling leaves the record unchanged and confirming
+removes it from SQLite.</li>
+</ul>
+<h4 id="section-85-browser-side-state">Section 85: Browser-side
+state</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-84">85A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what application state means.</li>
+<li>Distinguish between temporary browser state, information on the
+server and permanent database information.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-84">85B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a small Alpine.js component that remembers whether a panel is
+open.</li>
+<li>Explain why this temporary state does not need to be saved to
+SQLite.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-84">85C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Interact with the component and verify that its display changes
+without sending a server request.</p>
+<h4 id="section-86-improve-frontend-interactions">Section 86: Improve
+frontend interactions</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-85">86A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review the types of interactions appropriate for Alpine.js.</li>
+<li>Explain why simple browser interactions should not automatically
+involve the server.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-85">86B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review our application and improve dropdowns, dialogs and small
+interface interactions.</li>
+<li>Only add Alpine.js where it genuinely improves usability.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-85">86C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Test each interaction and verify that unnecessary server requests are
+not being made.</p>
+<h4 id="section-87-understand-frontend-responsibilities">Section 87:
+Understand frontend responsibilities</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-86">87A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain the responsibilities of HTML, htpy, Chota, HTMX and
+Alpine.js.</li>
+<li>Give examples of when each should be used.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-86">87B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review the frontend code and organize it according to these
+responsibilities.</li>
+<li>Avoid duplicating functionality.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-86">87C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Demonstrate that a typical form submission uses HTMX, a dropdown uses
+Alpine.js and the HTML is generated by htpy.</p>
+<h4 id="section-88-complete-the-interactive-application">Section 88:
+Complete the interactive application</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-87">88A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review how all the frontend technologies work together.</li>
+<li>Explain the complete flow from browser interaction to server
+response.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-87">88B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Complete the application’s interactive features.</li>
+<li>Ensure forms, search, pagination, editing, menus and dialogs work
+together.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-87">88C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run a complete interactive application test.</li>
+<li>Identify any unfinished or broken functionality before moving
+on.</li>
+</ul>
+<h3 id="phase-10-security-testing-and-deployment">Phase 10: Security,
+testing and deployment</h3>
+<p><strong>Objective:</strong> Make the application safe, testable and
+available to users.</p>
+<h4 id="section-89-understanding-authentication">Section 89:
+Understanding authentication</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-88">89A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain authentication.</li>
+<li>Introduce user accounts, login credentials and identity
+verification.</li>
+<li>Explain the difference between authentication and
+authorization.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-88">89B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Design the registration and login workflow for our application.</li>
+<li>Identify the information required and the screens involved.</li>
+<li>Do not implement password handling yet.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-88">89C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Walk through the proposed login process and identify the expected
+outcomes for valid and invalid credentials.</p>
+<h4 id="section-90-secure-registration-and-login">Section 90: Secure
+registration and login</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-89">90A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain password hashing.</li>
+<li>Explain why applications must not store readable passwords.</li>
+<li>Introduce a reputable password-hashing library and explain the
+difference between hashing and encryption.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-89">90B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Implement registration and login.</li>
+<li>Store user accounts in SQLite and store only securely hashed
+passwords.</li>
+<li>Use our existing FastAPI and htpy architecture.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-89">90C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test registration, successful login, incorrect passwords and
+duplicate email addresses.</li>
+<li>Verify that passwords are never stored in readable form.</li>
+</ul>
+<h4 id="section-91-sessions-and-permissions">Section 91: Sessions and
+permissions</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-90">91A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how sessions allow applications to remember logged-in
+users.</li>
+<li>Introduce session cookies and basic permissions.</li>
+<li>Explain how authentication differs from authorization.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-90">91B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Implement secure session handling.</li>
+<li>Protect private application pages and create a basic distinction
+between ordinary users and administrators.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-90">91C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test access while logged out, logged in as an ordinary user and
+logged in as an administrator.</li>
+<li>Verify that permissions are enforced by the backend.</li>
+</ul>
+<h4 id="section-92-web-application-security">Section 92: Web application
+security</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-91">92A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain common web application security risks.</li>
+<li>Introduce SQL injection, cross-site scripting, cross-site request
+forgery, weak passwords and insecure cookies.</li>
+<li>Use plain-English examples.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-91">92B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review our application and implement appropriate protections.</li>
+<li>Check parameterized SQL, safe HTML generation, CSRF protection,
+session settings and password handling.</li>
+<li>Explain every security change.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-91">92C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create a security testing checklist.</li>
+<li>Verify that user input is handled safely, unauthorized users cannot
+access private pages and state-changing requests have CSRF
+protection.</li>
+</ul>
+<h4 id="section-93-introduction-to-pytest">Section 93: Introduction to
+pytest</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-92">93A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Introduce pytest.</li>
+<li>Explain what automated testing is and why developers use tests.</li>
+<li>Introduce test functions, assertions and test results.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-92">93B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Install pytest and create a simple test for one of our Python
+functions.</li>
+<li>Explain the test and the assertion.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-92">93C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<p>Run pytest and explain how to interpret passed and failed tests.</p>
+<h4 id="section-94-testing-the-application">Section 94: Testing the
+application</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-93">94A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain the difference between unit tests and integration
+tests.</li>
+<li>Explain which parts of our application each type should check.</li>
+<li>Explain why tests should be able to run repeatedly against a known
+temporary database.</li>
+<li>Do not introduce HTTP clients or browser automation yet.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-93">94B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create tests for:
+<ul>
+<li>Database operations.</li>
+<li>Input validation functions.</li>
+<li>Password hashing and verification functions.</li>
+<li>Record creation, editing and deletion at the database level.</li>
+</ul></li>
+<li>Use a separate temporary SQLite database for tests.</li>
+<li>Make each test create the data it needs and start from a known
+state.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-93">94C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the complete test suite.</li>
+<li>Explain every failure and help me fix it before continuing.</li>
+</ul>
+<h4 id="section-95-testing-client-server-interactions">Section 95:
+Testing client-server interactions</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-94">95A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain what a client-server interaction is in our application: a
+client sends an HTTP request, FastAPI runs the route, the route uses
+SQLite, and the server sends a response.</li>
+<li>Explain why testing a Python function directly does not prove that
+the route, form handling, validation, database access and response work
+together.</li>
+<li>Introduce a test client: a Python object that sends HTTP requests to
+our application and returns the response without using a real
+browser.</li>
+<li>Explain requests, responses, status codes, response bodies and
+redirects in plain English.</li>
+<li>Explain why client-server tests should use a temporary database and
+a known starting state.</li>
+<li>Explain what these tests can catch (route paths, HTTP methods, form
+field names, validation, status codes and database changes) and what
+they cannot catch (JavaScript, HTMX updates, Alpine.js behaviour and
+visual appearance).</li>
+<li>Do not introduce browser automation yet.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>A unit test can prove that our email-checking function rejects a
+malformed address. It cannot prove that submitting the registration form
+actually saves a user. A client-server test sends the same request the
+browser would send, then checks the response and the database, so it
+tests the route and all the code behind it together.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-94">95B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Use FastAPI’s test client, which is built on the httpx library, to
+send requests to the application from pytest.</li>
+<li>Create a fixture in <code>tests/conftest.py</code> that:
+<ul>
+<li>Creates a temporary SQLite database with the application’s
+schema.</li>
+<li>Points the application at that database.</li>
+<li>Provides a test client.</li>
+<li>Provides the database connection so tests can check what was
+stored.</li>
+<li>Removes the temporary database when the test finishes.</li>
+</ul></li>
+<li>Write tests that:
+<ul>
+<li>Request the homepage and check the status code and a known
+heading.</li>
+<li>Submit the registration form with valid information and check that
+the response is successful and the record exists in the temporary
+database.</li>
+<li>Submit invalid information and check that an error is reported and
+no record is saved.</li>
+<li>Request the user list and check that a known record appears in the
+response.</li>
+<li>Request an HTMX fragment endpoint and check that the response
+contains the fragment rather than a complete page.</li>
+</ul></li>
+<li>Explain <code>client.get</code> and <code>client.post</code>, how
+form data is passed, and how redirects are followed or checked.</li>
+<li>Explain why each test should create the data it needs instead of
+depending on tests that ran earlier.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<div class="sourceCode" id="cb9"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> test_register_saves_user(client, temp_db):</span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>    response <span class="op">=</span> client.post(</span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;/register&quot;</span>,</span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>        data<span class="op">=</span>{<span class="st">&quot;name&quot;</span>: <span class="st">&quot;Harper&quot;</span>, <span class="st">&quot;email&quot;</span>: <span class="st">&quot;harper@example.com&quot;</span>},</span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> response.status_code <span class="kw">in</span> (<span class="dv">200</span>, <span class="dv">303</span>)</span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>    rows <span class="op">=</span> temp_db.execute(</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>        <span class="st">&quot;SELECT name FROM users WHERE email = ?&quot;</span>,</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>        (<span class="st">&quot;harper@example.com&quot;</span>,),</span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>    ).fetchall()</span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> <span class="bu">len</span>(rows) <span class="op">==</span> <span class="dv">1</span></span></code></pre></div>
+<p><code>client</code> and <code>temp_db</code> are pytest fixtures
+defined in <code>tests/conftest.py</code>.</p>
+<h5 id="c.-how-do-i-tell-its-working-94">95C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the client-server tests with pytest and explain how to read
+passed and failed results.</li>
+<li>Explain the expected result for each test.</li>
+<li>Help me diagnose common failures:
+<ul>
+<li>A 404 means the route path or HTTP method is wrong.</li>
+<li>A 422 means the form field names or expected data types do not
+match.</li>
+<li>A 500 means the application raised an error; read the
+traceback.</li>
+<li>A database error means the temporary database was not created or the
+application is still using the real database.</li>
+<li>A test that passes alone but fails with others probably depends on
+shared state.</li>
+</ul></li>
+<li>Confirm that every route works through HTTP before adding browser
+tests.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>All tests should pass and the real <code>database/app.db</code>
+should be unchanged. If a test fails with 422, compare the field names
+in the form with the parameter names in the FastAPI route.</p>
+<h4
+id="section-96-driving-the-browser-from-python-with-playwright">Section
+96: Driving the browser from Python with Playwright</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-95">96A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain browser automation: a Python program controls a real
+browser, which sends real requests to our running FastAPI application
+and runs the page’s HTML, CSS, HTMX and Alpine.js.</li>
+<li>Introduce Playwright, a modern, widely used browser automation
+library with a Python API. Explain that it can drive Chromium, Firefox
+and WebKit.</li>
+<li>Explain the difference between the HTTP tests from the previous
+section and browser tests: HTTP tests never run JavaScript; browser
+tests see what a user sees.</li>
+<li>Introduce browser, page, locator, action, expectation, headless mode
+and auto-waiting.</li>
+<li>Explain why browser tests are slower and more fragile than HTTP
+tests, and why they should be reserved for behaviour that only a browser
+can verify: HTMX updates, Alpine.js interactions, JavaScript errors and
+visible layout.</li>
+<li>Explain why waiting for a condition is better than sleeping for a
+fixed number of seconds.</li>
+<li>Explain that the application server must be running while the
+browser tests run.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>An HTTP test can confirm that the search route returns the correct
+HTML fragment. A browser test can confirm that typing in the search box
+actually replaces the table rows without reloading the page. The browser
+test is the only one that proves HTMX and Alpine.js are working.</p>
+<h5 id="b.-what-is-the-next-thing-i-should-build-95">96B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Install Playwright and its pytest plugin, and install the Chromium
+browser.</li>
+<li>Start the FastAPI application on a known local port in a separate
+terminal.</li>
+<li>Create a test file that uses Playwright’s <code>page</code>
+fixture.</li>
+<li>Write tests that:
+<ul>
+<li>Open the homepage and check that the main heading is visible and the
+response status is 200.</li>
+<li>Fill in and submit the registration form, then check that the new
+user appears in the page without a full reload.</li>
+<li>Use the search box and check that the displayed rows update.</li>
+<li>Open and close an Alpine.js dropdown or modal.</li>
+<li>Check that the browser console reports no JavaScript errors.</li>
+</ul></li>
+<li>Use Playwright locators such as <code>get_by_role</code>,
+<code>get_by_label</code> and <code>get_by_text</code>, and auto-waiting
+expectations instead of fixed sleeps.</li>
+<li>Add a screenshot or trace on failure so a failed test shows what the
+browser saw.</li>
+<li>Explain every new import, fixture and command.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<div class="sourceCode" id="cb10"><pre
+class="sourceCode python"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> playwright.sync_api <span class="im">import</span> expect</span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>BASE_URL <span class="op">=</span> <span class="st">&quot;http://127.0.0.1:8000&quot;</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> test_home_page(page):</span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>    response <span class="op">=</span> page.goto(BASE_URL <span class="op">+</span> <span class="st">&quot;/&quot;</span>)</span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">assert</span> response.status <span class="op">==</span> <span class="dv">200</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a>    expect(page.get_by_role(<span class="st">&quot;heading&quot;</span>, level<span class="op">=</span><span class="dv">1</span>)).to_be_visible()</span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> test_registration_adds_row(page):</span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a>    page.goto(BASE_URL <span class="op">+</span> <span class="st">&quot;/register&quot;</span>)</span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>    page.get_by_label(<span class="st">&quot;Name&quot;</span>).fill(<span class="st">&quot;Harper&quot;</span>)</span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>    page.get_by_label(<span class="st">&quot;Email&quot;</span>).fill(<span class="st">&quot;harper@example.com&quot;</span>)</span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>    page.get_by_role(<span class="st">&quot;button&quot;</span>, name<span class="op">=</span><span class="st">&quot;Register&quot;</span>).click()</span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>    expect(page.get_by_text(<span class="st">&quot;harper@example.com&quot;</span>)).to_be_visible()</span></code></pre></div>
+<p><code>expect(...).to_be_visible()</code> waits automatically, so the
+test does not need <code>time.sleep</code>.</p>
+<h5 id="c.-how-do-i-tell-its-working-95">96C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the browser tests headless and with a visible browser
+(<code>--headed</code>) so I can watch what happens.</li>
+<li>Explain the expected result of each test.</li>
+<li>Help me diagnose common failures:
+<ul>
+<li>“Executable doesn’t exist” means the browser was not installed.</li>
+<li>A connection error means the FastAPI server is not running or the
+port is wrong.</li>
+<li>A timeout usually means the locator is wrong or the page did not
+update as expected.</li>
+<li>A stale element or wrong text usually means the test is reading the
+page before the server response has been applied.</li>
+<li>A test that passes alone but fails with others probably shares
+database state or uses a fixed port.</li>
+</ul></li>
+<li>Open the trace viewer or a screenshot to inspect a failure.</li>
+<li>Explain the difference between a real application bug and a timing
+problem in the test.</li>
+<li>Confirm that the browser tests cover the interactions that HTTP
+tests cannot.</li>
+</ul>
+<p><strong>Example answer:</strong></p>
+<p>The browser should open, the tests should pass without extra pauses,
+and the trace should show the same steps a user would take. If a test
+times out on the search box, check that the search input has the label
+the test is looking for.</p>
+<h4 id="section-97-understanding-hosting">Section 97: Understanding
+hosting</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-96">97A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain web application hosting.</li>
+<li>Introduce servers, hosting providers, public addresses and
+deployment.</li>
+<li>Explain the difference between running an application on my computer
+and making it available to other people.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-96">97B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Research a beginner-friendly hosting option that supports Python and
+FastAPI.</li>
+<li>Explain the requirements and costs before recommending a deployment
+approach.</li>
+<li>Do not assume I understand server administration.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-96">97C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how to verify that a hosted application is accessible
+through its public address.</li>
+<li>Describe how to distinguish a successful deployment from a server
+error.</li>
+</ul>
+<h4 id="section-98-preparing-for-production">Section 98: Preparing for
+production</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-97">98A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain the difference between development and production
+configuration.</li>
+<li>Introduce secret keys, environment variables, database file
+locations, logging and error handling.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-97">98B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Prepare our application for deployment.</li>
+<li>Review settings, static files, database locations, secure cookies
+and application startup.</li>
+<li>Do not introduce Docker or additional infrastructure unless it is
+required.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-97">98C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Run the application using production-like settings.</li>
+<li>Verify that secrets are not exposed, errors are handled
+appropriately and the database is stored in the intended persistent
+location.</li>
+</ul>
+<h4 id="section-99-deployment-and-backups">Section 99: Deployment and
+backups</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-98">99A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Explain how deployment works and why a database backup is
+important.</li>
+<li>Explain SQLite’s strengths and limitations, particularly around
+simultaneous writes and storage persistence on hosting services.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-98">99B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Guide me through deploying our application.</li>
+<li>Set up an appropriate persistent location for the SQLite database
+and document how to back it up and restore it.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-98">99C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Test the public application.</li>
+<li>Create a record, restart or redeploy the application as appropriate,
+and verify that the record remains available.</li>
+<li>Test restoring a backup in a safe environment.</li>
+</ul>
+<h4 id="section-100-final-review-and-documentation">Section 100: Final
+review and documentation</h4>
+<h5 id="a.-what-is-the-next-concept-i-need-to-understand-99">100A. What
+is the next concept I need to understand?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Review the complete application architecture.</li>
+<li>Explain how every technology contributes to the final
+application.</li>
+<li>Identify the most important things I should understand to maintain
+the application independently.</li>
+</ul>
+<h5 id="b.-what-is-the-next-thing-i-should-build-99">100B. What is the
+next thing I should build?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Create comprehensive project documentation.</li>
+<li>Include:
+<ul>
+<li>Application purpose.</li>
+<li>Technology choices.</li>
+<li>Installation instructions.</li>
+<li>Project structure.</li>
+<li>Database structure.</li>
+<li>How to run the application.</li>
+<li>How to add functionality.</li>
+<li>How to test it.</li>
+<li>How to deploy it.</li>
+<li>How to back it up.</li>
+</ul></li>
+<li>Write for a beginner.</li>
+</ul>
+<h5 id="c.-how-do-i-tell-its-working-99">100C. How do I tell it’s
+working?</h5>
+<p><strong>Prompt:</strong></p>
+<ul>
+<li>Perform a final acceptance review.</li>
+<li>Verify that:
+<ul>
+<li>The application starts correctly.</li>
+<li>Users can register and log in.</li>
+<li>Records can be created, viewed, edited and deleted.</li>
+<li>Search and pagination work.</li>
+<li>HTMX interactions work.</li>
+<li>Alpine.js interactions work.</li>
+<li>SQLite data persists.</li>
+<li>Security protections are in place.</li>
+<li>Automated tests pass.</li>
+<li>Documentation is complete.</li>
+</ul></li>
+<li>Produce a final report showing completed features, known limitations
+and recommended future improvements.</li>
+</ul>
+<h2 id="part-3-final-technology-choices-and-justifications">Part 3:
+Final technology choices and justifications</h2>
+<h3 id="python">Python</h3>
+<p>Python is our programming language.</p>
+<p>It is readable, widely supported and suitable for learning and
+building web applications.</p>
+<h3 id="fastapi">FastAPI</h3>
+<p>FastAPI receives requests from the browser and executes the Python
+code that handles application functionality.</p>
+<p>It is lightweight and does not force us to adopt an extensive
+collection of integrated framework features.</p>
+<h3 id="sqlite">SQLite</h3>
+<p>SQLite stores information in a local database file.</p>
+<p>We deliberately avoid PostgreSQL because a separate database server
+introduces installation, configuration and administration
+responsibilities.</p>
+<p>SQLite is suitable for learning and many small applications. Its
+write-concurrency and hosting-storage limitations must be considered
+when deploying.</p>
+<h3 id="pypika">PyPika</h3>
+<p>PyPika constructs SQL queries.</p>
+<p>Python’s built-in sqlite3 library executes them.</p>
+<p>This avoids a full ORM and keeps database operations visible.</p>
+<p>We use parameterized SQL for user-supplied values. Query construction
+must never be confused with safe parameter binding.</p>
+<h3 id="htpy">htpy</h3>
+<p>htpy generates HTML using Python.</p>
+<p>It replaces Jinja2 and allows us to organize HTML into reusable
+Python functions.</p>
+<h3 id="htmx">HTMX</h3>
+<p>HTMX allows the browser to request information from the server and
+update portions of a webpage.</p>
+<p>It avoids the need for a separate frontend application.</p>
+<h3 id="alpine.js">Alpine.js</h3>
+<p>Alpine.js handles small browser interactions such as dropdowns,
+dialogs and tabs.</p>
+<p>It complements HTMX rather than replacing it.</p>
+<h3 id="chota">Chota</h3>
+<p>Chota provides basic CSS styling and layout utilities without
+requiring the complexity of a large utility-first framework.</p>
+<h3 id="pytest">pytest</h3>
+<p>pytest allows us to automatically check that our application behaves
+correctly.</p>
+<h3 id="playwright">Playwright</h3>
+<p>Playwright controls a real browser from Python.</p>
+<p>It lets us test the parts of an application that only work in a
+browser: HTMX updates, Alpine.js interactions and JavaScript errors.</p>
+<p>Its automatic waiting makes browser tests more reliable than tests
+that pause for a fixed number of seconds.</p>
+<h2 id="part-4-the-final-project-structure">Part 4: The final project
+structure</h2>
+<p>The project should remain simple.</p>
+<pre class="text"><code>project/
+├── app/
+│   ├── main.py
+│   ├── config.py
+│   ├── database.py
+│   ├── queries.py
+│   ├── components.py
+│   ├── pages.py
+│   ├── routes/
+│   │   ├── auth.py
+│   │   ├── users.py
+│   │   └── dashboard.py
+│   └── static/
+│       ├── css/
+│       ├── js/
+│       └── images/
+├── database/
+│   └── app.db
+├── tests/
+├── .env.example
+├── .gitignore
+├── requirements.txt
+└── README.md</code></pre>
+<p>This is a suggested final structure, not something that must be
+created at the beginning. Files and folders should be introduced only
+when their purpose has been explained.</p>
+<h2 id="part-5-the-ai-tutors-permanent-instructions">Part 5: The AI
+tutor’s permanent instructions</h2>
+<p>Use these instructions alongside every one of the 300 prompts.</p>
+<h3 id="teaching-behaviour">Teaching behaviour</h3>
+<ul>
+<li>Teach before implementing.</li>
+<li>Introduce terminology before using it.</li>
+<li>Explain concepts in ordinary language.</li>
+<li>Use analogies and small examples.</li>
+<li>Never assume previous professional development experience.</li>
+<li>Never introduce a future technology prematurely.</li>
+</ul>
+<h3 id="development-behaviour">Development behaviour</h3>
+<ul>
+<li>Work with the existing project.</li>
+<li>Preserve working code.</li>
+<li>Make small, understandable changes.</li>
+<li>Explain each new file.</li>
+<li>Explain each new dependency.</li>
+<li>Avoid unnecessary abstraction.</li>
+<li>Avoid introducing additional frameworks.</li>
+<li>Never change the agreed technology stack without asking.</li>
+</ul>
+<h3 id="testing-behaviour">Testing behaviour</h3>
+<ul>
+<li>Every feature must have a clear success criterion.</li>
+<li>Explain how to run the test.</li>
+<li>Explain the expected result.</li>
+<li>Diagnose failures before proceeding.</li>
+<li>Use automated tests where appropriate.</li>
+<li>Test at the level closest to the problem: unit tests for logic, HTTP
+tests for routes and browser tests for behaviour that requires
+JavaScript.</li>
+<li>Do not claim something works without verifying it.</li>
+</ul>
+<h3 id="progress-tracking">Progress tracking</h3>
+<p><strong>At the end of every completed section, maintain a short
+progress record containing:</strong></p>
+<ul>
+<li>Concepts learned.</li>
+<li>Features built.</li>
+<li>Tests completed.</li>
+<li>Files changed.</li>
+<li>Outstanding problems.</li>
+<li>The next section to complete.</li>
+</ul>
+<p>This progress record should be retained in the project documentation
+so that a new AI conversation can continue the learning journey without
+losing context.</p>
 </body>
 </html>
