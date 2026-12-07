@@ -134,9 +134,7 @@ The AI should act as a testing coach.
 #### Section 1: What is a web application?
 
 <details>
-<summary>1A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - I want to build a web application with your assistance, but I am a beginner.
 - Explain what a web application is.
@@ -164,9 +162,7 @@ When you register, the browser sends your details to the server. The server chec
 </details>
 
 <details>
-<summary>1B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Help me sketch the basic structure of the application we intend to build.
 - Describe its main screens and what users will be able to do.
@@ -190,9 +186,7 @@ Out of scope for now: password reset, email confirmation, search, multiple user 
 </details>
 
 <details>
-<summary>1C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Review the application description.
 - Give me a checklist to verify that I understand the difference between a website and a web application and can describe the purpose of each proposed screen.
@@ -224,9 +218,7 @@ When you can answer all five comfortably, this section is complete.
 #### Section 2: How the internet works
 
 <details>
-<summary>2A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how information travels between a web browser and a web server.
 - Introduce URLs, HTTP, requests and responses.
@@ -273,9 +265,7 @@ We have not used any programming framework here; this is how the web works under
 </details>
 
 <details>
-<summary>2B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Help me create a simple diagram showing how someone opens our application in a browser.
 - Show the browser, internet connection, server and returned webpage.
@@ -314,9 +304,7 @@ The round trip is quick but not instant. The important idea is that the browser 
 </details>
 
 <details>
-<summary>2C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Explain how I can observe requests and responses when visiting an ordinary website.
 - Show me how to use the browser's developer tools to inspect a webpage request and its response status.
@@ -349,9 +337,7 @@ When you can find a 200 response and open its body, you have verified that you c
 #### Section 3: Introduction to HTML
 
 <details>
-<summary>3A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce HTML (HyperText Markup Language).
 - Explain that HTML describes the structure and content of webpages.
@@ -394,9 +380,7 @@ HTML describes structure and meaning. We will add appearance and behaviour in la
 </details>
 
 <details>
-<summary>3B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Help me create my first HTML page.
 - Create a file called index.html containing:
@@ -446,9 +430,7 @@ Save the file. The indentation is for humans; the browser does not require it, b
 </details>
 
 <details>
-<summary>3C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to open the HTML file in my browser.
 - Explain what I should see and how to diagnose problems if the page does not display correctly.
@@ -486,9 +468,7 @@ The link does nothing because `#` is a placeholder. The button does nothing beca
 #### Section 4: Introduction to CSS
 
 <details>
-<summary>4A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce CSS (Cascading Style Sheets).
 - Explain that CSS controls the appearance of HTML.
@@ -533,9 +513,7 @@ We will attach a stylesheet to the existing `index.html` next.
 </details>
 
 <details>
-<summary>4B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Add a CSS file called style.css to our project.
 - Use it to change the colours, fonts, spacing and appearance of the existing HTML page.
@@ -600,9 +578,7 @@ Save both files and reload the page. The HTML has not changed its meaning; CSS h
 </details>
 
 <details>
-<summary>4C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to verify that the CSS file is loading.
 - Explain how to use the browser's developer tools to inspect an element and identify styling problems.
@@ -635,9 +611,7 @@ When the heading is blue and the Network tab shows `style.css` with status 200, 
 #### Section 5: Responsive web design
 
 <details>
-<summary>5A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain responsive web design.
 - Explain why a webpage must adapt to different screen sizes.
@@ -679,9 +653,7 @@ Think of water poured into different containers: the water takes the shape of th
 </details>
 
 <details>
-<summary>5B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Modify our existing webpage so that it works on desktop and mobile.
 - Use a flexible layout and a simple CSS media query.
@@ -746,9 +718,7 @@ Save and reload, then resize the window. The content should reflow rather than o
 </details>
 
 <details>
-<summary>5C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to test the page at different screen widths using browser developer tools.
 - Explain what successful responsive behaviour looks like.
@@ -784,9 +754,7 @@ If something overflows, use the Elements panel to find the element with a fixed 
 #### Section 6: Introduction to JavaScript
 
 <details>
-<summary>6A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce JavaScript.
 - Explain how it allows webpages to respond to user actions.
@@ -825,9 +793,7 @@ The division of labour is worth remembering. HTML is the structure of a house, C
 </details>
 
 <details>
-<summary>6B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Add a small JavaScript file to our existing webpage.
 - Create a button that displays a message when clicked.
@@ -887,9 +853,7 @@ Save both files and reload the page.
 </details>
 
 <details>
-<summary>6C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to test both JavaScript interactions.
 - Explain how to identify JavaScript errors in the browser console.
@@ -923,9 +887,7 @@ Use `console.log(someValue);` in the script to print values while testing. Remov
 #### Section 7: Understanding frontend and backend
 
 <details>
-<summary>7A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain frontend and backend development.
 - Introduce the browser as the place where the frontend runs and the server as the place where backend code runs.
@@ -954,9 +916,7 @@ We have not written either half yet. The next step is to draw where each technol
 </details>
 
 <details>
-<summary>7B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a diagram illustrating the frontend and backend of our planned application.
 - Show where HTML, CSS and JavaScript run, and where Python and the database will eventually run.
@@ -1007,9 +967,7 @@ We will implement only the frontend pieces first. The backend and database parts
 </details>
 
 <details>
-<summary>7C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Ask me to describe the responsibilities of the frontend and backend using our login example.
 - Correct any misunderstandings.
@@ -1049,9 +1007,7 @@ When you can explain all six, you understand the split well enough to continue.
 #### Section 8: Introduction to databases
 
 <details>
-<summary>8A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what a database is and why applications need one.
 - Introduce tables, rows, columns, records and primary keys.
@@ -1086,9 +1042,7 @@ A database also lets us ask questions: "show every user created this month" or "
 </details>
 
 <details>
-<summary>8B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Design a simple users table on paper.
 - Include an ID, name, email address and account creation date.
@@ -1121,9 +1075,7 @@ The table is deliberately small. We can add columns later when a real need appea
 </details>
 
 <details>
-<summary>8C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Give me a small exercise to check that I understand tables, rows, columns and primary keys.
 
@@ -1170,9 +1122,7 @@ If you can answer these, you understand the vocabulary. A common mistake is to c
 #### Section 9: Introduction to Python
 
 <details>
-<summary>9A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce Python as the programming language we will use for the backend.
 - Explain what programming means and introduce variables, strings, numbers, Boolean values and functions.
@@ -1218,9 +1168,7 @@ We will use these ideas in a small program next.
 </details>
 
 <details>
-<summary>9B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a simple Python program that stores a user's name, age and email address.
 - Display those values on the screen.
@@ -1265,9 +1213,7 @@ Save the file. The name matters only in that you must use the same name when run
 </details>
 
 <details>
-<summary>9C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to run the program and verify its output.
 - Explain how to recognize common errors such as misspelled variable names.
@@ -1305,9 +1251,7 @@ Read tracebacks from the bottom up: the last line names the error, and the lines
 #### Section 10: Putting the concepts together
 
 <details>
-<summary>10A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Review everything learned so far.
 - Explain how a browser, HTML, CSS, JavaScript, Python, a server and a database eventually work together.
@@ -1348,9 +1292,7 @@ The important habit is to follow one action through all the pieces. When somethi
 </details>
 
 <details>
-<summary>10B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a simple written blueprint for our application.
 - Describe the pages, information and actions it will support.
@@ -1381,9 +1323,7 @@ The scope is small on purpose. Each screen has one job, and each rule is testabl
 </details>
 
 <details>
-<summary>10C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Review the blueprint and create a list of requirements that can be tested later.
 - Explain how we will know when each feature is complete.
@@ -1437,9 +1377,7 @@ A feature is complete only when its test passes from a clean starting state, not
 #### Section 11: Understanding the terminal
 
 <details>
-<summary>11A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what a terminal is.
 - Introduce commands, directories, file paths and the current working directory.
@@ -1471,9 +1409,7 @@ Think of the terminal as a conversation with the computer: you type a request, t
 </details>
 
 <details>
-<summary>11B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Guide me through creating a project folder using the terminal.
 - Show how to enter the folder, list its contents and create another folder inside it.
@@ -1517,9 +1453,7 @@ Use `pwd` (macOS/Linux) or `Get-Location` (Windows) to confirm where you are. Pa
 </details>
 
 <details>
-<summary>11C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to verify that the project folder and notes folder exist.
 - Explain what to do if a command is not recognized.
@@ -1550,9 +1484,7 @@ When `ls` shows the `notes` folder and `pwd` shows the expected path, this step 
 #### Section 12: Installing Python
 
 <details>
-<summary>12A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how Python is installed and how the computer executes Python programs.
 - Explain the difference between Python source code and the Python interpreter.
@@ -1583,9 +1515,7 @@ The source file is yours to edit. The interpreter is a tool you install once and
 </details>
 
 <details>
-<summary>12B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Guide me through installing Python on my operating system.
 - Show me how to create a file called hello.py containing a simple message.
@@ -1627,9 +1557,7 @@ This is the traditional first program because it proves the toolchain works: you
 </details>
 
 <details>
-<summary>12C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to run the Python program from the terminal.
 - Explain how to verify the Python version.
@@ -1682,9 +1610,7 @@ When the output is exactly `Hello, world!` and the version command reports Pytho
 #### Section 13: Installing a code editor
 
 <details>
-<summary>13A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what a code editor is and why developers use one.
 - Introduce Visual Studio Code as our chosen editor.
@@ -1713,9 +1639,7 @@ Think of the editor as a notebook and Python as the kitchen. Writing a recipe in
 </details>
 
 <details>
-<summary>13B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Guide me through installing Visual Studio Code.
 - Open our project folder, create a Python file and enter a simple program.
@@ -1751,9 +1675,7 @@ If the Explorer is not visible, choose **View → Explorer**. If the file is not
 </details>
 
 <details>
-<summary>13C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to save the file and run it from the terminal.
 - Explain how to confirm that the correct project folder is open.
@@ -1795,9 +1717,7 @@ When the message appears and the folder checks agree, the editor and terminal ar
 #### Section 14: Understanding Python packages
 
 <details>
-<summary>14A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what a Python package is.
 - Introduce reusable libraries and explain why programmers install packages instead of writing every feature themselves.
@@ -1837,9 +1757,7 @@ We will install one small, harmless package next to see the process.
 </details>
 
 <details>
-<summary>14B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Demonstrate installing a small, harmless Python package in our project environment.
 - Show how to check that it is installed.
@@ -1876,9 +1794,7 @@ If the terminal cannot reach the network, check your internet connection and any
 </details>
 
 <details>
-<summary>14C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to inspect the installed package and import it from Python.
 - Explain how to diagnose an installation failure.
@@ -1923,9 +1839,7 @@ When `import requests` runs without error, the installation is verified.
 #### Section 15: Understanding virtual environments
 
 <details>
-<summary>15A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what a Python virtual environment is.
 - Explain why different projects may need different package versions.
@@ -1951,9 +1865,7 @@ We will create one for our application next. We will not commit `.venv` to versi
 </details>
 
 <details>
-<summary>15B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a virtual environment for our application.
 - Show how to activate and deactivate it on my operating system.
@@ -2018,9 +1930,7 @@ Then try activating again. If activation seems to work but the prompt does not c
 </details>
 
 <details>
-<summary>15C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Show me how to confirm that the virtual environment is active and that Python packages are being installed into it.
 
@@ -2068,9 +1978,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 #### Section 16: Organizing project files
 
 <details>
-<summary>16A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain why applications use folders and separate files.
 - Introduce Python files, HTML files, CSS files, JavaScript files and configuration files.
@@ -2079,9 +1987,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>16B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a simple project folder structure.
 - Include only the files and folders that we currently need.
@@ -2090,9 +1996,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>16C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Check the project structure and verify that each file is in the correct location.
 - Explain how to open and edit each file in Visual Studio Code.
@@ -2102,9 +2006,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 #### Section 17: Understanding application configuration
 
 <details>
-<summary>17A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain application configuration and environment variables.
 - Introduce the idea that settings such as application mode, database location and secret keys should be configurable without changing source code.
@@ -2113,9 +2015,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>17B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create an example .env.example file and a simple configuration approach.
 - Explain which values belong in configuration and which belong in application code.
@@ -2124,9 +2024,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>17C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Demonstrate changing a harmless application setting and verifying that the application reads the new value.
 - Explain how to ensure real secret files are excluded from version control.
@@ -2136,9 +2034,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 #### Section 18: Verify the development environment
 
 <details>
-<summary>18A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how all our development tools fit together.
 - Review Python, the virtual environment, Visual Studio Code and the terminal.
@@ -2146,9 +2042,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>18B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a simple Python program in our project.
 - Save it and document how to run it.
@@ -2156,9 +2050,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>18C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Perform a complete environment check.
 - Verify that Python runs, the virtual environment activates and the editor opens the project.
@@ -2173,9 +2065,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 #### Section 19: Python data types
 
 <details>
-<summary>19A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain Python data types.
 - Introduce strings, integers, floating-point numbers and Boolean values.
@@ -2184,9 +2074,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>19B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a Python program that stores a person's name, age, email address and account status.
 - Display each value with a descriptive label.
@@ -2194,9 +2082,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>19C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the program and verify that each value displays correctly.
 - Demonstrate what happens when a number is accidentally treated as text.
@@ -2206,9 +2092,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 #### Section 20: Python decisions
 
 <details>
-<summary>20A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain conditional statements using if, elif and else.
 - Show how a program chooses between different actions.
@@ -2216,9 +2100,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>20B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a program that checks whether a user is old enough to access a fictional service.
 - Use simple conditions and explain the code.
@@ -2226,9 +2108,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>20C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test the program with values above, below and equal to the required age.
 - Explain the expected output.
@@ -2238,9 +2118,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 #### Section 21: Python loops
 
 <details>
-<summary>21A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what loops are.
 - Introduce for and while loops.
@@ -2249,9 +2127,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>21B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a program that displays a list of five users using a loop.
 - Explain how the loop processes each user.
@@ -2259,9 +2135,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>21C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the program and verify that every user is displayed once.
 - Explain what could cause an infinite loop.
@@ -2271,9 +2145,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 #### Section 22: Python functions
 
 <details>
-<summary>22A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain functions and why they are useful.
 - Introduce function names, arguments, return values and function calls.
@@ -2281,9 +2153,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>22B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create functions that:
   - Format a person's name.
@@ -2294,9 +2164,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>22C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Call each function with different values.
 - Show me how to recognize a correct return value and a missing return statement.
@@ -2306,9 +2174,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 #### Section 23: Lists and dictionaries
 
 <details>
-<summary>23A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain Python lists and dictionaries.
 - Show how lists hold multiple items and dictionaries associate names with values.
@@ -2316,9 +2182,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>23B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a list of dictionaries representing five users.
 - Demonstrate adding a user, finding a user and updating a user's information.
@@ -2326,9 +2190,7 @@ When `which python` points into `.venv` and `pip show` reports a location inside
 </details>
 
 <details>
-<summary>23C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Run the program and verify that additions and updates produce the expected results.
 
@@ -2337,9 +2199,7 @@ Run the program and verify that additions and updates produce the expected resul
 #### Section 24: Python modules
 
 <details>
-<summary>24A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain Python modules.
 - Explain how functions can be placed in separate files and imported into another file.
@@ -2347,9 +2207,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>24B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create two Python files.
 - Put a few reusable functions in one file and import them into the other.
@@ -2358,9 +2216,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>24C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the main file and verify that the imported functions work.
 - Explain common import-path errors.
@@ -2370,9 +2226,7 @@ Run the program and verify that additions and updates produce the expected resul
 #### Section 25: Python error handling
 
 <details>
-<summary>25A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain Python errors and exceptions.
 - Introduce try, except and finally.
@@ -2381,9 +2235,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>25B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a program that asks for a number and handles invalid input without crashing.
 - Explain how the error-handling code works.
@@ -2391,9 +2243,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>25C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test valid input, invalid text and empty input.
 - Explain the expected result in each case.
@@ -2403,9 +2253,7 @@ Run the program and verify that additions and updates produce the expected resul
 #### Section 26: Reading and writing files
 
 <details>
-<summary>26A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how Python reads and writes files.
 - Introduce file paths, opening files, reading contents and saving contents.
@@ -2413,9 +2261,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>26B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a program that writes a person's name to a text file and then reads it back.
 - Explain the file operations.
@@ -2423,9 +2269,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>26C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the program and verify that the file is created and contains the expected information.
 - Explain what happens if the file cannot be found.
@@ -2435,9 +2279,7 @@ Run the program and verify that additions and updates produce the expected resul
 #### Section 27: Input validation
 
 <details>
-<summary>27A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain why programs must validate information supplied by users.
 - Introduce required fields, allowed values and basic email validation.
@@ -2445,9 +2287,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>27B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a Python function that checks whether a registration record contains a name and a valid-looking email address.
 - Explain the limitations of simple email validation.
@@ -2455,9 +2295,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>27C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test valid information, missing information and incorrectly formatted email addresses.
 - Show the expected results.
@@ -2467,9 +2305,7 @@ Run the program and verify that additions and updates produce the expected resul
 #### Section 28: Build a command-line application
 
 <details>
-<summary>28A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain CRUD operations: Create, Read, Update and Delete.
 - Explain why most information-management applications need these four operations.
@@ -2477,9 +2313,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>28B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Build a small command-line application that allows someone to add, view, edit and delete records.
 - Use lists, dictionaries, functions and loops.
@@ -2488,9 +2322,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>28C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Provide a complete test sequence demonstrating all four operations.
 - Explain the expected output after each action.
@@ -2504,9 +2336,7 @@ Run the program and verify that additions and updates produce the expected resul
 #### Section 29: Understanding SQL
 
 <details>
-<summary>29A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce SQL.
 - Explain that it is a language used to communicate with relational databases.
@@ -2515,9 +2345,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>29B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Write a few simple SQL statements using a hypothetical users table.
 - Explain each statement without executing it yet.
@@ -2525,9 +2353,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>29C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Give me small SQL reading exercises.
 - Ask me to identify what each query would do and explain the correct answer.
@@ -2537,9 +2363,7 @@ Run the program and verify that additions and updates produce the expected resul
 #### Section 30: Introduction to SQLite
 
 <details>
-<summary>30A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce SQLite.
 - Explain that it is a relational database stored in a file.
@@ -2548,9 +2372,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>30B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a SQLite database file for our application.
 - Use a simple Python example to open the database.
@@ -2559,9 +2381,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>30C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to verify that the database file exists and that Python can open it.
 - Explain how to diagnose permission and file-path problems.
@@ -2571,9 +2391,7 @@ Run the program and verify that additions and updates produce the expected resul
 #### Section 31: Database tables
 
 <details>
-<summary>31A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain database tables, columns, rows, primary keys and data types.
 - Introduce basic SQL table creation.
@@ -2581,9 +2399,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>31B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a users table in our SQLite database.
 - Include an integer ID, name, email address and creation date.
@@ -2592,9 +2408,7 @@ Run the program and verify that additions and updates produce the expected resul
 </details>
 
 <details>
-<summary>31C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Show me how to inspect the database and verify that the users table exists with the correct columns.
 
@@ -2603,9 +2417,7 @@ Show me how to inspect the database and verify that the users table exists with 
 #### Section 32: Adding records
 
 <details>
-<summary>32A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how INSERT statements add records to a database.
 - Explain the difference between a column and the value inserted into it.
@@ -2613,9 +2425,7 @@ Show me how to inspect the database and verify that the users table exists with 
 </details>
 
 <details>
-<summary>32B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Insert three example users into our SQLite users table.
 - Explain the SQL statement and how SQLite generates primary keys.
@@ -2623,9 +2433,7 @@ Show me how to inspect the database and verify that the users table exists with 
 </details>
 
 <details>
-<summary>32C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Retrieve the inserted records and verify that all three appear correctly.
 
@@ -2634,9 +2442,7 @@ Retrieve the inserted records and verify that all three appear correctly.
 #### Section 33: Retrieving records
 
 <details>
-<summary>33A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain SQL SELECT statements.
 - Introduce WHERE, ORDER BY and LIMIT.
@@ -2645,18 +2451,14 @@ Retrieve the inserted records and verify that all three appear correctly.
 </details>
 
 <details>
-<summary>33B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 Create queries that retrieve all users, retrieve one user by ID and retrieve users in alphabetical order.
 
 </details>
 
 <details>
-<summary>33C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run each query and verify that the correct records are returned.
 - Explain how to identify incorrect filtering conditions.
@@ -2666,9 +2468,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 34: Updating and deleting records
 
 <details>
-<summary>34A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain SQL UPDATE and DELETE.
 - Explain why WHERE conditions are important and what can happen if they are omitted.
@@ -2676,9 +2476,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>34B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Update one user's email address and delete another user's record.
 - Use explicit WHERE conditions.
@@ -2686,9 +2484,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>34C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Retrieve the affected records and verify that the update and deletion occurred correctly.
 - Explain how to avoid accidental changes to every record.
@@ -2698,9 +2494,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 35: Python sqlite3
 
 <details>
-<summary>35A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce Python's built-in sqlite3 library.
 - Explain that it allows Python programs to connect to SQLite and execute SQL.
@@ -2709,9 +2503,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>35B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a Python file that connects to our database, retrieves users and displays them.
 - Explain every line.
@@ -2719,9 +2511,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>35C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the Python program and compare its output with the records stored in SQLite.
 - Explain how to diagnose database connection errors.
@@ -2731,9 +2521,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 36: Safe database queries
 
 <details>
-<summary>36A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain SQL injection.
 - Show why directly combining user-supplied text with SQL statements can be dangerous.
@@ -2742,9 +2530,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>36B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Modify our database functions to use sqlite3 placeholders and bound parameters for all user-supplied values.
 - Explain the difference between SQL code and parameter values.
@@ -2752,9 +2538,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>36C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test ordinary input, input containing apostrophes and unusual characters.
 - Verify that the input is treated as data rather than executable SQL.
@@ -2764,9 +2548,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 37: Introduction to PyPika
 
 <details>
-<summary>37A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce PyPika as a Python SQL query builder.
 - Explain that it constructs SQL statements through Python expressions.
@@ -2776,9 +2558,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>37B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Install PyPika.
 - Create a small example that constructs a SELECT query for the users table.
@@ -2788,9 +2568,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>37C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the example and verify that PyPika generates the expected SQL.
 - Compare the generated SQL with the equivalent statement written manually.
@@ -2800,9 +2578,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 38: Combine PyPika and sqlite3
 
 <details>
-<summary>38A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how PyPika and sqlite3 work together.
 - Explain that PyPika constructs SQL while sqlite3 executes it.
@@ -2811,9 +2587,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>38B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a small database module that uses PyPika to build suitable queries and sqlite3 to execute them.
 - Support retrieving users and adding records.
@@ -2823,9 +2597,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>38C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test retrieving and inserting records.
 - Verify that the generated SQL is correct and that user-supplied values are safely bound.
@@ -2840,9 +2612,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 39: What is FastAPI?
 
 <details>
-<summary>39A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce FastAPI as our Python web framework.
 - Explain what a framework does and how FastAPI receives browser requests and returns responses.
@@ -2851,9 +2621,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>39B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a simple FastAPI application that returns a welcome message.
 - Explain the structure of the application.
@@ -2861,9 +2629,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>39C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Show me how to verify that the application can respond to a browser request.
 - Explain the expected response.
@@ -2873,9 +2639,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 40: Installing FastAPI
 
 <details>
-<summary>40A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how FastAPI is installed as a Python package.
 - Explain how it relates to our virtual environment.
@@ -2883,9 +2647,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>40B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Install FastAPI in our virtual environment.
 - Create the smallest possible application with one route.
@@ -2894,9 +2656,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>40C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Verify that FastAPI is installed and that the application imports successfully.
 - Explain common installation errors.
@@ -2906,9 +2666,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 41: Running the server
 
 <details>
-<summary>41A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce Uvicorn.
 - Explain that it runs our FastAPI application as a web server.
@@ -2917,9 +2675,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>41B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Install Uvicorn and run our application locally.
 - Explain the command used to start the server.
@@ -2927,9 +2683,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>41C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Open the application in a browser.
 - Explain how to recognize successful startup and how to diagnose port conflicts.
@@ -2939,9 +2693,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 42: Application routes
 
 <details>
-<summary>42A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what a route is in a web application.
 - Explain how URLs connect to Python functions.
@@ -2949,9 +2701,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>42B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create homepage, about and contact routes in FastAPI.
 - Return a simple response from each route.
@@ -2959,9 +2709,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>42C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Visit each URL and verify that it displays the correct response.
 - Test an unknown URL and explain the result.
@@ -2971,9 +2719,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 43: HTTP methods
 
 <details>
-<summary>43A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain HTTP GET and POST.
 - Explain why retrieving information and submitting information are different operations.
@@ -2981,9 +2727,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>43B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create one GET route and one POST route.
 - Demonstrate sending information to the POST route.
@@ -2991,9 +2735,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>43C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test both routes and explain the expected responses.
 - Show how to inspect the request method in browser developer tools.
@@ -3003,9 +2745,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 44: HTML forms and FastAPI
 
 <details>
-<summary>44A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how HTML forms send information to a web server.
 - Introduce form fields, input names and submitted values.
@@ -3013,9 +2753,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>44B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a contact form that submits a name and email address to FastAPI.
 - Display the submitted information in the response.
@@ -3023,9 +2761,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>44C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Submit different values and verify that FastAPI receives them correctly.
 - Explain how to diagnose missing form fields.
@@ -3035,9 +2771,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 45: Understanding Pydantic
 
 <details>
-<summary>45A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce Pydantic.
 - Explain that it checks whether incoming information has the expected structure and data types.
@@ -3046,9 +2780,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>45B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a simple Pydantic data model for a user with a name and email address.
 - Use it to validate a submitted request.
@@ -3056,9 +2788,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>45C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test valid and invalid data.
 - Explain the validation response and what information it provides.
@@ -3068,9 +2798,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 46: Connecting FastAPI to SQLite
 
 <details>
-<summary>46A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how a web request can cause Python to retrieve information from SQLite.
 - Introduce the idea of a database connection used by a route.
@@ -3079,9 +2807,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>46B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Connect our FastAPI application to the existing SQLite database.
 - Create a route that retrieves users and returns their information.
@@ -3090,9 +2816,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>46C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Open the route in a browser and verify that the database records are returned.
 - Explain how to diagnose database path and connection problems.
@@ -3102,9 +2826,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 47: Saving information through FastAPI
 
 <details>
-<summary>47A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain the process of saving browser-submitted information to a database.
 - Explain the responsibilities of form handling, validation and database execution.
@@ -3112,9 +2834,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>47B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a user registration form that sends information to FastAPI and saves a record in SQLite.
 - Use safe parameterized SQL.
@@ -3122,9 +2842,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>47C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Submit a new user and verify that the record appears in SQLite.
 - Submit invalid information and verify that it is rejected.
@@ -3134,9 +2852,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 48: First database-backed web application
 
 <details>
-<summary>48A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how the components we have built work together.
 - Review FastAPI, Python, SQLite, sqlite3 and PyPika.
@@ -3144,9 +2860,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>48B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Build a simple web application that allows users to add, view, edit and delete records.
 - Use our existing technologies and keep the HTML simple.
@@ -3154,9 +2868,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>48C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Provide an end-to-end test sequence covering all four operations.
 - Verify that changes persist after restarting the application.
@@ -3170,9 +2882,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 49: What is htpy?
 
 <details>
-<summary>49A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce htpy.
 - Explain that it allows Python to construct HTML elements and pages.
@@ -3182,9 +2892,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>49B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Install htpy.
 - Create a simple Python function that generates a heading and paragraph.
@@ -3193,9 +2901,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>49C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Open the route in a browser and verify that the heading and paragraph display correctly.
 - Explain how to inspect the generated HTML.
@@ -3205,9 +2911,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 50: Creating HTML elements
 
 <details>
-<summary>50A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how htpy represents HTML elements.
 - Introduce element names, nested elements and text content.
@@ -3215,9 +2919,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>50B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Use htpy to create a heading, paragraph, list and button.
 - Explain the Python syntax.
@@ -3225,9 +2927,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>50C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Display the generated page in a browser and inspect the resulting HTML.
 - Verify that the elements are nested correctly.
@@ -3237,9 +2937,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 51: HTML attributes
 
 <details>
-<summary>51A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain HTML attributes.
 - Introduce IDs, classes, links, input types and form attributes.
@@ -3248,9 +2946,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>51B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a link, button and form using htpy.
 - Add appropriate attributes to each element.
@@ -3258,9 +2954,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>51C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Inspect the generated HTML and verify that all attributes have the expected values.
 - Click the link and test the form.
@@ -3270,9 +2964,7 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 #### Section 52: Nested HTML structures
 
 <details>
-<summary>52A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how webpages contain nested elements.
 - Use an example of a page containing a header, navigation, main section and footer.
@@ -3280,18 +2972,14 @@ Create queries that retrieve all users, retrieve one user by ID and retrieve use
 </details>
 
 <details>
-<summary>52B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 Create a Python function using htpy that generates a complete basic page layout.
 
 </details>
 
 <details>
-<summary>52C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Display the page and inspect the generated HTML.
 - Verify that all sections appear in the correct order.
@@ -3301,9 +2989,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 #### Section 53: Reusable page layouts
 
 <details>
-<summary>53A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain why applications reuse common page layouts.
 - Introduce reusable Python functions and explain how they reduce duplication.
@@ -3311,9 +2997,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 </details>
 
 <details>
-<summary>53B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a reusable layout function containing the application header, navigation, main content and footer.
 - Use it on two different pages.
@@ -3321,9 +3005,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 </details>
 
 <details>
-<summary>53C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Open both pages.
 - Verify that they share the same layout but display different main content.
@@ -3333,9 +3015,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 #### Section 54: Reusable HTML components
 
 <details>
-<summary>54A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain reusable interface components.
 - Use buttons, form fields and notification messages as examples.
@@ -3343,9 +3023,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 </details>
 
 <details>
-<summary>54B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create reusable htpy functions for buttons, form fields and notifications.
 - Explain how each function accepts information and produces HTML.
@@ -3353,9 +3031,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 </details>
 
 <details>
-<summary>54C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Use the same components on multiple pages.
 - Verify that changing the component function updates every place where it is used.
@@ -3365,9 +3041,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 #### Section 55: Display database records with htpy
 
 <details>
-<summary>55A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how information retrieved from SQLite can be displayed as HTML.
 - Introduce the idea of looping through database records while generating elements.
@@ -3375,9 +3049,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 </details>
 
 <details>
-<summary>55B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a user table using htpy.
 - Retrieve users from SQLite and generate one table row for each user.
@@ -3385,9 +3057,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 </details>
 
 <details>
-<summary>55C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Compare the records in SQLite with the rows displayed in the browser.
 - Verify that all records appear correctly.
@@ -3397,9 +3067,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 #### Section 56: Forms using htpy
 
 <details>
-<summary>56A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how htpy can generate HTML forms.
 - Review input fields, labels, form actions and submission methods.
@@ -3407,9 +3075,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 </details>
 
 <details>
-<summary>56B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Replace one existing HTML form with a form generated by htpy.
 - Connect it to the existing FastAPI route.
@@ -3417,9 +3083,7 @@ Create a Python function using htpy that generates a complete basic page layout.
 </details>
 
 <details>
-<summary>56C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Submit the form and verify that FastAPI receives the information and processes it correctly.
 
@@ -3428,9 +3092,7 @@ Submit the form and verify that FastAPI receives the information and processes i
 #### Section 57: Generating partial HTML
 
 <details>
-<summary>57A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain the difference between a complete HTML page and a small HTML fragment.
 - Explain why returning only part of a page can be useful.
@@ -3438,9 +3100,7 @@ Submit the form and verify that FastAPI receives the information and processes i
 </details>
 
 <details>
-<summary>57B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a Python function that generates only the user list portion of our application.
 - Create a FastAPI route that returns this fragment.
@@ -3448,9 +3108,7 @@ Submit the form and verify that FastAPI receives the information and processes i
 </details>
 
 <details>
-<summary>57C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Inspect the response and verify that it contains only the user list rather than a complete page.
 
@@ -3459,9 +3117,7 @@ Inspect the response and verify that it contains only the user list rather than 
 #### Section 58: Consolidate htpy
 
 <details>
-<summary>58A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Review how htpy generates HTML and how it integrates with FastAPI.
 - Explain its advantages and limitations.
@@ -3469,9 +3125,7 @@ Inspect the response and verify that it contains only the user list rather than 
 </details>
 
 <details>
-<summary>58B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Convert the remaining application pages to use htpy.
 - Remove Jinja2 and unnecessary template files if any were introduced.
@@ -3479,9 +3133,7 @@ Inspect the response and verify that it contains only the user list rather than 
 </details>
 
 <details>
-<summary>58C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test every application page and verify that all HTML is generated correctly.
 - Confirm that no Jinja2 dependency remains.
@@ -3495,9 +3147,7 @@ Inspect the response and verify that it contains only the user list rather than 
 #### Section 59: What is Chota?
 
 <details>
-<summary>59A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce Chota as a lightweight CSS framework.
 - Explain how a CSS framework provides predefined styles for common webpage elements.
@@ -3506,9 +3156,7 @@ Inspect the response and verify that it contains only the user list rather than 
 </details>
 
 <details>
-<summary>59B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Add Chota's stylesheet to our application.
 - Explain how the browser loads CSS from a stylesheet.
@@ -3516,9 +3164,7 @@ Inspect the response and verify that it contains only the user list rather than 
 </details>
 
 <details>
-<summary>59C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Display a basic page and verify that Chota's styles are being applied.
 - Explain how to identify a missing stylesheet.
@@ -3528,9 +3174,7 @@ Inspect the response and verify that it contains only the user list rather than 
 #### Section 60: Basic Chota styling
 
 <details>
-<summary>60A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how Chota styles common HTML elements.
 - Introduce its basic typography, spacing and button styles.
@@ -3538,9 +3182,7 @@ Inspect the response and verify that it contains only the user list rather than 
 </details>
 
 <details>
-<summary>60B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Style our homepage using Chota.
 - Apply basic styling to headings, paragraphs, links and buttons.
@@ -3548,9 +3190,7 @@ Inspect the response and verify that it contains only the user list rather than 
 </details>
 
 <details>
-<summary>60C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Compare the page before and after Chota is applied.
 - Verify that the styles load without additional build tools.
@@ -3560,9 +3200,7 @@ Inspect the response and verify that it contains only the user list rather than 
 #### Section 61: Buttons and links
 
 <details>
-<summary>61A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how buttons and links differ.
 - Introduce Chota's button styling and common button variations.
@@ -3570,18 +3208,14 @@ Inspect the response and verify that it contains only the user list rather than 
 </details>
 
 <details>
-<summary>61B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 Create a small button library using HTML generated by htpy and classes provided by Chota.
 
 </details>
 
 <details>
-<summary>61C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Display the buttons and verify their appearance, text and behaviour.
 
@@ -3590,9 +3224,7 @@ Display the buttons and verify their appearance, text and behaviour.
 #### Section 62: Styling forms
 
 <details>
-<summary>62A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain form styling and why consistent labels, inputs and buttons matter.
 - Introduce Chota's form-related styles.
@@ -3600,9 +3232,7 @@ Display the buttons and verify their appearance, text and behaviour.
 </details>
 
 <details>
-<summary>62B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Style our registration and contact forms using Chota.
 - Keep the HTML generation in htpy.
@@ -3610,9 +3240,7 @@ Display the buttons and verify their appearance, text and behaviour.
 </details>
 
 <details>
-<summary>62C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test the forms at desktop and mobile widths.
 - Verify that labels and inputs remain readable.
@@ -3622,9 +3250,7 @@ Display the buttons and verify their appearance, text and behaviour.
 #### Section 63: Layout and grid
 
 <details>
-<summary>63A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain webpage layout and grid systems.
 - Introduce Chota's layout utilities and responsive grid features.
@@ -3632,18 +3258,14 @@ Display the buttons and verify their appearance, text and behaviour.
 </details>
 
 <details>
-<summary>63B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 Create a basic application layout with a header, navigation and content area using Chota.
 
 </details>
 
 <details>
-<summary>63C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - View the layout at several screen widths.
 - Verify that it remains readable and does not overflow.
@@ -3653,9 +3275,7 @@ Create a basic application layout with a header, navigation and content area usi
 #### Section 64: Navigation
 
 <details>
-<summary>64A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what application navigation is.
 - Describe how users move between different pages.
@@ -3664,9 +3284,7 @@ Create a basic application layout with a header, navigation and content area usi
 </details>
 
 <details>
-<summary>64B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a simple navigation menu using htpy and Chota.
 - Include links to the homepage, dashboard and records page.
@@ -3674,9 +3292,7 @@ Create a basic application layout with a header, navigation and content area usi
 </details>
 
 <details>
-<summary>64C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Click every navigation link and verify that the correct page opens.
 
@@ -3685,9 +3301,7 @@ Click every navigation link and verify that the correct page opens.
 #### Section 65: Tables
 
 <details>
-<summary>65A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain HTML tables and when they are useful.
 - Introduce table headings, rows and cells.
@@ -3695,9 +3309,7 @@ Click every navigation link and verify that the correct page opens.
 </details>
 
 <details>
-<summary>65B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Improve the appearance of our user table using Chota.
 - Keep the table generated by htpy.
@@ -3705,9 +3317,7 @@ Click every navigation link and verify that the correct page opens.
 </details>
 
 <details>
-<summary>65C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Verify that table headings and records are aligned and readable at different screen widths.
 
@@ -3716,9 +3326,7 @@ Verify that table headings and records are aligned and readable at different scr
 #### Section 66: Notifications and messages
 
 <details>
-<summary>66A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how applications communicate success, warnings and errors to users.
 - Introduce the idea of notification messages.
@@ -3726,18 +3334,14 @@ Verify that table headings and records are aligned and readable at different scr
 </details>
 
 <details>
-<summary>66B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 Create reusable notification components using htpy and Chota styles.
 
 </details>
 
 <details>
-<summary>66C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Display examples of success, warning and error notifications.
 - Verify that each is understandable and visually distinguishable.
@@ -3747,9 +3351,7 @@ Create reusable notification components using htpy and Chota styles.
 #### Section 67: Accessibility and visual clarity
 
 <details>
-<summary>67A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce web accessibility.
 - Explain why applications should be usable by people with different abilities and assistive technologies.
@@ -3757,9 +3359,7 @@ Create reusable notification components using htpy and Chota styles.
 </details>
 
 <details>
-<summary>67B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Review our forms, buttons, navigation and tables.
 - Improve labels, contrast, keyboard accessibility and page structure.
@@ -3767,9 +3367,7 @@ Create reusable notification components using htpy and Chota styles.
 </details>
 
 <details>
-<summary>67C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test navigation using only the keyboard.
 - Verify that forms have labels and that important controls can receive keyboard focus.
@@ -3779,9 +3377,7 @@ Create reusable notification components using htpy and Chota styles.
 #### Section 68: Consolidate Chota
 
 <details>
-<summary>68A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Review how Chota provides styling and how it works with htpy.
 - Explain which styling responsibilities belong to Chota and which belong to our own CSS.
@@ -3789,9 +3385,7 @@ Create reusable notification components using htpy and Chota styles.
 </details>
 
 <details>
-<summary>68B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Apply consistent styling to every application page.
 - Remove unnecessary custom CSS and any unused styling dependencies.
@@ -3799,9 +3393,7 @@ Create reusable notification components using htpy and Chota styles.
 </details>
 
 <details>
-<summary>68C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Review all pages for consistency.
 - Verify that no Tailwind dependency or unnecessary frontend build system has been introduced.
@@ -3815,9 +3407,7 @@ Create reusable notification components using htpy and Chota styles.
 #### Section 69: What is HTMX?
 
 <details>
-<summary>69A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce HTMX.
 - Explain how it allows HTML elements to send requests to the server and update part of a webpage.
@@ -3826,9 +3416,7 @@ Create reusable notification components using htpy and Chota styles.
 </details>
 
 <details>
-<summary>69B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a simple HTMX demonstration in our application.
 - Use a button to request information from FastAPI and display the response.
@@ -3836,9 +3424,7 @@ Create reusable notification components using htpy and Chota styles.
 </details>
 
 <details>
-<summary>69C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Click the button and verify that the requested content appears without a full-page reload.
 
@@ -3847,9 +3433,7 @@ Click the button and verify that the requested content appears without a full-pa
 #### Section 70: Adding HTMX
 
 <details>
-<summary>70A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how the browser loads and uses the HTMX library.
 - Explain what an HTML attribute is and how HTMX uses attributes to describe requests.
@@ -3857,9 +3441,7 @@ Click the button and verify that the requested content appears without a full-pa
 </details>
 
 <details>
-<summary>70B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Add HTMX to our common page layout.
 - Create a basic demonstration element using it.
@@ -3867,9 +3449,7 @@ Click the button and verify that the requested content appears without a full-pa
 </details>
 
 <details>
-<summary>70C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Inspect the browser network activity and verify that the HTMX request reaches FastAPI.
 
@@ -3878,9 +3458,7 @@ Inspect the browser network activity and verify that the HTMX request reaches Fa
 #### Section 71: Server-driven buttons
 
 <details>
-<summary>71A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how an HTML button can trigger a server request using HTMX.
 - Introduce the idea of a response target.
@@ -3888,9 +3466,7 @@ Inspect the browser network activity and verify that the HTMX request reaches Fa
 </details>
 
 <details>
-<summary>71B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a button that requests a small HTML fragment from FastAPI.
 - Generate the fragment using htpy.
@@ -3898,9 +3474,7 @@ Inspect the browser network activity and verify that the HTMX request reaches Fa
 </details>
 
 <details>
-<summary>71C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Click the button and verify that the response is inserted into the intended part of the page.
 
@@ -3909,9 +3483,7 @@ Click the button and verify that the response is inserted into the intended part
 #### Section 72: Understanding HTMX attributes
 
 <details>
-<summary>72A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain the HTMX attributes hx-get, hx-post, hx-target and hx-swap.
 - Show what each one does.
@@ -3919,9 +3491,7 @@ Click the button and verify that the response is inserted into the intended part
 </details>
 
 <details>
-<summary>72B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create four small examples demonstrating these attributes.
 - Explain the HTML and FastAPI code.
@@ -3929,9 +3499,7 @@ Click the button and verify that the response is inserted into the intended part
 </details>
 
 <details>
-<summary>72C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Test each example separately and verify that the correct request is sent and the correct content is updated.
 
@@ -3940,9 +3508,7 @@ Test each example separately and verify that the correct request is sent and the
 #### Section 73: HTMX forms
 
 <details>
-<summary>73A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how HTMX changes the way forms are submitted.
 - Explain how the browser can send form data and receive an HTML response without reloading the whole page.
@@ -3950,9 +3516,7 @@ Test each example separately and verify that the correct request is sent and the
 </details>
 
 <details>
-<summary>73B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Modify our user registration form to submit through HTMX.
 - Generate the server response using htpy.
@@ -3960,9 +3524,7 @@ Test each example separately and verify that the correct request is sent and the
 </details>
 
 <details>
-<summary>73C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Submit the form and verify that the new user appears without a complete page reload.
 
@@ -3971,9 +3533,7 @@ Submit the form and verify that the new user appears without a complete page rel
 #### Section 74: HTMX validation feedback
 
 <details>
-<summary>74A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how server-side validation results can be returned as HTML.
 - Explain why validation must happen on the server even when the browser performs its own checks.
@@ -3981,9 +3541,7 @@ Submit the form and verify that the new user appears without a complete page rel
 </details>
 
 <details>
-<summary>74B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Modify the registration form to display validation messages using HTMX.
 - Use FastAPI for validation and htpy to generate the messages.
@@ -3991,9 +3549,7 @@ Submit the form and verify that the new user appears without a complete page rel
 </details>
 
 <details>
-<summary>74C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Submit invalid information.
 - Verify that useful error messages appear and that invalid records are not saved.
@@ -4003,9 +3559,7 @@ Submit the form and verify that the new user appears without a complete page rel
 #### Section 75: Dynamic search
 
 <details>
-<summary>75A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how dynamic search works.
 - Introduce the idea of sending search text to the server and returning matching records.
@@ -4013,9 +3567,7 @@ Submit the form and verify that the new user appears without a complete page rel
 </details>
 
 <details>
-<summary>75B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a search field for our user list.
 - Use HTMX to send search requests to FastAPI.
@@ -4024,9 +3576,7 @@ Submit the form and verify that the new user appears without a complete page rel
 </details>
 
 <details>
-<summary>75C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Search for existing names, partial names and names that do not exist.
 - Verify that results update correctly.
@@ -4036,9 +3586,7 @@ Submit the form and verify that the new user appears without a complete page rel
 #### Section 76: Pagination
 
 <details>
-<summary>76A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain pagination.
 - Describe why applications divide large collections of records into smaller pages.
@@ -4046,9 +3594,7 @@ Submit the form and verify that the new user appears without a complete page rel
 </details>
 
 <details>
-<summary>76B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create pagination for the user list.
 - Use HTMX to request the next page and update the displayed records.
@@ -4056,9 +3602,7 @@ Submit the form and verify that the new user appears without a complete page rel
 </details>
 
 <details>
-<summary>76C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Create enough sample records to fill multiple pages.
 - Verify that moving between pages displays the correct records without a full-page reload.
@@ -4068,9 +3612,7 @@ Submit the form and verify that the new user appears without a complete page rel
 #### Section 77: Inline editing
 
 <details>
-<summary>77A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain inline editing.
 - Describe how an application can allow someone to edit a record directly within a table or list.
@@ -4078,9 +3620,7 @@ Submit the form and verify that the new user appears without a complete page rel
 </details>
 
 <details>
-<summary>77B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Allow a user record to be edited directly in our table.
 - Use HTMX to display an editing form and submit the changes.
@@ -4088,9 +3628,7 @@ Submit the form and verify that the new user appears without a complete page rel
 </details>
 
 <details>
-<summary>77C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Edit a record and verify that the new information appears in the table and persists in SQLite.
 
@@ -4099,9 +3637,7 @@ Edit a record and verify that the new information appears in the table and persi
 #### Section 78: Consolidate HTMX
 
 <details>
-<summary>78A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Review the role of HTMX.
 - Explain when we should use HTMX and when a normal page request is simpler.
@@ -4109,9 +3645,7 @@ Edit a record and verify that the new information appears in the table and persi
 </details>
 
 <details>
-<summary>78B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Review the application and implement any remaining useful server-driven interactions.
 - Avoid adding unnecessary AJAX or JavaScript code.
@@ -4119,9 +3653,7 @@ Edit a record and verify that the new information appears in the table and persi
 </details>
 
 <details>
-<summary>78C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test forms, search, pagination and inline editing.
 - Verify that every HTMX endpoint returns the correct HTML fragment.
@@ -4135,9 +3667,7 @@ Edit a record and verify that the new information appears in the table and persi
 #### Section 79: What is Alpine.js?
 
 <details>
-<summary>79A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce Alpine.js.
 - Explain that it adds small interactive behaviours directly to HTML.
@@ -4146,18 +3676,14 @@ Edit a record and verify that the new information appears in the table and persi
 </details>
 
 <details>
-<summary>79B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 Create a small Alpine.js example that opens and closes a message when a button is clicked.
 
 </details>
 
 <details>
-<summary>79C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Open the page and test the button.
 - Verify that the message appears and disappears without a server request.
@@ -4167,9 +3693,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 #### Section 80: Adding Alpine.js
 
 <details>
-<summary>80A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how Alpine.js is loaded in the browser.
 - Introduce its basic declarative HTML attributes.
@@ -4177,9 +3701,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 </details>
 
 <details>
-<summary>80B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Add Alpine.js to our common application layout.
 - Create a simple interactive component.
@@ -4187,9 +3709,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 </details>
 
 <details>
-<summary>80C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Verify that the component responds to user actions.
 - Check the browser console for errors.
@@ -4199,9 +3719,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 #### Section 81: Dropdown menus
 
 <details>
-<summary>81A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how dropdown menus work.
 - Introduce the idea of an open or closed state.
@@ -4209,9 +3727,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 </details>
 
 <details>
-<summary>81B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a dropdown menu using Alpine.js and Chota.
 - Allow the menu to open and close.
@@ -4219,9 +3735,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 </details>
 
 <details>
-<summary>81C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Click the menu button several times.
 - Verify that the menu opens and closes correctly and can be operated using the keyboard.
@@ -4231,9 +3745,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 #### Section 82: Modal dialogs
 
 <details>
-<summary>82A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what a modal dialog is and when applications use one.
 - Explain the importance of keyboard focus and accessible controls.
@@ -4241,9 +3753,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 </details>
 
 <details>
-<summary>82B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a modal dialog using Alpine.js.
 - Allow the user to open and close it.
@@ -4251,9 +3761,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 </details>
 
 <details>
-<summary>82C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Verify that the modal opens and closes, and that keyboard users can interact with it appropriately.
 
@@ -4262,9 +3770,7 @@ Verify that the modal opens and closes, and that keyboard users can interact wit
 #### Section 83: Tabs and accordions
 
 <details>
-<summary>83A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain tabs and accordions.
 - Describe how they organize information without displaying everything simultaneously.
@@ -4272,18 +3778,14 @@ Verify that the modal opens and closes, and that keyboard users can interact wit
 </details>
 
 <details>
-<summary>83B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 Create a tab interface and an expandable accordion using Alpine.js.
 
 </details>
 
 <details>
-<summary>83C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Select each tab and expand and collapse each section.
 - Verify that the correct content is displayed.
@@ -4293,9 +3795,7 @@ Create a tab interface and an expandable accordion using Alpine.js.
 #### Section 84: Confirmation dialogs
 
 <details>
-<summary>84A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain why applications ask users to confirm destructive actions such as deleting records.
 - Explain the difference between showing a dialog and performing the deletion.
@@ -4303,9 +3803,7 @@ Create a tab interface and an expandable accordion using Alpine.js.
 </details>
 
 <details>
-<summary>84B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Add a delete confirmation dialog to our records table.
 - Use Alpine.js to control the dialog and HTMX to send the deletion request.
@@ -4313,9 +3811,7 @@ Create a tab interface and an expandable accordion using Alpine.js.
 </details>
 
 <details>
-<summary>84C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test cancelling and confirming deletion.
 - Verify that cancelling leaves the record unchanged and confirming removes it from SQLite.
@@ -4325,9 +3821,7 @@ Create a tab interface and an expandable accordion using Alpine.js.
 #### Section 85: Browser-side state
 
 <details>
-<summary>85A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what application state means.
 - Distinguish between temporary browser state, information on the server and permanent database information.
@@ -4335,9 +3829,7 @@ Create a tab interface and an expandable accordion using Alpine.js.
 </details>
 
 <details>
-<summary>85B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create a small Alpine.js component that remembers whether a panel is open.
 - Explain why this temporary state does not need to be saved to SQLite.
@@ -4345,9 +3837,7 @@ Create a tab interface and an expandable accordion using Alpine.js.
 </details>
 
 <details>
-<summary>85C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Interact with the component and verify that its display changes without sending a server request.
 
@@ -4356,9 +3846,7 @@ Interact with the component and verify that its display changes without sending 
 #### Section 86: Improve frontend interactions
 
 <details>
-<summary>86A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Review the types of interactions appropriate for Alpine.js.
 - Explain why simple browser interactions should not automatically involve the server.
@@ -4366,9 +3854,7 @@ Interact with the component and verify that its display changes without sending 
 </details>
 
 <details>
-<summary>86B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Review our application and improve dropdowns, dialogs and small interface interactions.
 - Only add Alpine.js where it genuinely improves usability.
@@ -4376,9 +3862,7 @@ Interact with the component and verify that its display changes without sending 
 </details>
 
 <details>
-<summary>86C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Test each interaction and verify that unnecessary server requests are not being made.
 
@@ -4387,9 +3871,7 @@ Test each interaction and verify that unnecessary server requests are not being 
 #### Section 87: Understand frontend responsibilities
 
 <details>
-<summary>87A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain the responsibilities of HTML, htpy, Chota, HTMX and Alpine.js.
 - Give examples of when each should be used.
@@ -4397,9 +3879,7 @@ Test each interaction and verify that unnecessary server requests are not being 
 </details>
 
 <details>
-<summary>87B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Review the frontend code and organize it according to these responsibilities.
 - Avoid duplicating functionality.
@@ -4407,9 +3887,7 @@ Test each interaction and verify that unnecessary server requests are not being 
 </details>
 
 <details>
-<summary>87C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Demonstrate that a typical form submission uses HTMX, a dropdown uses Alpine.js and the HTML is generated by htpy.
 
@@ -4418,9 +3896,7 @@ Demonstrate that a typical form submission uses HTMX, a dropdown uses Alpine.js 
 #### Section 88: Complete the interactive application
 
 <details>
-<summary>88A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Review how all the frontend technologies work together.
 - Explain the complete flow from browser interaction to server response.
@@ -4428,9 +3904,7 @@ Demonstrate that a typical form submission uses HTMX, a dropdown uses Alpine.js 
 </details>
 
 <details>
-<summary>88B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Complete the application's interactive features.
 - Ensure forms, search, pagination, editing, menus and dialogs work together.
@@ -4438,9 +3912,7 @@ Demonstrate that a typical form submission uses HTMX, a dropdown uses Alpine.js 
 </details>
 
 <details>
-<summary>88C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run a complete interactive application test.
 - Identify any unfinished or broken functionality before moving on.
@@ -4454,9 +3926,7 @@ Demonstrate that a typical form submission uses HTMX, a dropdown uses Alpine.js 
 #### Section 89: Understanding authentication
 
 <details>
-<summary>89A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain authentication.
 - Introduce user accounts, login credentials and identity verification.
@@ -4465,9 +3935,7 @@ Demonstrate that a typical form submission uses HTMX, a dropdown uses Alpine.js 
 </details>
 
 <details>
-<summary>89B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Design the registration and login workflow for our application.
 - Identify the information required and the screens involved.
@@ -4476,9 +3944,7 @@ Demonstrate that a typical form submission uses HTMX, a dropdown uses Alpine.js 
 </details>
 
 <details>
-<summary>89C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Walk through the proposed login process and identify the expected outcomes for valid and invalid credentials.
 
@@ -4487,9 +3953,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 #### Section 90: Secure registration and login
 
 <details>
-<summary>90A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain password hashing.
 - Explain why applications must not store readable passwords.
@@ -4498,9 +3962,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 </details>
 
 <details>
-<summary>90B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Implement registration and login.
 - Store user accounts in SQLite and store only securely hashed passwords.
@@ -4509,9 +3971,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 </details>
 
 <details>
-<summary>90C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test registration, successful login, incorrect passwords and duplicate email addresses.
 - Verify that passwords are never stored in readable form.
@@ -4521,9 +3981,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 #### Section 91: Sessions and permissions
 
 <details>
-<summary>91A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how sessions allow applications to remember logged-in users.
 - Introduce session cookies and basic permissions.
@@ -4532,9 +3990,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 </details>
 
 <details>
-<summary>91B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Implement secure session handling.
 - Protect private application pages and create a basic distinction between ordinary users and administrators.
@@ -4542,9 +3998,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 </details>
 
 <details>
-<summary>91C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test access while logged out, logged in as an ordinary user and logged in as an administrator.
 - Verify that permissions are enforced by the backend.
@@ -4554,9 +4008,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 #### Section 92: Web application security
 
 <details>
-<summary>92A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain common web application security risks.
 - Introduce SQL injection, cross-site scripting, cross-site request forgery, weak passwords and insecure cookies.
@@ -4565,9 +4017,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 </details>
 
 <details>
-<summary>92B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Review our application and implement appropriate protections.
 - Check parameterized SQL, safe HTML generation, CSRF protection, session settings and password handling.
@@ -4576,9 +4026,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 </details>
 
 <details>
-<summary>92C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Create a security testing checklist.
 - Verify that user input is handled safely, unauthorized users cannot access private pages and state-changing requests have CSRF protection.
@@ -4588,9 +4036,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 #### Section 93: Introduction to pytest
 
 <details>
-<summary>93A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Introduce pytest.
 - Explain what automated testing is and why developers use tests.
@@ -4599,9 +4045,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 </details>
 
 <details>
-<summary>93B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Install pytest and create a simple test for one of our Python functions.
 - Explain the test and the assertion.
@@ -4609,9 +4053,7 @@ Walk through the proposed login process and identify the expected outcomes for v
 </details>
 
 <details>
-<summary>93C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 Run pytest and explain how to interpret passed and failed tests.
 
@@ -4620,9 +4062,7 @@ Run pytest and explain how to interpret passed and failed tests.
 #### Section 94: Testing the application
 
 <details>
-<summary>94A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain the difference between unit tests and integration tests.
 - Explain which parts of our application each type should check.
@@ -4632,9 +4072,7 @@ Run pytest and explain how to interpret passed and failed tests.
 </details>
 
 <details>
-<summary>94B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create tests for:
   - Database operations.
@@ -4647,9 +4085,7 @@ Run pytest and explain how to interpret passed and failed tests.
 </details>
 
 <details>
-<summary>94C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the complete test suite.
 - Explain every failure and help me fix it before continuing.
@@ -4659,9 +4095,7 @@ Run pytest and explain how to interpret passed and failed tests.
 #### Section 95: Testing client-server interactions
 
 <details>
-<summary>95A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain what a client-server interaction is in our application: a client sends an HTTP request, FastAPI runs the route, the route uses SQLite, and the server sends a response.
 - Explain why testing a Python function directly does not prove that the route, form handling, validation, database access and response work together.
@@ -4688,9 +4122,7 @@ These tests **can catch**: wrong route paths, wrong HTTP methods, mismatched for
 </details>
 
 <details>
-<summary>95B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Use FastAPI's test client, which is built on the httpx library, to send requests to the application from pytest.
 - Create a fixture in `tests/conftest.py` that:
@@ -4815,9 +4247,7 @@ Each test creates the data it needs. None depends on a test that ran earlier, so
 </details>
 
 <details>
-<summary>95C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the client-server tests with pytest and explain how to read passed and failed results.
 - Explain the expected result for each test.
@@ -4864,9 +4294,7 @@ After the suite passes, the real `database/app.db` should be unchanged. When eve
 #### Section 96: Driving the browser from Python with Playwright
 
 <details>
-<summary>96A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain browser automation: a Python program controls a real browser, which sends real requests to our running FastAPI application and runs the page's HTML, CSS, HTMX and Alpine.js.
 - Introduce Playwright, a modern, widely used browser automation library with a Python API. Explain that it can drive Chromium, Firefox and WebKit.
@@ -4903,9 +4331,7 @@ Finally, the application server must be running while the browser tests run. Pla
 </details>
 
 <details>
-<summary>96B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Install Playwright and its pytest plugin, and install the Chromium browser.
 - Start the FastAPI application on a known local port in a separate terminal.
@@ -5035,9 +4461,7 @@ The first run is headless. `--headed` shows the browser so you can watch. The tr
 </details>
 
 <details>
-<summary>96C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the browser tests headless and with a visible browser (`--headed`) so I can watch what happens.
 - Explain the expected result of each test.
@@ -5089,9 +4513,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 #### Section 97: Understanding hosting
 
 <details>
-<summary>97A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain web application hosting.
 - Introduce servers, hosting providers, public addresses and deployment.
@@ -5100,9 +4522,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 </details>
 
 <details>
-<summary>97B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Research a beginner-friendly hosting option that supports Python and FastAPI.
 - Explain the requirements and costs before recommending a deployment approach.
@@ -5111,9 +4531,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 </details>
 
 <details>
-<summary>97C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Explain how to verify that a hosted application is accessible through its public address.
 - Describe how to distinguish a successful deployment from a server error.
@@ -5123,9 +4541,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 #### Section 98: Preparing for production
 
 <details>
-<summary>98A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain the difference between development and production configuration.
 - Introduce secret keys, environment variables, database file locations, logging and error handling.
@@ -5133,9 +4549,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 </details>
 
 <details>
-<summary>98B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Prepare our application for deployment.
 - Review settings, static files, database locations, secure cookies and application startup.
@@ -5144,9 +4558,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 </details>
 
 <details>
-<summary>98C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Run the application using production-like settings.
 - Verify that secrets are not exposed, errors are handled appropriately and the database is stored in the intended persistent location.
@@ -5156,9 +4568,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 #### Section 99: Deployment and backups
 
 <details>
-<summary>99A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Explain how deployment works and why a database backup is important.
 - Explain SQLite's strengths and limitations, particularly around simultaneous writes and storage persistence on hosting services.
@@ -5166,9 +4576,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 </details>
 
 <details>
-<summary>99B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Guide me through deploying our application.
 - Set up an appropriate persistent location for the SQLite database and document how to back it up and restore it.
@@ -5176,9 +4584,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 </details>
 
 <details>
-<summary>99C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Test the public application.
 - Create a record, restart or redeploy the application as appropriate, and verify that the record remains available.
@@ -5189,9 +4595,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 #### Section 100: Final review and documentation
 
 <details>
-<summary>100A. What is the next concept I need to understand?</summary>
-
-**Prompt:**
+<summary>What is the next concept I need to understand?</summary>
 
 - Review the complete application architecture.
 - Explain how every technology contributes to the final application.
@@ -5200,9 +4604,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 </details>
 
 <details>
-<summary>100B. What is the next thing I should build?</summary>
-
-**Prompt:**
+<summary>What is the next thing I should build?</summary>
 
 - Create comprehensive project documentation.
 - Include:
@@ -5221,9 +4623,7 @@ Finally, confirm the coverage: the HTTP tests already prove routes, form handlin
 </details>
 
 <details>
-<summary>100C. How do I tell it's working?</summary>
-
-**Prompt:**
+<summary>How do I tell it's working?</summary>
 
 - Perform a final acceptance review.
 - Verify that:

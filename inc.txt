@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="https://unpkg.com/chota@latest">
+<style>
+  body {
+    margin: 2rem;
+    width: 70rem;
+  }
+  table {
+    width: auto !important;
+  }
+</style>
