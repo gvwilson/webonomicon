@@ -1086,133 +1086,7 @@ Email is the column; `sam@example.com` is a value stored in one row of that colu
 If you can answer these, you understand the vocabulary. A common mistake is to call the whole table a database; a database contains one or more tables. Another is to think a row is a column: a row runs across the fields, a column runs down one field. Correct those two and you are ready to move on.
 </details>
 
-### Section 9: Introduction to Python
-
-<details>
-<summary>
-Introduce Python as the programming language we will use for the backend.
-Explain what programming means and introduce variables, strings, numbers, Boolean values and functions.
-Use small examples.
-</summary>
-
----
-
-**Python** is our programming language. We will use it for the backend: the part that runs on the server later. Python is popular for teaching because it reads close to English and does not require a lot of punctuation.
-
-**Programming** means writing precise instructions for a computer. The computer does exactly what the instructions say, in order, which is why small details matter.
-
-The basic building blocks:
-
-- A **variable** is a named place to keep a value:
-
-```python
-name = "Alex"
-age = 25
-```
-
-- A **string** is text, written in quotes. `"Alex"` is a string.
-- A **number** can be an **integer** (a whole number such as 25) or a **floating-point number** (a decimal such as 25.5).
-- A **Boolean** is either `True` or `False`. It answers a yes/no question, such as whether an account is active.
-- A **function** is a reusable block of instructions with a name:
-
-```python
-def greet(person):
-    return "Hello, " + person
-```
-
-`def` starts the definition; `greet` is the name; `person` is a **parameter**, a value the function receives; `return` sends a result back. We call the function with `greet("Alex")`, and it produces `"Hello, Alex"`.
-
-`print` displays a value in the terminal:
-
-```python
-print(greet("Alex"))
-```
-
-Think of a function as a recipe: it has a name, it may need ingredients (parameters), it follows steps and it produces a dish (the return value). Variables are the labelled containers on the kitchen counter.
-
-We will use these ideas in a small program next.
-</details>
-
-<details>
-<summary>
-Create a simple Python program that stores a user's name, age and email address.
-Display those values on the screen.
-Explain every line.
-</summary>
-
----
-
-Create a file called `user_info.py` and enter this complete program:
-
-```python
-name = "Alex"
-age = 25
-email = "alex@example.com"
-
-print("Name:", name)
-print("Age:", age)
-print("Email:", email)
-```
-
-What each line does:
-
-- `name = "Alex"` creates a variable called `name` and stores the string `"Alex"`. The quotes are part of the syntax; they are not printed.
-- `age = 25` stores the integer 25. No quotes, because it is a number rather than text.
-- `email = "alex@example.com"` stores the email address as a string.
-- `print("Name:", name)` displays two values: the literal text `Name:` and the value of `name`. The comma separates them, and Python adds a single space between them.
-- The next two `print` calls do the same for age and email.
-
-Expected output:
-
-```text
-Name: Alex
-Age: 25
-Email: alex@example.com
-```
-
-Why use labels? If we printed only the values, the output would be harder to understand. Descriptive labels make the program's result clear to a human reader.
-
-Why not combine everything into one `print`? You could, but one value per line is easier to read and easier to check. We will format text more flexibly later.
-
-Save the file. The name matters only in that you must use the same name when running it. The program has no input and no decisions yet; it simply stores three values and displays them. That is enough to practise variables and `print`.
-</details>
-
-<details>
-<summary>
-Show me how to run the program and verify its output.
-Explain how to recognize common errors such as misspelled variable names.
-</summary>
-
----
-
-Open a terminal in the folder containing `user_info.py` and run:
-
-```bash
-python user_info.py
-```
-
-On some systems you may need `python3` instead of `python`. The terminal should display:
-
-```text
-Name: Alex
-Age: 25
-Email: alex@example.com
-```
-
-If you see that, the program ran correctly.
-
-Common errors and how to read them:
-
-- **`NameError: name 'nmae' is not defined`.** A variable name is misspelled. Python reports the name it did not recognize and the line number. Variable names are case-sensitive: `Name` and `name` are different.
-- **`SyntaxError: unterminated string literal`.** A quotation mark is missing. Check that every opening quote has a closing quote.
-- **`SyntaxError: invalid syntax`.** Often a missing parenthesis or an extra symbol. Look at the line above the reported one too.
-- **`IndentationError`.** Python uses indentation to group code. At the top level, lines should start at the left margin.
-- **`python: can't open file 'user_info.py'`.** The terminal is in a different folder, or the filename is wrong. Use `pwd` (macOS/Linux) or `cd` (Windows) to check location, and `ls` or `dir` to list files.
-
-Read tracebacks from the bottom up: the last line names the error, and the lines above show where it happened. Fix one error, run again, and repeat. When the output matches the expected three lines, this step is complete.
-</details>
-
-### Section 10: Putting the concepts together
+### Section 9: Putting the concepts together
 
 <details>
 <summary>
@@ -1335,7 +1209,7 @@ A feature is complete only when its test passes from a clean starting state, not
 
 **Objective:** Install and understand the tools required to build the application.
 
-### Section 11: Understanding the terminal
+### Section 10: Understanding the terminal
 
 <details>
 <summary>
@@ -1439,7 +1313,7 @@ If a command is not recognized:
 When `ls` shows the `notes` folder and `pwd` shows the expected path, this step is verified.
 </details>
 
-### Section 12: Installing Python
+### Section 11: Installing Python
 
 <details>
 <summary>
@@ -1562,7 +1436,7 @@ If nothing happens or you get an error:
 When the output is exactly `Hello, world!` and the version command reports Python 3, this step is verified.
 </details>
 
-### Section 13: Installing a code editor
+### Section 12: Installing a code editor
 
 <details>
 <summary>
@@ -1666,7 +1540,7 @@ A common problem is editing a file in one folder while the terminal is in anothe
 When the message appears and the folder checks agree, the editor and terminal are working together.
 </details>
 
-### Section 14: Understanding Python packages
+### Section 13: Understanding Python packages
 
 <details>
 <summary>
@@ -1785,7 +1659,7 @@ If installation failed, read the last line of the error first:
 When `import requests` runs without error, the installation is verified.
 </details>
 
-### Section 15: Understanding virtual environments
+### Section 14: Understanding virtual environments
 
 <details>
 <summary>
@@ -1921,7 +1795,7 @@ If the checks disagree:
 When `which python` points into `.venv` and `pip show` reports a location inside `.venv`, packages are being installed into the project's environment. This step is verified.
 </details>
 
-### Section 16: Organizing project files
+### Section 15: Organizing project files
 
 <details>
 <summary>
@@ -2064,7 +1938,7 @@ Open and edit each file:
 Common problems: if `practice/hello.py` is missing, the move command ran in the wrong folder; check `pwd`. If VS Code shows only one tab and no Explorer, you opened a file rather than a folder; reopen the folder. If the run says `can't open file`, the terminal is not in `my-application`; `cd` there first. When the listing, the Explorer and the program output agree, the structure is verified.
 </details>
 
-### Section 17: Understanding application configuration
+### Section 16: Understanding application configuration
 
 <details>
 <summary>
@@ -2212,7 +2086,7 @@ If something goes wrong:
 Success looks like this: the program prints `development` normally and `testing` when the variable is set, and `.env` is absent from `git status`. At that point the configuration is working and the secret file is protected.
 </details>
 
-### Section 18: Verify the development environment
+### Section 17: Verify the development environment
 
 <details>
 <summary>
@@ -2334,14 +2208,14 @@ Checklist of successful results:
 - [ ] `pip` reports a location inside `.venv`.
 - [ ] `practice/hello.py` still runs.
 
-Typical failures: `python: command not found` means Python is not on the PATH; try `python3`. `can't open file 'check_environment.py'` means the terminal is in the wrong folder; use `pwd` and `cd`. If the prompt has no `(.venv)`, activation failed; rerun the command for your operating system, and on Windows check the execution policy. If `which python` points outside `.venv`, the environment is not active. When every box is ticked, the development environment is verified and Section 18 is complete.
+Typical failures: `python: command not found` means Python is not on the PATH; try `python3`. `can't open file 'check_environment.py'` means the terminal is in the wrong folder; use `pwd` and `cd`. If the prompt has no `(.venv)`, activation failed; rerun the command for your operating system, and on Windows check the execution policy. If `which python` points outside `.venv`, the environment is not active. When every box is ticked, the development environment is verified and Section 17 is complete.
 </details>
 
 ## Phase 3: Learning Python through practical examples
 
 **Objective:** Become comfortable with the Python concepts needed to understand our application.
 
-### Section 19: Python data types
+### Section 18: Python data types
 
 <details>
 <summary>
@@ -2485,7 +2359,7 @@ print(type(age))
 Other common errors: a missing closing quote produces `SyntaxError: unterminated string literal`; a misspelled variable produces `NameError`; `true` instead of `True` produces `NameError: name 'true' is not defined`. When you can explain why `"28"` is not `28`, this section is complete.
 </details>
 
-### Section 20: Python decisions
+### Section 19: Python decisions
 
 <details>
 <summary>
@@ -2607,7 +2481,7 @@ Common errors and their diagnosis:
 Success looks like all three outputs matching exactly, with `18` and `21` accepted and `16` rejected. Do not continue until the boundary case is correct; the same kind of comparison will control access rules throughout the application.
 </details>
 
-### Section 21: Python loops
+### Section 20: Python loops
 
 <details>
 <summary>
@@ -2729,7 +2603,7 @@ Common errors in this exercise:
 When you see exactly five correct lines, the loop is verified. This pattern will process every record in the command-line application later.
 </details>
 
-### Section 22: Python functions
+### Section 21: Python functions
 
 <details>
 <summary>
@@ -2891,7 +2765,7 @@ Common errors:
 Success means every call prints the expected value, never `None`, and you can explain why.
 </details>
 
-### Section 23: Lists and dictionaries
+### Section 22: Lists and dictionaries
 
 <details>
 <summary>
@@ -3021,7 +2895,7 @@ Common errors:
 When all four facts above hold, additions and updates are verified.
 </details>
 
-### Section 24: Python modules
+### Section 23: Python modules
 
 <details>
 <summary>
@@ -3071,7 +2945,7 @@ Explain the import statement.
 
 We will use two files in `practice/`: `greetings.py`, which holds the reusable functions, and `use_greetings.py`, which imports and calls them.
 
-**Step 1.** Open `practice/greetings.py` from Section 22. Keep the three function definitions and delete all the test `print` calls at the bottom. Save. A module's top-level statements run when it is imported, so those test calls would print every time another file imports the module. The functions themselves are unchanged.
+**Step 1.** Open `practice/greetings.py` from Section 21. Keep the three function definitions and delete all the test `print` calls at the bottom. Save. A module's top-level statements run when it is imported, so those test calls would print every time another file imports the module. The functions themselves are unchanged.
 
 **Step 2.** Create `practice/use_greetings.py`:
 
@@ -3142,7 +3016,7 @@ Common import errors and how to diagnose them:
 Success means the three expected lines appear, extra calls use the imported functions correctly, and no import error appears.
 </details>
 
-### Section 25: Python error handling
+### Section 24: Python error handling
 
 <details>
 <summary>
@@ -3279,7 +3153,7 @@ Common errors:
 Success means all three cases produce the messages shown, with no traceback and the `finally` line present every time.
 </details>
 
-### Section 26: Reading and writing files
+### Section 25: Reading and writing files
 
 <details>
 <summary>
@@ -3411,7 +3285,7 @@ Other common errors: `PermissionError` means the folder or file is not writable;
 Success means the output matches, the file exists with exactly the expected text, and you can explain why a missing path raises `FileNotFoundError`.
 </details>
 
-### Section 27: Input validation
+### Section 26: Input validation
 
 <details>
 <summary>
@@ -3545,7 +3419,7 @@ Common errors and diagnoses:
 Success means every case returns exactly the expected list without crashing. Remember the limitation: these checks catch format mistakes, not whether an address is real.
 </details>
 
-### Section 28: Build a command-line application
+### Section 27: Build a command-line application
 
 <details>
 <summary>
@@ -3733,7 +3607,7 @@ Save and run from the project root:
 python practice/crud_app.py
 ```
 
-The data lives only in memory, so it disappears when you quit. That is expected at this stage; the commands in the next step test the whole flow in one session. We are also not applying the full email-format check from Section 27 here, to keep the program focused. You can add it to `add_user` later.
+The data lives only in memory, so it disappears when you quit. That is expected at this stage; the commands in the next step test the whole flow in one session. We are also not applying the full email-format check from Section 26 here, to keep the program focused. You can add it to `add_user` later.
 </details>
 
 <details>
@@ -3876,6 +3750,237 @@ Common errors:
 - **The menu seems stuck** — `while True` is intentional; it repeats until you choose 5 or press Ctrl+C.
 
 Success means all four operations work in one session, invalid choices produce friendly messages, and no traceback appears. That completes the command-line application and Phase 3.
+</details>
+
+### Section 28: Debugging Python programs
+
+<details>
+<summary>
+Explain how to read a Python traceback.
+Introduce syntax, name, type, indentation and file-not-found errors.
+Show a small broken program and explain how to find the failing line.
+</summary>
+
+---
+
+A **traceback** is Python's report of an error. It looks intimidating because it is printed in a fixed order, but it is meant to be read from the bottom up.
+
+**Start at the last line.** It names the exception and gives its message, such as `NameError: name 'totl' is not defined`. That is what went wrong.
+
+**Walk upward one frame at a time.** The first lines show where the program was called from, then where that function called another, and so on. The phrase `most recent call last` means the last frame, just above the exception line, is where the error actually occurred: it gives the file, the line number and the source line.
+
+**Find the file and line.** Open the file at that number and compare the source line with the message. Sometimes the reported line only *reveals* a problem that began earlier.
+
+A small example:
+
+```python
+# total.py
+def total(prices):
+    result = 0
+    for price in prices:
+        result += price
+    return result
+
+
+def main():
+    prices = [3, 5, 8]
+    print("Total:", totl(prices))
+
+
+main()
+```
+
+Running it prints:
+
+```text
+Traceback (most recent call last):
+  File "total.py", line 14, in <module>
+    main()
+  File "total.py", line 11, in main
+    print("Total:", totl(prices))
+                      ^^^^
+NameError: name 'totl' is not defined
+```
+
+Read the last line first: a `NameError` for `totl`. The frame above names `total.py`, line 11, and the caret points at `totl`. The earlier frame shows that line 14 called `main()`, which is how the program got there. The mistake is a misspelling of `total`.
+
+Common error families:
+
+- **`SyntaxError`** means Python could not parse the file, so nothing ran. The caret and line number show where the parser gave up; the real cause is often on the line just before, such as a missing `)`.
+- **`IndentationError`** is a syntax error about spacing: an unexpected indent, or a missing indented block after `if`, `for`, `def` or `try`.
+- **`NameError`** means a name was used before it was assigned, misspelled, or referenced outside the scope where it exists.
+- **`TypeError`** means an operation received the wrong kind of value, for example `"3" + 3` or calling a function with the wrong number of arguments.
+- **`FileNotFoundError`** means the path did not exist from the program's current working directory. Print the absolute path with `os.path.abspath(path)` and compare it with where the file actually is.
+
+The habit that matters: read the last line, then the deepest frame, then the source line. Do not scroll to the top and start guessing.
+</details>
+
+<details>
+<summary>
+Give me a small program with three deliberate bugs.
+Show how to use the traceback and print statements to find and fix one bug at a time.
+</summary>
+
+---
+
+This program reads scores from a file, prints them and computes the average. It contains three bugs, but the first one hides the other two.
+
+Create `report.py`:
+
+```python
+def read_scores(path):
+    with open(path) as reader:
+        lines = reader.read().splitlines()
+    return lines
+
+
+def average(values):
+    total = 0
+    for value in values:
+        total += value
+    return total / len(value)
+
+
+def main():
+    scores = read_scores("scores.txt")[1:]
+    print("Scores:", scores)
+    print("Average:", average(scores))
+
+
+main()
+```
+
+Create `scores.txt`:
+
+```text
+80
+92
+75
+88
+```
+
+**Bug 1: wrong types.** Run `python report.py`:
+
+```text
+Traceback (most recent call last):
+  File "report.py", line 20, in <module>
+    main()
+  File "report.py", line 17, in main
+    print("Average:", average(scores))
+  File "report.py", line 10, in average
+    total += value
+TypeError: unsupported operand type(s) for +=: 'int' and 'str'
+```
+
+The last line names a `TypeError`; the deepest frame is line 10. The message says an `int` and a `str` cannot be added. Add one temporary print just before the loop:
+
+```python
+print("values:", values)
+```
+
+Expected: `values: ['80', '92', '75', '88']` — strings, not numbers. The cause is in `read_scores`, which returns the lines unchanged. Change one thing: convert each line to an integer.
+
+```python
+def read_scores(path):
+    with open(path) as reader:
+        lines = reader.read().splitlines()
+    return [int(line) for line in lines]
+```
+
+**Bug 2: misspelled name.** Rerun:
+
+```text
+Traceback (most recent call last):
+  File "report.py", line 20, in <module>
+    main()
+  File "report.py", line 17, in main
+    print("Average:", average(scores))
+  File "report.py", line 11, in average
+    return total / len(value)
+NameError: name 'value' is not defined
+```
+
+The loop variable is `value`, but it does not exist after the loop ends; the parameter is `values`. Fix only that name:
+
+```python
+    return total / len(values)
+```
+
+**Bug 3: a silent wrong answer.** Rerun. There is no traceback now:
+
+```text
+Scores: [92, 75, 88]
+Average: 85.0
+```
+
+The file has four scores, but only three were printed. A traceback cannot help because nothing raised an error. Use a print to compare intermediate state with expectation: the expected first score is `80`, and it is missing. The `[1:]` in `main` drops it. The slice may have been intended for a header row, but this file has none. Remove it:
+
+```python
+    scores = read_scores("scores.txt")
+```
+
+Rerun. Expected:
+
+```text
+Scores: [80, 92, 75, 88]
+Average: 83.75
+```
+
+Each repair was one change followed by one rerun. That order matters: fixing all three at once would leave no way to know which change fixed which failure. Remove the debugging prints once the output is correct.
+</details>
+
+<details>
+<summary>
+Show me a repeatable debugging workflow: reproduce, read the error, form one hypothesis, change one thing and rerun.
+Test it on a NameError and an off-by-one error.
+</summary>
+
+---
+
+Debugging is a loop, not a burst of inspiration. Use the same five steps every time.
+
+1. **Reproduce.** Find the smallest command and input that shows the problem. Write down the expected result and the actual result. If it happens only sometimes, the missing detail — input, order or timing — is part of the bug.
+2. **Read the error.** For a traceback, read the last line and the deepest frame. If there is no error, compare printed values with expectations.
+3. **Form one hypothesis.** State a single specific cause and a prediction: "The loop starts at 1, so index 0 is never visited; printing each index will show 1 and 2 but never 0." A hypothesis you cannot test with a print or a small change is too vague.
+4. **Change one thing.** Make the smallest edit that tests the hypothesis, or add one print. Rerun exactly the same reproduction.
+5. **Record the result.** If it worked, remove the probes and add a test. If it did not, revert the change and form the next hypothesis. Reverting matters: two simultaneous edits make the next result unreadable.
+
+**A `NameError`.**
+
+```python
+def describe(count):
+    if count == 1:
+        return "1 item"
+    return f"{count} items"
+
+
+def main():
+    items = ["pen", "cup"]
+    print(describe(count))
+
+
+main()
+```
+
+The traceback ends with `NameError: name 'count' is not defined` and points at line 9. The traceback says the name does not exist at the call, not inside the function. Hypothesis: the caller has `items`, but uses a name that was never assigned; it should pass the number of items. Prediction: `describe(len(items))` prints `2 items`. Make that one change and rerun. Expected: `2 items`.
+
+**An off-by-one error.**
+
+```python
+def count_matches(words, target):
+    matches = 0
+    for index in range(1, len(words)):
+        if words[index] == target:
+            matches += 1
+    return matches
+
+
+print(count_matches(["a", "b", "a"], "a"))
+```
+
+Expected `2`, actual `1`. There is no traceback, so the error is in the logic. Hypothesis: the loop starts at index 1, so the first word is skipped. Prediction: printing `index, words[index]` inside the loop will show 1, 2 but never 0. Add that one print, rerun and confirm. Then change `range(1, len(words))` to `range(len(words))` and rerun; expected `2`. Remove the print.
+
+If a fix produces a new error, that is progress: the first bug is gone and a later one is visible. Follow the same five steps again.
 </details>
 
 ## Phase 4: Learning SQLite and database queries
@@ -5448,11 +5553,332 @@ DELETE FROM users WHERE email LIKE '%@example.org';
 Success: retrieve and insert both work, the generated SQL shows a placeholder rather than a value, and unusual input changes no part of the query.
 </details>
 
+### Section 39: A second table and relationships
+
+<details>
+<summary>
+Explain one-to-many relationships and foreign keys using users and visits.
+Explain why repeating user details in every visit is a problem and what a JOIN does.
+</summary>
+
+---
+
+Our application has users, and we now want to record visits. One user can make many visits; each visit belongs to exactly one user. That is a **one-to-many relationship**.
+
+A tempting first design is one table:
+
+```text
+visits(id, name, email, visited_at, note)
+```
+
+Every visit row repeats the user's name and email. That causes three problems:
+
+- **Duplication.** A user with 500 visits has their details stored 500 times.
+- **Update anomalies.** When an email changes, every row must be updated. If one is missed, the database disagrees with itself: which email is correct?
+- **No safe deletion.** Deleting one visit is easy, but deleting a user means finding and deleting every visit, and nothing prevents a stray visit from pointing at a user who is gone.
+
+The fix is to store each fact once. User details live in `users`; each visit stores only a **foreign key**, the id of the user it belongs to:
+
+```text
+users(id, name, email)
+visits(id, user_id, visited_at, note)
+```
+
+A **foreign key** is a column that refers to the primary key of another table. In SQLite, declare it in the child table:
+
+```sql
+user_id INTEGER NOT NULL REFERENCES users(id)
+```
+
+With foreign-key enforcement on, SQLite rejects an insert whose `user_id` has no matching `users.id`, and rejects a delete of a user that still has visits, unless the relationship says what to do. This is **referential integrity**: no orphan rows. SQLite does not enforce foreign keys by default, so every connection must run:
+
+```sql
+PRAGMA foreign_keys = ON;
+```
+
+The pragma is per connection; setting it once in one script does not affect another.
+
+A **JOIN** uses the key to combine the two tables for a query:
+
+```sql
+SELECT visits.visited_at, users.name
+FROM visits
+JOIN users ON users.id = visits.user_id;
+```
+
+Each visit is paired with its one user, using the stored id. The user's name is not copied into `visits`; it is looked up at query time. Change the name once in `users`, and every joined result shows the new value.
+
+Think of the foreign key as an address, not a photocopy of the person's details. The details stay in one place; the address tells you where to find them.
+</details>
+
+<details>
+<summary>
+Create a visits table with a foreign key to users.
+Insert visits, write a parameterized JOIN that lists each visit with its user's name, and build the same query with PyPika.
+</summary>
+
+---
+
+Add the table and functions to `app/database.py`. First, create the table through the module:
+
+```python
+visits = Table("visits")
+
+
+def create_visits_table():
+    connection = connect()
+    try:
+        connection.execute(
+            """
+            CREATE TABLE IF NOT EXISTS visits (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                user_id INTEGER NOT NULL REFERENCES users(id),
+                visited_at TEXT NOT NULL,
+                note TEXT NOT NULL DEFAULT ''
+            )
+            """
+        )
+        connection.commit()
+    finally:
+        connection.close()
+```
+
+The `REFERENCES users(id)` clause is the foreign key. `NOT NULL` makes every visit belong to someone; a visit with no user would be meaningless.
+
+Replace the existing `connect()` so every connection enables enforcement:
+
+```python
+def connect():
+    connection = sqlite3.connect(DATABASE_PATH)
+    connection.row_factory = sqlite3.Row
+    connection.execute("PRAGMA foreign_keys = ON")
+    return connection
+```
+
+Now add insertion and query functions:
+
+```python
+def add_visit(user_id, visited_at, note=""):
+    connection = connect()
+    try:
+        connection.execute(
+            "INSERT INTO visits (user_id, visited_at, note) VALUES (?, ?, ?)",
+            (user_id, visited_at, note),
+        )
+        connection.commit()
+    finally:
+        connection.close()
+
+
+def visits_with_user_names():
+    sql = """
+        SELECT visits.id, visits.visited_at, visits.note,
+               users.name AS user_name
+        FROM visits
+        JOIN users ON users.id = visits.user_id
+        ORDER BY visits.visited_at, visits.id
+    """
+    connection = connect()
+    try:
+        return connection.execute(sql).fetchall()
+    finally:
+        connection.close()
+
+
+def visits_for_user(user_id):
+    sql = """
+        SELECT visits.id, visits.visited_at, visits.note,
+               users.name AS user_name
+        FROM visits
+        JOIN users ON users.id = visits.user_id
+        WHERE visits.user_id = ?
+        ORDER BY visits.visited_at
+    """
+    connection = connect()
+    try:
+        return connection.execute(sql, (user_id,)).fetchall()
+    finally:
+        connection.close()
+
+
+def visits_for_user_pypika(user_id):
+    sql = (
+        Query.from_(visits)
+        .join(users)
+        .on(users.id == visits.user_id)
+        .select(
+            visits.id,
+            visits.visited_at,
+            visits.note,
+            users.name.as_("user_name"),
+        )
+        .where(visits.user_id == Parameter("?"))
+        .orderby(visits.visited_at)
+        .get_sql()
+    )
+    connection = connect()
+    try:
+        return connection.execute(sql, (user_id,)).fetchall()
+    finally:
+        connection.close()
+```
+
+The unfiltered JOIN contains no user-supplied values, so there is nothing to bind. The filtered query shows the safe pattern: `WHERE visits.user_id = ?` and `(user_id,)` are supplied separately, exactly as in the other database functions. The PyPika version builds the same statement with `Parameter("?")`, and sqlite3 still executes it and binds the value.
+
+To try it, make `add_user` return the new id:
+
+```python
+def add_user(name, email):
+    connection = connect()
+    try:
+        cursor = connection.execute(
+            "INSERT INTO users (name, email) VALUES (?, ?)",
+            (name, email),
+        )
+        connection.commit()
+        return cursor.lastrowid
+    finally:
+        connection.close()
+```
+
+Then run a script against a scratch database:
+
+```python
+from app import database
+
+database.create_visits_table()
+ada = database.add_user("Ada Lovelace", "ada@example.com")
+grace = database.add_user("Grace Hopper", "grace@example.com")
+database.add_visit(ada, "2026-11-02", "Signed up")
+database.add_visit(ada, "2026-11-09", "Completed profile")
+database.add_visit(grace, "2026-11-10", "Signed up")
+
+for row in database.visits_with_user_names():
+    print(row["visited_at"], row["user_name"], "-", row["note"])
+
+print("Ada, sqlite3:")
+for row in database.visits_for_user(ada):
+    print(row["visited_at"], row["note"])
+
+print("Ada, PyPika:")
+for row in database.visits_for_user_pypika(ada):
+    print(row["visited_at"], row["note"])
+```
+
+Expected:
+
+```text
+2026-11-02 Ada Lovelace - Signed up
+2026-11-09 Ada Lovelace - Completed profile
+2026-11-10 Grace Hopper - Signed up
+Ada, sqlite3:
+2026-11-02 Signed up
+2026-11-09 Completed profile
+Ada, PyPika:
+2026-11-02 Signed up
+2026-11-09 Completed profile
+```
+
+`users.name AS user_name` gives the joined column a name that cannot be confused with a column on `visits`. The two filtered results must match row for row; that is the check that the builder and the handwritten SQL agree.
+</details>
+
+<details>
+<summary>
+Show how to verify the relationship: reject a visit for a missing user, handle deleting a user with visits, and check the joined results.
+</summary>
+
+---
+
+Run these checks against a scratch database. Before each one, note the row counts:
+
+```sql
+SELECT COUNT(*) FROM users;
+SELECT COUNT(*) FROM visits;
+```
+
+**1. Confirm enforcement is on.** On the same connection that performs the writes:
+
+```python
+connection = connect()
+print(connection.execute("PRAGMA foreign_keys").fetchone()[0])
+```
+
+Expected `1`. If it prints `0`, foreign keys are off and every check below is meaningless. `PRAGMA foreign_keys = ON` must run on every connection; `connect()` does that.
+
+**2. Reject a visit for a missing user.**
+
+```python
+try:
+    add_visit(99999, "2026-12-01", "Orphan")
+except sqlite3.IntegrityError as error:
+    print("Rejected:", error)
+```
+
+Expected: `Rejected: FOREIGN KEY constraint failed`, and the visits count is unchanged. If the insert succeeds, the pragma is off, the `REFERENCES` clause is missing, or you are querying a different database file.
+
+**3. Delete a user who has visits.** With the declared foreign key and no `ON DELETE` action, SQLite's default is `NO ACTION`, so the delete is refused:
+
+```python
+connection = connect()
+try:
+    connection.execute("DELETE FROM users WHERE id = ?", (ada,))
+    connection.commit()
+except sqlite3.IntegrityError as error:
+    print("Refused:", error)
+finally:
+    connection.close()
+```
+
+Expected: `Refused: FOREIGN KEY constraint failed`; both counts are unchanged. This protects history. Decide the policy deliberately. Two common choices:
+
+- **Refuse (recommended here).** The application checks and explains that a user with visits cannot be deleted until the visits are removed or reassigned. Deleting the visits first, then the user, is an explicit operator action.
+- **Cascade.** Declare `REFERENCES users(id) ON DELETE CASCADE`. Deleting the user then deletes every visit automatically. It is convenient and dangerous: one delete silently erases history. SQLite cannot add this behaviour to an existing table; you must create a new table, copy the rows, drop the old one and rename.
+
+To delete a user and their visits explicitly, use one transaction:
+
+```python
+def delete_user_and_visits(user_id):
+    connection = connect()
+    try:
+        connection.execute(
+            "DELETE FROM visits WHERE user_id = ?", (user_id,)
+        )
+        connection.execute("DELETE FROM users WHERE id = ?", (user_id,))
+        connection.commit()
+    finally:
+        connection.close()
+```
+
+Both deletes commit together. If the second fails, closing without a commit rolls back the first, so no half-deleted user remains.
+
+**4. Check the joined results.** After inserting three visits for two users, `visits_with_user_names()` must return one row per visit, each with a non-empty `user_name`, and the count must equal `SELECT COUNT(*) FROM visits`. `visits_for_user(ada)` must return only Ada's two visits. Run both the sqlite3 and PyPika versions; expected: identical rows in the same order. If they differ, print `sql` and compare the WHERE clauses.
+
+**5. Check for orphans anyway.**
+
+```sql
+SELECT visits.id, visits.user_id
+FROM visits
+LEFT JOIN users ON users.id = visits.user_id
+WHERE users.id IS NULL;
+```
+
+Expected: no rows. With enforcement on this is a belt-and-braces check; if it returns rows, enforcement was off at some point.
+
+**Common failures:**
+
+- **A duplicate row for one visit** means the join condition is missing or wrong, producing a cartesian product.
+- **`user_name` is `None`** means an orphan and a `LEFT JOIN`; use an inner `JOIN` and repair the data.
+- **Deleting a visit works but deleting the user fails** is the intended protective behaviour, not a bug.
+- **The joined count is lower than the visits count** means some visits point at missing users and the inner join hides them; the orphan query finds them.
+
+Success: missing users are rejected, a user with visits is protected until the visits are handled explicitly, and the joined query returns exactly one correctly named row per visit.
+</details>
+
 ## Phase 5: Learning FastAPI
 
 **Objective:** Turn our Python program into a working web application.
 
-### Section 39: What is FastAPI?
+### Section 40: What is FastAPI?
 
 <details>
 <summary>
@@ -5531,12 +5957,12 @@ Explain the expected response.
 
 ---
 
-You can make a browser request only once the application is installed and a server is running it. Sections 40 and 41 do those jobs; this is the check to run when they are done.
+You can make a browser request only once the application is installed and a server is running it. Sections 41 and 42 do those jobs; this is the check to run when they are done.
 
 **Steps:**
 
 1. In a terminal, from the project root, activate the virtual environment.
-2. Start the server: `uvicorn app.main:app --reload` (explained in Section 41).
+2. Start the server: `uvicorn app.main:app --reload` (explained in Section 42).
 3. Wait for a line like `Uvicorn running on http://127.0.0.1:8000`.
 4. Open a browser at `http://127.0.0.1:8000/`.
 5. Also open `http://127.0.0.1:8000/docs` for FastAPI's generated documentation.
@@ -5553,16 +5979,16 @@ The browser may show it as plain text with the braces and quotes. That is correc
 
 **Common failures:**
 
-- **`ModuleNotFoundError: No module named 'fastapi'`** — FastAPI is not installed in the active environment; see Section 40.
+- **`ModuleNotFoundError: No module named 'fastapi'`** — FastAPI is not installed in the active environment; see Section 41.
 - **`ModuleNotFoundError: No module named 'app'`** — run from the project root; `app/main.py` must exist.
-- **`Address already in use`** — port 8000 is occupied; Section 41 shows how to choose another.
+- **`Address already in use`** — port 8000 is occupied; Section 42 shows how to choose another.
 - **`404 Not Found`** — the route path differs, or you requested a URL with an extra path segment.
 - **Connection refused** — the server is not running, or it crashed; read the terminal.
 
 Success: the browser shows the welcome JSON, the status is 200, and `/docs` lists the route.
 </details>
 
-### Section 40: Installing FastAPI
+### Section 41: Installing FastAPI
 
 <details>
 <summary>
@@ -5696,7 +6122,7 @@ Expected: the title you gave the app (or `''` if you used `FastAPI()` with no ti
 If both check commands run without a traceback, FastAPI and the application are ready. The next step is running them.
 </details>
 
-### Section 41: Running the server
+### Section 42: Running the server
 
 <details>
 <summary>
@@ -5843,7 +6269,7 @@ Then open `http://127.0.0.1:8001/`.
 Success: the browser shows the welcome message, and the terminal logs a 200 for `GET /`.
 </details>
 
-### Section 42: Application routes
+### Section 43: Application routes
 
 <details>
 <summary>
@@ -5990,7 +6416,7 @@ No route matches the method GET and path `/nothing`, so FastAPI returns its stan
 Success: three 200 responses with rendered HTML, one deliberate 404 with `Not Found`, and one request logged per visit.
 </details>
 
-### Section 43: HTTP methods
+### Section 44: HTTP methods
 
 <details>
 <summary>
@@ -6077,7 +6503,7 @@ What happens:
 
 FastAPI needs the `python-multipart` package to read form bodies. It is included with `fastapi[standard]`; if you installed plain `fastapi`, run `python -m pip install python-multipart`.
 
-Visit `/message` to see the form. Section 44 explains form fields and names in more depth.
+Visit `/message` to see the form. Section 45 explains form fields and names in more depth.
 </details>
 
 <details>
@@ -6122,7 +6548,7 @@ The word POST is the evidence that the form's method reached the server.
 Success: GET returns the form, POST returns the submitted values as JSON, and the Network tab shows the method changing from GET to POST.
 </details>
 
-### Section 44: HTML forms and FastAPI
+### Section 45: HTML forms and FastAPI
 
 <details>
 <summary>
@@ -6267,7 +6693,7 @@ Explain how to diagnose missing form fields.
 Success: both fields arrive and are displayed, unusual characters are preserved and escaped, an empty submission is stopped by the browser, and a genuinely missing field yields a clear 422 naming it.
 </details>
 
-### Section 45: Understanding Pydantic
+### Section 46: Understanding Pydantic
 
 <details>
 <summary>
@@ -6421,7 +6847,7 @@ The function was not called and nothing was saved. That is the point of validati
 Success: valid data returns 200; each invalid case returns 422, names the failing field and location, and does not run the route function.
 </details>
 
-### Section 46: Connecting FastAPI to SQLite
+### Section 47: Connecting FastAPI to SQLite
 
 <details>
 <summary>
@@ -6558,7 +6984,7 @@ If the page shows an empty table, the route works but the database is empty or a
 Success: the browser table's count and contents match the SQLite file, and the terminal logs a 200.
 </details>
 
-### Section 47: Saving information through FastAPI
+### Section 48: Saving information through FastAPI
 
 <details>
 <summary>
@@ -6608,7 +7034,7 @@ def add_user(name, email):
         connection.close()
 ```
 
-The `?` placeholders keep the values out of the SQL text. Add the registration routes to your existing `app/main.py`, keeping the `/users` route from Section 46. The complete file for this step is:
+The `?` placeholders keep the values out of the SQL text. Add the registration routes to your existing `app/main.py`, keeping the `/users` route from Section 47. The complete file for this step is:
 
 ```python
 import html
@@ -6667,7 +7093,7 @@ What each part does:
 - `database.add_user(...)` passes ordinary Python values to a parameterized statement. No SQL string is built in the route, and no user value is concatenated into SQL.
 - The `UNIQUE` constraint on `email` raises `sqlite3.IntegrityError` for a duplicate. The route catches that one case and returns **409 Conflict** with a useful page.
 - On success, `RedirectResponse("/users", status_code=303)` answers the POST with a redirect. The browser then sends a GET to `/users`. This is the **Post/Redirect/Get** pattern: refreshing the resulting page does not resubmit the form.
-- If `/users` does not exist yet, add the route from Section 46, or redirect to `/` for now.
+- If `/users` does not exist yet, add the route from Section 47, or redirect to `/` for now.
 
 This route has no SQL of its own. That separation is what keeps the database code safe and testable.
 </details>
@@ -6729,7 +7155,7 @@ python -c "import sqlite3; c=sqlite3.connect('database/app.db'); print(c.execute
 Success: valid submissions appear in both SQLite and `/users`; every invalid submission is rejected with 422 or 409 and leaves the row count unchanged.
 </details>
 
-### Section 48: First database-backed web application
+### Section 49: First database-backed web application
 
 <details>
 <summary>
@@ -6960,7 +7386,7 @@ Success: all four operations work, the database matches the pages, and a restart
 
 **Objective:** Generate HTML directly from Python instead of using a separate template language.
 
-### Section 49: What is htpy?
+### Section 50: What is htpy?
 
 <details>
 <summary>
@@ -7084,7 +7510,7 @@ If things go wrong:
 Success: the heading and paragraph render as HTML, and its source matches the elements the Python function built.
 </details>
 
-### Section 50: Creating HTML elements
+### Section 51: Creating HTML elements
 
 <details>
 <summary>
@@ -7218,7 +7644,7 @@ Common problems:
 Success: the source matches the tree, and the Elements panel shows the same parent-child relationships.
 </details>
 
-### Section 51: HTML attributes
+### Section 52: HTML attributes
 
 <details>
 <summary>
@@ -7339,7 +7765,7 @@ Common errors:
 Success: every attribute appears as intended, the link navigates, and the form reaches the route with both values.
 </details>
 
-### Section 52: Nested HTML structures
+### Section 53: Nested HTML structures
 
 <details>
 <summary>
@@ -7495,7 +7921,7 @@ If the footer appears above the content, its position in the Python list is wron
 Success: the four landmarks appear in header → main → footer order and are nested as described.
 </details>
 
-### Section 53: Reusable page layouts
+### Section 54: Reusable page layouts
 
 <details>
 <summary>
@@ -7622,7 +8048,7 @@ Common problems:
 Success: one layout definition, two visibly different content areas, and identical frames everywhere else.
 </details>
 
-### Section 54: Reusable HTML components
+### Section 55: Reusable HTML components
 
 <details>
 <summary>
@@ -7738,7 +8164,7 @@ Try the same with `field`: change its wrapping `div` class from `field` to `form
 If only one page changes, it was probably edited directly rather than through the component. If neither changes, the server did not reload, or the page imports a different module. Success: one edit in `app/components.py` visibly updates every place the component is used.
 </details>
 
-### Section 55: Display database records with htpy
+### Section 56: Display database records with htpy
 
 <details>
 <summary>
@@ -7873,7 +8299,7 @@ Common problems:
 Success: the browser rows and the SQLite rows agree in count and contents, and a newly added record appears after reload.
 </details>
 
-### Section 56: Forms using htpy
+### Section 57: Forms using htpy
 
 <details>
 <summary>
@@ -7918,7 +8344,7 @@ Connect it to the existing FastAPI route.
 
 ---
 
-We will replace the `/users/new` form from Section 48. The POST handler at `/users` stays exactly as it is; only the GET page changes.
+We will replace the `/users/new` form from Section 49. The POST handler at `/users` stays exactly as it is; only the GET page changes.
 
 In `app/main.py`, import the pieces and write:
 
@@ -7993,7 +8419,7 @@ Common problems and diagnoses:
 Success: the form reaches the existing route unchanged, the database gains exactly one record, and invalid input produces a clear failure rather than a crash.
 </details>
 
-### Section 57: Generating partial HTML
+### Section 58: Generating partial HTML
 
 <details>
 <summary>
@@ -8115,7 +8541,7 @@ Common problems:
 Success: the response body begins with `<ul` or `<p`, contains only the list markup, and has no document shell.
 </details>
 
-### Section 58: Consolidate htpy
+### Section 59: Consolidate htpy
 
 <details>
 <summary>
@@ -8154,7 +8580,7 @@ Remove Jinja2 and unnecessary template files if any were introduced.
 
 ---
 
-Gather the page-building code into `app/pages.py` and leave the routes in `app/main.py` as thin handlers. Keep the small pieces in `app/components.py` from Section 54.
+Gather the page-building code into `app/pages.py` and leave the routes in `app/main.py` as thin handlers. Keep the small pieces in `app/components.py` from Section 55.
 
 In `app/pages.py`, move `layout` and every page function:
 
@@ -8262,7 +8688,7 @@ Success: every page works after the reorganization and no Jinja2 dependency or t
 
 **Objective:** Give the application a consistent appearance without a complicated CSS framework.
 
-### Section 59: What is Chota?
+### Section 60: What is Chota?
 
 <details>
 <summary>
@@ -8360,7 +8786,7 @@ If Chota is missing, the page still works but looks unstyled: serif text, defaul
 Success: the page shows the styled typography and controls, and the Network tab confirms the stylesheet returned 200.
 </details>
 
-### Section 60: Basic Chota styling
+### Section 61: Basic Chota styling
 
 <details>
 <summary>
@@ -8471,7 +8897,7 @@ If styles seem unchanged after removing the link, you may be looking at a cached
 Success: the before-and-after difference is obvious, and the only mechanism producing it is one stylesheet link with no build tools.
 </details>
 
-### Section 61: Buttons and links
+### Section 62: Buttons and links
 
 <details>
 <summary>
@@ -8549,7 +8975,7 @@ How the library works:
 - `link_button` produces an `<a>` with the same visual classes. It still navigates, which is the correct behaviour for a link.
 - The visible text is a child and is escaped by htpy.
 
-These two functions replace `button_component` from Section 54. Update the pages that used it: call `action_button` for controls that perform an action and `link_button` for controls that navigate. Remove the old function once no page imports it.
+These two functions replace `button_component` from Section 55. Update the pages that used it: call `action_button` for controls that perform an action and `link_button` for controls that navigate. Remove the old function once no page imports it.
 
 Example use:
 
@@ -8616,7 +9042,7 @@ Common problems:
 Success: every variation is visually distinct, labels are correct, links navigate, submit buttons submit, and other buttons do nothing.
 </details>
 
-### Section 62: Styling forms
+### Section 63: Styling forms
 
 <details>
 <summary>
@@ -8771,7 +9197,7 @@ Common problems and fixes:
 Success: both forms remain readable, complete and usable at every tested width, with no page-level horizontal scrolling.
 </details>
 
-### Section 63: Layout and grid
+### Section 64: Layout and grid
 
 <details>
 <summary>
@@ -8911,7 +9337,7 @@ Common causes of overflow:
 Success: the layout stays aligned and readable at every tested width, with no horizontal scrolling.
 </details>
 
-### Section 64: Navigation
+### Section 65: Navigation
 
 <details>
 <summary>
@@ -9038,7 +9464,7 @@ Common problems:
 Success: all five destinations open the intended page with status 200, the Back button works, and the current page is identified.
 </details>
 
-### Section 65: Tables
+### Section 66: Tables
 
 <details>
 <summary>
@@ -9193,7 +9619,7 @@ Common problems:
 Success: headings align with their cells, every record is readable at both widths, and only the table wrapper scrolls on a phone.
 </details>
 
-### Section 66: Notifications and messages
+### Section 67: Notifications and messages
 
 <details>
 <summary>
@@ -9316,7 +9742,7 @@ Common problems:
 Success: all four levels are understandable in words alone, visually distinct, and correctly identified to assistive technology.
 </details>
 
-### Section 67: Accessibility and visual clarity
+### Section 68: Accessibility and visual clarity
 
 <details>
 <summary>
@@ -9396,7 +9822,7 @@ Use `autocomplete="name"` for the name field. Do not use a placeholder as the on
 
 **Buttons.** Use real `<button>` elements with visible text. Set `type` explicitly. An icon-only button would need an accessible name, so prefer text.
 
-**Tables.** Keep the `caption` and `scope="col"` headings from Section 65. They let a screen reader announce which column a cell belongs to.
+**Tables.** Keep the `caption` and `scope="col"` headings from Section 66. They let a screen reader announce which column a cell belongs to.
 
 **Contrast and focus.** Check text and background colours with the browser's contrast checker; normal text should meet at least the 4.5:1 guideline. Never remove focus outlines. Add a clear style in the project stylesheet:
 
@@ -9442,7 +9868,7 @@ Common failures:
 Success: the whole application can be navigated, read and operated with the keyboard alone, and focus is always visible.
 </details>
 
-### Section 68: Consolidate Chota
+### Section 69: Consolidate Chota
 
 <details>
 <summary>
@@ -9588,7 +10014,7 @@ Success: every page shares one consistent appearance, and styling is delivered b
 
 **Objective:** Make the application interactive using server-generated HTML.
 
-### Section 69: What is HTMX?
+### Section 70: What is HTMX?
 
 <details>
 <summary>
@@ -9656,7 +10082,7 @@ def demo_page():
     ]
 ```
 
-`CHOTA_URL` already exists from Section 59. Add the fragment helper and two routes to `app/main.py`:
+`CHOTA_URL` already exists from Section 60. Add the fragment helper and two routes to `app/main.py`:
 
 ```python
 from datetime import datetime
@@ -9686,7 +10112,7 @@ def demo_message():
 - The route returns a `<p>` fragment, not a complete document. `HTMLResponse` sends it as `text/html`.
 - `defer=True` lets the browser continue parsing while the script downloads, then runs it after the document is ready.
 
-Why a standalone page? Section 70 adds HTMX to `layout`, and then every page can use it. Building one small page first keeps the moving parts visible.
+Why a standalone page? Section 71 adds HTMX to `layout`, and then every page can use it. Building one small page first keeps the moving parts visible.
 </details>
 
 <details>
@@ -9719,7 +10145,7 @@ Common problems:
 Success: one click produces one `/demo/message` request and updates only `#demo-output`, with no full-page reload.
 </details>
 
-### Section 70: Adding HTMX
+### Section 71: Adding HTMX
 
 <details>
 <summary>
@@ -9781,7 +10207,7 @@ def layout(page_title, content, current=""):
     ]
 ```
 
-Remove the `script` tag from the standalone `demo_page` from Section 69; one copy in `layout` is enough. Every page that renders through `layout` now has HTMX.
+Remove the `script` tag from the standalone `demo_page` from Section 70; one copy in `layout` is enough. Every page that renders through `layout` now has HTMX.
 
 Now add a small demonstration to the dashboard. In `app/pages.py`:
 
@@ -9850,7 +10276,7 @@ Common problems:
 Success: the click produces exactly one `/status` request with `HX-Request: true`, the response is a fragment, and the surrounding page remains untouched.
 </details>
 
-### Section 71: Server-driven buttons
+### Section 72: Server-driven buttons
 
 <details>
 <summary>
@@ -9874,7 +10300,7 @@ That "somewhere" is the **response target**. `hx-target="#user-count"` names the
 
 If you omit `hx-target`, HTMX targets the element that made the request — here, the button — and replaces its contents by default. That is rarely what you want for a button, because the button's label disappears. Naming a separate target is clearer and safer.
 
-`hx-swap` controls how the response is inserted. The default is `innerHTML`, which replaces the target's contents and keeps the target element. `outerHTML` replaces the element itself; `beforeend` appends inside it. Section 72 examines these choices.
+`hx-swap` controls how the response is inserted. The default is `innerHTML`, which replaces the target's contents and keeps the target element. `outerHTML` replaces the element itself; `beforeend` appends inside it. Section 73 examines these choices.
 
 A button that is not inside a form does not need `type="button"`, but writing it explicitly prevents accidental form submission if the markup moves later.
 
@@ -9995,7 +10421,7 @@ Common problems:
 Success: clicking the button updates only `#user-count`, leaves the button in place, and sends one fragment request.
 </details>
 
-### Section 72: Understanding HTMX attributes
+### Section 73: Understanding HTMX attributes
 
 <details>
 <summary>
@@ -10154,7 +10580,7 @@ Common problems:
 Success: all four examples send the intended method, update only their own region, and use the intended swap mode.
 </details>
 
-### Section 73: HTMX forms
+### Section 74: HTMX forms
 
 <details>
 <summary>
@@ -10312,7 +10738,7 @@ Common problems:
 Success: submitting valid details updates only `#users-panel`, adds the row, and leaves the form and page in place.
 </details>
 
-### Section 74: HTMX validation feedback
+### Section 75: HTMX validation feedback
 
 <details>
 <summary>
@@ -10522,7 +10948,7 @@ Common problems:
 Success: every invalid submission returns HTML errors, preserves the entered values, saves nothing, and leaves the page in place.
 </details>
 
-### Section 75: Dynamic search
+### Section 76: Dynamic search
 
 <details>
 <summary>
@@ -10685,7 +11111,7 @@ Common problems:
 Success: search updates only the panel, debounces typing, matches partial names and emails, and safely handles arbitrary text.
 </details>
 
-### Section 76: Pagination
+### Section 77: Pagination
 
 <details>
 <summary>
@@ -10916,7 +11342,7 @@ Common problems:
 Success: 25 records split into 10, 10 and 5; navigation updates only the panel; boundaries and search filters behave correctly.
 </details>
 
-### Section 77: Inline editing
+### Section 78: Inline editing
 
 <details>
 <summary>
@@ -11104,7 +11530,7 @@ def save_user_row(
     )
 ```
 
-`validate_user` is the helper from Section 74, in `app/main.py`. The Save route returns either the edit row with errors or the display row; both are complete `<tr>` elements.
+`validate_user` is the helper from Section 75, in `app/main.py`. The Save route returns either the edit row with errors or the display row; both are complete `<tr>` elements.
 
 Why the per-row id? A table may contain twenty rows. A response must replace one of them, not all of them, and not one cell. `#user-row-7` is unique and stable.
 </details>
@@ -11145,7 +11571,7 @@ Common problems:
 Success: Edit swaps one row, Save persists and returns a display row, Cancel changes nothing, and invalid input stays in edit mode with a message.
 </details>
 
-### Section 78: Consolidate HTMX
+### Section 79: Consolidate HTMX
 
 <details>
 <summary>
@@ -11294,7 +11720,7 @@ Success: every interaction sends the intended request, receives the intended fra
 
 **Objective:** Add small interactive features that do not require a server request.
 
-### Section 79: What is Alpine.js?
+### Section 80: What is Alpine.js?
 
 <details>
 <summary>
@@ -11337,7 +11763,7 @@ Create a small Alpine.js example that opens and closes a message when a button i
 
 ---
 
-Build a standalone demonstration page, as we did for HTMX. Section 80 will move the script into the shared layout.
+Build a standalone demonstration page, as we did for HTMX. Section 81 will move the script into the shared layout.
 
 In `app/pages.py`:
 
@@ -11430,7 +11856,7 @@ Common problems:
 Success: clicking toggles the message with zero network requests, the accessibility state follows, and a reload resets the state.
 </details>
 
-### Section 80: Adding Alpine.js
+### Section 81: Adding Alpine.js
 
 <details>
 <summary>
@@ -11576,7 +12002,7 @@ Common problems:
 Success: one click hides the notice with no server request, the Console is clean, and a reload restores the initial state.
 </details>
 
-### Section 81: Dropdown menus
+### Section 82: Dropdown menus
 
 <details>
 <summary>
@@ -11726,7 +12152,7 @@ Common problems:
 Success: the menu toggles by click and keyboard, closes on outside click and Escape, returns focus, makes no requests, and its links navigate normally.
 </details>
 
-### Section 82: Modal dialogs
+### Section 83: Modal dialogs
 
 <details>
 <summary>
@@ -11752,7 +12178,7 @@ The distinction matters most for destructive operations. Opening a confirmation 
 
 Analogy: a bank teller asks "Are you sure?" before transferring money. The question is not the transfer; the transfer happens after you say yes.
 
-Our modal will combine both tools: Alpine controls whether the dialog is visible and where focus goes; HTMX sends the request only after confirmation. Section 84 connects those pieces for deletion. Here we build and test the dialog itself.
+Our modal will combine both tools: Alpine controls whether the dialog is visible and where focus goes; HTMX sends the request only after confirmation. Section 85 connects those pieces for deletion. Here we build and test the dialog itself.
 </details>
 
 <details>
@@ -11891,7 +12317,7 @@ Common problems:
 Success: the dialog traps focus, closes with Escape, backdrop click or the Close button, returns focus, disables background scrolling, and makes no requests.
 </details>
 
-### Section 83: Tabs and accordions
+### Section 84: Tabs and accordions
 
 <details>
 <summary>
@@ -12083,7 +12509,7 @@ Common problems:
 Success: exactly one tab panel and at most one accordion section are visible, state and ARIA attributes agree, keyboard activation works, and no server request is made.
 </details>
 
-### Section 84: Confirmation dialogs
+### Section 85: Confirmation dialogs
 
 <details>
 <summary>
@@ -12323,7 +12749,7 @@ Common problems:
 Success: cancelling leaves both the page and SQLite untouched, confirming removes exactly the named record, and the refreshed panel appears without a page reload.
 </details>
 
-### Section 85: Browser-side state
+### Section 86: Browser-side state
 
 <details>
 <summary>
@@ -12451,7 +12877,7 @@ Common problems:
 Success: the panel toggles with no network request, no database change, and an initial state you can explain.
 </details>
 
-### Section 86: Improve frontend interactions
+### Section 87: Improve frontend interactions
 
 <details>
 <summary>
@@ -12614,7 +13040,7 @@ Common problems:
 Success: local interactions produce no network traffic, server interactions produce exactly the expected requests, and you can point to the boundary in each case.
 </details>
 
-### Section 87: Understand frontend responsibilities
+### Section 88: Understand frontend responsibilities
 
 <details>
 <summary>
@@ -12750,7 +13176,7 @@ Common problems:
 Success: you can point to the same form and say which technology produced its HTML, which sends its request, which styles it, and which part (if any) is local state.
 </details>
 
-### Section 88: Complete the interactive application
+### Section 89: Complete the interactive application
 
 <details>
 <summary>
@@ -12894,11 +13320,365 @@ Common failures and diagnosis:
 Success: every feature works individually and together, local actions make no requests, server actions return fragments, data persists, and the Console and terminal are clean.
 </details>
 
+### Section 90: Accessibility and focus management lab
+
+<details>
+<summary>
+Explain keyboard navigation, focus, screen readers, focus trapping and restoration, and live regions.
+Explain why an HTMX swap can lose focus and why a modal must return focus to its trigger.
+</summary>
+
+---
+
+Accessibility for keyboard and screen-reader users rests on a few connected ideas.
+
+**Keyboard navigation.** Tab moves focus forward through focusable elements in document order; Shift+Tab moves backward. Enter follows links and submits forms; Space activates buttons and toggles checkboxes. Escape closes menus, dialogs and other temporary surfaces. A page is keyboard-operable when every action can be reached and triggered this way, and when focus is always visible.
+
+**Focus** is the element that will receive keyboard input. It is not the same as mouse hover or the browser's scroll position. Only certain elements are focusable by default: links with `href`, buttons, inputs, selects, textareas and anything with `tabindex`. `document.activeElement` reports the current target. Moving focus deliberately with `.focus()` is how a script hands control to a new region.
+
+**Screen readers** walk the same structure without a mouse. They announce an element's role, accessible name and state: "button, Delete user, collapsed." Some reading modes follow focus; others browse the whole page. An element that looks like a control but is built from a `div` has no role and cannot be operated. ARIA attributes describe what the markup cannot; they never add behaviour.
+
+**Focus trapping and restoration.** A modal dialog must keep Tab and Shift+Tab inside it while it is open; otherwise focus wanders behind the backdrop into controls the person cannot see. When the dialog closes, focus must return to the control that opened it. Without restoration, focus falls to the top of the document and a keyboard user loses their place; a screen-reader user loses the context that the dialog was about.
+
+**Live regions** announce changes without moving focus. `role="status"` or `aria-live="polite"` waits for a pause and reads the new text; `aria-live="assertive"` or `role="alert"` interrupts. The region must exist in the page before its content changes, must not be `display: none`, and should change only with a short, useful message.
+
+**Why an HTMX swap loses focus.** HTMX replaces the target's DOM with the server's HTML. If the focused element was inside that target — a search box, an inline-edit field or a Save button — the old element is destroyed. The browser moves focus to the document body, so the next Tab starts at the top and the screen reader's position resets. The fix is to avoid swapping the focused element, or to restore focus deliberately after the swap. A modal closing is the same problem in miniature: its buttons disappear, so the opener must receive focus explicitly. Focus is state, and any operation that removes the focused node must put it somewhere sensible.
+</details>
+
+<details>
+<summary>
+Audit our forms, navigation, dropdown, modal, tabs and HTMX updates.
+Add a skip link, visible focus, focus trap and focus return for the Alpine modal, and live-region announcements for search, pagination and inline editing.
+</summary>
+
+---
+
+Audit first. The table records what each surface does now and what this lab changes.
+
+| Area | Finding | Change |
+|---|---|---|
+| Forms | Labels exist, but error text is not connected to its field. | Add `aria-describedby` and `aria-invalid`. |
+| Navigation | The skip link exists, but the main target is not focusable, so Enter scrolls without moving focus. | Add `tabindex="-1"` to `main`. |
+| Dropdown | The trigger has `aria-expanded`, `aria-controls` and Escape returns focus. | No change; verify it in the test pass. |
+| Modal | `role="dialog"` and `x-trap` are present, but focus return depends on the plugin remembering the opener. | Keep the trap and restore the opener explicitly. |
+| Tabs | `aria-selected` is bound, but every tab is in the Tab order and arrow keys do nothing. | Add roving `tabindex` and Left/Right arrows. |
+| HTMX | `#users-panel` carries `aria-live="polite"`, so each search or page change announces the whole table. Inline-edit swaps destroy the focused control. | Move messages to one small status region and restore focus after swaps that consumed it. |
+
+**Skip link and visible focus.** Make the target focusable and keep a strong ring:
+
+```python
+a(href="#main-content", class_="skip-link")["Skip to main content"],
+header[ ... ],
+main(id="main-content", tabindex="-1")[ ... ],
+```
+
+```css
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    background: #ffffff;
+    padding: 0.75rem 1rem;
+    z-index: 200;
+}
+.skip-link:focus {
+    left: 0;
+}
+:focus-visible {
+    outline: 3px solid #14854f;
+    outline-offset: 2px;
+}
+```
+
+`tabindex="-1"` makes `main` focusable by script without adding it to the Tab order, so the skip link can move focus there. The link is off-screen until focused, then appears at the top-left. `:focus-visible` restores a ring wherever Chota's reset is too faint.
+
+**Modal trap and return.**
+
+```python
+def delete_modal(user):
+    return div(**{"x-data": "{ open: false, trigger: null }"})[
+        button(
+            type="button",
+            class_="button outline",
+            **{
+                "aria-haspopup": "dialog",
+                "@click": "trigger = $event.currentTarget; open = true",
+            },
+        )["Delete"],
+        div(
+            class_="modal-backdrop",
+            **{
+                "x-show": "open",
+                "x-cloak": True,
+                "x-trap.noscroll": "open",
+                "x-effect": "open || (trigger && trigger.focus())",
+                "@keydown.escape.window": "open = false",
+                "@click.self": "open = false",
+            },
+        )[
+            div(
+                role="dialog",
+                **{
+                    "aria-modal": "true",
+                    "aria-labelledby": "delete-title",
+                    "aria-describedby": "delete-text",
+                },
+            )[
+                h2(id="delete-title")[f"Delete {user['name']}?"],
+                p(id="delete-text")["This cannot be undone."],
+                button(
+                    type="button",
+                    class_="button",
+                    **{"@click": "open = false"},
+                )["Cancel"],
+                button(
+                    type="button",
+                    class_="button primary",
+                    **{
+                        "hx-post": "/users/delete",
+                        "hx-vals": f'{{"user_id": {user["id"]}}}',
+                        "hx-target": "#users-panel",
+                        "hx-swap": "outerHTML",
+                        "@click": "open = false",
+                    },
+                )["Delete user"],
+            ],
+        ],
+    ]
+```
+
+`x-trap.noscroll="open"` confines Tab to the dialog and stops background scrolling; the focus plugin moves focus into the dialog. The component records the button that opened it, and the `x-effect` returns focus there when `open` becomes false. The heading supplies the dialog's accessible name through `aria-labelledby`.
+
+**Tabs.** Give each tab a ref, keep only the selected tab in the Tab order, and move with arrows:
+
+```python
+button(
+    type="button",
+    role="tab",
+    id="tab-overview",
+    **{
+        "x-ref": "tabOverview",
+        "aria-controls": "panel-overview",
+        ":aria-selected": "tab === 'overview'",
+        ":tabindex": "tab === 'overview' ? 0 : -1",
+        "@click": "tab = 'overview'",
+        "@keydown.arrow-right.prevent": "tab = 'users'; $refs.tabUsers.focus()",
+        "@keydown.arrow-left.prevent": "tab = 'settings'; $refs.tabSettings.focus()",
+    },
+)["Overview"],
+```
+
+Repeat on each tab, pointing the arrows at the next and previous refs. Roving `tabindex` means Tab enters the tab list once, at the selected tab; Left and Right move and select.
+
+**Forms.** Connect each error to its field:
+
+```python
+def field(name, label_text, value, error=None, input_type="text"):
+    attributes = {
+        "type": input_type,
+        "id": name,
+        "name": name,
+        "value": value,
+        "aria-invalid": "true" if error else "false",
+    }
+    if error:
+        attributes["aria-describedby"] = f"{name}-error"
+    return div(class_="field")[
+        label(for_=name)[label_text],
+        input(**attributes),
+        p(id=f"{name}-error", class_="field-error")[error or ""],
+    ]
+```
+
+`aria-invalid` announces the field's state, and `aria-describedby` makes the error part of its accessible description.
+
+**Live-region announcements.** Put one small region in the layout:
+
+```python
+div(
+    id="announcer",
+    role="status",
+    class_="visually-hidden",
+    **{"aria-live": "polite", "aria-atomic": "true"},
+)[""],
+```
+
+Add a server-rendered out-of-band update. HTMX processes an element carrying `hx-swap-oob` anywhere in the response and swaps it into the element with the matching id:
+
+```python
+def announcement(message):
+    return div(
+        id="announcer",
+        role="status",
+        class_="visually-hidden",
+        **{
+            "aria-live": "polite",
+            "aria-atomic": "true",
+            "hx-swap-oob": "innerHTML",
+        },
+    )[message]
+```
+
+Include it after the normal fragment. Search and pagination return the panel plus a message; inline editing returns the row plus a message:
+
+```python
+@app.get("/users/panel")
+def users_panel_fragment(page: int = 1, q: str = ""):
+    rows, page, total_pages = load_users(page, q)
+    message = f"{len(rows)} users on page {page} of {total_pages}."
+    return HTMLResponse(
+        str(pages.users_panel(rows, page, total_pages, q))
+        + str(pages.announcement(message))
+    )
+
+
+@app.post("/users/{user_id}/row")
+def save_user_row(user_id: int, name: str = Form(...), email: str = Form(...)):
+    database.update_user(user_id, name, email)
+    row = database.get_user_by_id(user_id)
+    return HTMLResponse(
+        str(pages.user_row(row))
+        + str(pages.announcement(f"{name} updated."))
+    )
+```
+
+The cancel route returns `"Edit cancelled."` the same way. Remove `aria-live` from `#users-panel`; otherwise the table and the message are both announced and the table is read row by row after every search. The small region must be visually hidden, not `display: none`:
+
+```css
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+```
+
+**Restore focus after swaps.** Add `app/static/js/app.js` and load it with `defer` after HTMX:
+
+```javascript
+let restoreTarget = null;
+
+document.body.addEventListener("htmx:beforeSwap", (event) => {
+  if (event.detail.target.contains(document.activeElement)) {
+    restoreTarget = event.detail.target.id;
+  }
+});
+
+document.body.addEventListener("htmx:beforeRequest", (event) => {
+  if (event.detail.elt.closest("[role='dialog']")) {
+    restoreTarget = event.detail.target.id;
+  }
+});
+
+document.body.addEventListener("htmx:afterSwap", () => {
+  if (!restoreTarget) return;
+  const target = document.getElementById(restoreTarget);
+  restoreTarget = null;
+  if (!target) return;
+  const next =
+    target.querySelector("[data-focus]") ||
+    target.querySelector(
+      "button, a[href], input, select, textarea, [tabindex]:not([tabindex='-1'])"
+    );
+  if (next) next.focus();
+});
+```
+
+The search box sits outside `#users-panel`, so typing keeps focus there and no restoration runs. Pagination, inline edit and save replace the focused element, so focus moves to a sensible control in the new content. A request sent from inside a dialog also needs this: confirming a deletion replaces the panel that holds the opener, so the request listener marks the target before the swap. For the paginated panel, mark the result heading as the destination:
+
+```python
+p(id="users-heading", tabindex="-1", **{"data-focus": True})[
+    f"Users ({total})"
+],
+```
+
+A screen reader then reads the result summary rather than landing on an arbitrary row action.
+</details>
+
+<details>
+<summary>
+Test keyboard-only and with a screen reader.
+Check tab order, focus after HTMX swaps, Escape closing the modal, and that status messages are announced; list common failures and fixes.
+</summary>
+
+---
+
+Test in two passes: keyboard only, then with a screen reader such as VoiceOver on macOS or NVDA on Windows. Use Chrome or Firefox for the keyboard pass and the screen reader's supported browser for the second.
+
+**Keyboard-only.**
+
+1. Load `/users`, click the address bar and press Tab once. Expected: **Skip to main content** appears at the top-left with a strong ring. If it never appears, it is hidden with `display: none` or is not the first focusable element.
+2. Press Enter. Expected: focus moves to the main region, and the next Tab reaches the search field, not the navigation. If focus stays on the skip link, `main` lacks `tabindex="-1"` or the target id is wrong.
+3. Continue tabbing. Expected: document order, with a visible ring on every stop. If controls are skipped, look for `tabindex="-1"`, `visibility: hidden` or an ancestor with `display: none`.
+4. Focus the search box and type `ada`. Expected: rows update and the search box keeps focus. If focus drops to the body, the input is inside the swapped target.
+5. Tab to a row's **Edit** button and press Enter. Expected: the row becomes a form and focus enters its first field. Press Enter on **Save**. Expected: the row returns to display and focus lands on that row's **Edit** button. If focus is lost, the restoration listener is missing or `htmx:beforeSwap` did not see the focused element.
+6. Open the account dropdown with Enter. Expected: `aria-expanded` becomes true, Tab enters the menu, Escape closes it and focus returns to **Account**.
+7. Open a delete dialog. Expected: focus moves inside, Tab cycles between **Cancel** and **Delete user** without reaching the page behind, Escape closes, and focus returns to the **Delete** button that opened it. If Tab escapes, `x-trap` is not active; if focus lands on the body, the trigger was not recorded.
+8. Paginate with the keyboard. Expected: the page amount changes, focus lands on the result heading, and the status region announces the page. If focus is lost, the pager links were swapped without restoration.
+
+**Screen reader.**
+
+9. Turn the screen reader on and reload. Expected: the skip link and navigation are announced as links, the table as a table with column headers, and the search box as an edit field with the name **Search users**.
+10. Search. Expected: one short announcement such as **3 users on page 1 of 1.**, not a reading of every row. If the whole table is read, `aria-live` is still on the panel or the message region is too large.
+11. Paginate. Expected: **10 users on page 2 of 3.** Inline-edit a record and save. Expected: **Ada Lovelace updated.** If nothing is announced, the region was created with the content instead of existing beforehand, is `display: none`, or was updated in the same frame as the swap.
+12. Open the dialog. Expected: **dialog, Delete Ada Lovelace?** and a description, **This cannot be undone.** Press Escape. Expected: focus returns to the **Delete** button and is announced.
+
+A browser test can pin the focus behaviour:
+
+```python
+from playwright.sync_api import expect
+
+BASE_URL = "http://127.0.0.1:8000"
+
+
+def test_modal_returns_focus_to_trigger(page):
+    page.goto(BASE_URL + "/users")
+    trigger = page.locator("#user-row-1").get_by_role("button", name="Delete")
+    trigger.click()
+    dialog = page.get_by_role("dialog")
+    expect(dialog).to_be_visible()
+    expect(dialog).to_contain_text("Delete")
+    page.keyboard.press("Escape")
+    expect(dialog).to_be_hidden()
+    expect(trigger).to_be_focused()
+
+
+def test_inline_edit_restores_focus(page):
+    page.goto(BASE_URL + "/users")
+    row = page.locator("#user-row-1")
+    row.get_by_role("button", name="Edit").click()
+    row.get_by_label("Name").fill("Ada Lovelace")
+    row.get_by_role("button", name="Save").click()
+    expect(row.get_by_role("button", name="Edit")).to_be_focused()
+```
+
+The server must be running and seeded for these tests.
+
+**Common failures and fixes:**
+
+- **No visible focus ring** means CSS sets `outline: none` without a replacement; restore `:focus-visible`.
+- **Tab escapes the modal** means `x-trap` is absent or the focus plugin loaded after Alpine; check script order and the Console.
+- **Focus falls to the body after a swap** means the focused element was replaced; target a stable ancestor or restore focus in `htmx:afterSwap`.
+- **A status message is never announced** means the live region was inserted with the message, uses `display: none`, or already contained the same text; keep it in the layout and change its text.
+- **The whole table is announced** means `aria-live` sits on `#users-panel`; move it to the small status region.
+- **The skip link scrolls but focus stays at the top** means the target lacks `tabindex="-1"`.
+- **A screen reader says only "button"** means the control has no accessible name; add visible text or `aria-label`.
+- **The dialog has no name** means `aria-labelledby` points at a missing id.
+- **The dropdown does not announce its state** means `:aria-expanded` is not bound to the same value as `x-show`.
+
+Success: the whole application is operable with the keyboard alone, focus is visible and returns to a predictable place, the modal traps and releases focus, and search, pagination and inline editing each produce one short announcement.
+</details>
+
 ## Phase 10: Security, testing and deployment
 
 **Objective:** Make the application safe, testable and available to users.
 
-### Section 89: Understanding authentication
+### Section 91: Understanding authentication
 
 <details>
 <summary>
@@ -12919,7 +13699,7 @@ The pieces:
 
 Authentication and **authorization** are different questions. Authentication asks **who are you?** Authorization asks **what are you allowed to do?** A key-card analogy: the card reader authenticates you at the door; the list of rooms your card opens authorizes you inside. In our application, every visitor can authenticate by logging in, but only an administrator will be allowed to delete records.
 
-The distinction matters because the two fail differently. If authentication is weak, one person can act as another. If authorization is missing, a legitimate logged-in user can perform actions reserved for administrators. We will need both, and Section 91 will show how sessions carry a proved identity from one request to the next.
+The distinction matters because the two fail differently. If authentication is weak, one person can act as another. If authorization is missing, a legitimate logged-in user can perform actions reserved for administrators. We will need both, and Section 93 will show how sessions carry a proved identity from one request to the next.
 </details>
 
 <details>
@@ -12944,7 +13724,7 @@ The **screens** are:
 - `/dashboard` — the protected destination after a successful login.
 - `/logout` — not a screen, but an action that ends the session.
 
-The **account record** will be one row in `users`: `id`, `name`, `email`, `created`. Section 90 adds a hashed password column and Section 91 adds an administrator flag, so the design leaves room for both.
+The **account record** will be one row in `users`: `id`, `name`, `email`, `created`. Section 92 adds a hashed password column and Section 93 adds an administrator flag, so the design leaves room for both.
 
 The **flow** is: register → server validates → account stored → redirect to login → log in → server checks credentials → dashboard. Each form submits with POST, and each successful state change ends in a **redirect**, so refreshing a page never repeats the submission. Invalid credentials produce one generic message, never "that email exists" or "wrong password."
 
@@ -12974,10 +13754,10 @@ Walk through `/login` with a known account and then with bad input.
 
 **Common mistakes:** a redirect loop because `/login` itself requires a session; a cookie that is not set because `Secure` is on while testing over plain HTTP; and passwords placed in a URL or a log line.
 
-Success: valid credentials reach the dashboard, invalid credentials stay on the login page with the same generic message, and no private page renders without a session. Section 91 implements this design with `SessionMiddleware`.
+Success: valid credentials reach the dashboard, invalid credentials stay on the login page with the same generic message, and no private page renders without a session. Section 93 implements this design with `SessionMiddleware`.
 </details>
 
-### Section 90: Secure registration and login
+### Section 92: Secure registration and login
 
 <details>
 <summary>
@@ -13201,11 +13981,11 @@ def login(email: str = Form(...), password: str = Form(...)):
     return HTMLResponse(str(welcome_page(user["name"])))
 ```
 
-The login response proves the credentials but does not yet keep the person signed in; Section 91 adds the session cookie. The error message never says whether the email or the password was wrong, because that would reveal which accounts exist.
+The login response proves the credentials but does not yet keep the person signed in; Section 93 adds the session cookie. The error message never says whether the email or the password was wrong, because that would reveal which accounts exist.
 
 The email check is deliberately simple: it catches obvious typos, not every invalid address. Only a confirmation message sent to the address can prove that it exists and belongs to the person.
 
-**5. The pages.** In `app/pages.py`, using the existing `layout`, add forms with labels and a hidden-free design (CSRF arrives in Section 92):
+**5. The pages.** In `app/pages.py`, using the existing `layout`, add forms with labels and a hidden-free design (CSRF arrives in Section 94):
 
 ```python
 def register_page(name="", email="", error=None):
@@ -13314,7 +14094,7 @@ Expected: the name and email, and a `password_hash` beginning `$argon2id$`. It m
 
 **3. Duplicate email.** Register the same address again. Expected: status 400, **That email address is already registered.**, and still one matching row. If the page shows 500 with `UNIQUE constraint failed`, the `IntegrityError` is not caught.
 
-**4. Successful login.** Open `/login` and enter the same credentials. Expected: 200 and a page saying the credentials were accepted. No session exists yet, so refreshing does not keep you signed in; that arrives in Section 91.
+**4. Successful login.** Open `/login` and enter the same credentials. Expected: 200 and a page saying the credentials were accepted. No session exists yet, so refreshing does not keep you signed in; that arrives in Section 93.
 
 **5. Wrong password.** Submit the right email with `wrong-password`. Expected: status 401 and the generic **Email or password is incorrect.**, with no mention of which field failed.
 
@@ -13336,7 +14116,7 @@ Expected: no matching line and exit status 1. Argon2 stored a salt and a hash, n
 Success: every outcome behaves as described, and no command finds the password in the database.
 </details>
 
-### Section 91: Sessions and permissions
+### Section 93: Sessions and permissions
 
 <details>
 <summary>
@@ -13427,7 +14207,7 @@ app.add_middleware(
 )
 ```
 
-The middleware parses the signed cookie on every request and exposes a dictionary as `request.session`. `https_only` must stay false only while testing over plain HTTP; with it true over HTTP the browser never sends the cookie and login appears broken. Section 98 makes the production value explicit.
+The middleware parses the signed cookie on every request and exposes a dictionary as `request.session`. `https_only` must stay false only while testing over plain HTTP; with it true over HTTP the browser never sends the cookie and login appears broken. Section 100 makes the production value explicit.
 
 **4. Login and logout.** In `app/routes/auth.py`, add `request: Request` to the login function's parameters (and import `Request`). Then replace the old `return HTMLResponse(str(welcome_page(...)))` line with these three lines, after the successful password check:
 
@@ -13576,7 +14356,7 @@ sqlite3 database/app.db \
 **Common errors:** a redirect loop because `/login` requires a session; a cookie missing `Secure` in production; a 500 because `request.session` is used without `SessionMiddleware`; permissions checked only in the template. Success: every protected action is refused by the server when the role does not allow it, regardless of the interface.
 </details>
 
-### Section 92: Web application security
+### Section 94: Web application security
 
 <details>
 <summary>
@@ -13683,7 +14463,7 @@ def register_page(csrf_token="", name="", email="", error=None):
         error_block,
         form(method="post", action="/register")[
             input(type="hidden", name="csrf_token", value=csrf_token),
-            # ... the visible fields from Section 90 ...
+            # ... the visible fields from Section 92 ...
             button(type="submit")["Create account"],
         ],
     ])
@@ -13718,7 +14498,7 @@ def register(
 
 **5. Password handling.** Argon2id, a minimum length of 12, one generic login error, and no password in logs, URLs or error pages. A failed login returns 401 without revealing whether the email exists. Never add the password to a log line while debugging.
 
-**6. Errors.** Unexpected exceptions should produce a generic 500 page and a full traceback in the server log, never in the browser. Add a handler in `app/main.py` later, when we prepare production settings in Section 98.
+**6. Errors.** Unexpected exceptions should produce a generic 500 page and a full traceback in the server log, never in the browser. Add a handler in `app/main.py` later, when we prepare production settings in Section 100.
 
 Explain the diff in the commit message: parameterized values, escaped output, token checked before mutation, cookie flags, hashed passwords. If any one of these is missing, the application is not ready to face the internet.
 </details>
@@ -13767,7 +14547,7 @@ Use this checklist against a running copy with at least one ordinary account and
 **Diagnosis.** A 403 on every form means the token is missing from the form or the session cookie is not being sent. A delete that succeeds with a missing token means `check_csrf` is absent from that route. A script dialog means output is not escaped. A `no such table` error means SQL injection succeeded and the table was dropped; restore from backup and fix the query. Success: every item behaves as stated, and the database is unchanged by the rejected attempts.
 </details>
 
-### Section 93: Introduction to pytest
+### Section 95: Introduction to pytest
 
 <details>
 <summary>
@@ -13801,7 +14581,7 @@ An **assertion** is a statement that must be true. `assert result is False` says
 
 A **test result** is one of three things: **passed** (the function returned normally and every assertion held), **failed** (an assertion was false) or **error** (the test itself raised an unexpected exception, often during setup). The summary line counts each kind.
 
-We will start with a **unit test**: one small function, called directly, with no server and no database. Section 94 adds database tests; Section 95 adds HTTP tests; Section 96 adds browser tests. Each level gives different evidence.
+We will start with a **unit test**: one small function, called directly, with no server and no database. Section 96 adds database tests; Section 97 adds HTTP tests; Section 98 adds browser tests. Each level gives different evidence.
 </details>
 
 <details>
@@ -13919,7 +14699,7 @@ Exit codes: `0` means all selected tests passed, `1` means at least one failed, 
 Success: `4 passed`, exit status 0, and you can explain what each dot represents.
 </details>
 
-### Section 94: Testing the application
+### Section 96: Testing the application
 
 <details>
 <summary>
@@ -13939,7 +14719,7 @@ What each level should check:
 
 - **Unit tests:** `is_valid_email`, `validate_registration`, password hashing and verification, and any pure function that turns inputs into outputs.
 - **Integration tests:** creating, reading, updating and deleting users; the unique email constraint; the default `created` timestamp; hashing on insert and verification on read.
-- **Not yet:** routes, status codes, form encoding and redirects belong to HTTP tests in Section 95; HTMX, Alpine.js and layout belong to browser tests in Section 96.
+- **Not yet:** routes, status codes, form encoding and redirects belong to HTTP tests in Section 97; HTMX, Alpine.js and layout belong to browser tests in Section 98.
 
 Tests should use a **temporary database** for three reasons. First, they must never modify `database/app.db`, which holds real work. Second, each test needs a **known state**: a test that starts with whatever an earlier test left behind can pass or fail for reasons unrelated to the code. Third, repeatability: the suite must produce the same result on every run, in any order, on any machine. A fresh temporary file per test delivers all three.
 
@@ -13955,7 +14735,7 @@ Make each test create the data it needs and start from a known state.
 
 ---
 
-The suite has three parts: a fixture that builds a temporary database, a few data-access functions the tests will exercise, and thirteen new tests. The four `is_valid_email` tests from Section 93 still run alongside them.
+The suite has three parts: a fixture that builds a temporary database, a few data-access functions the tests will exercise, and thirteen new tests. The four `is_valid_email` tests from Section 95 still run alongside them.
 
 **1. The fixture.** Create `tests/conftest.py`:
 
@@ -14038,7 +14818,7 @@ def delete_user(user_id: int) -> None:
         connection.close()
 ```
 
-`create_user`, `hash_password`, `verify_password`, `is_valid_email` and `validate_registration` already exist from Sections 90 and 93.
+`create_user`, `hash_password`, `verify_password`, `is_valid_email` and `validate_registration` already exist from Sections 92 and 95.
 
 **3. The tests.** Create `tests/test_database.py`:
 
@@ -14168,7 +14948,7 @@ Expected: `13 passed`. Then run the whole suite:
 pytest -q
 ```
 
-Expected: `17 passed`: these thirteen tests plus the four validation tests from Section 93.
+Expected: `17 passed`: these thirteen tests plus the four validation tests from Section 95.
 </details>
 
 <details>
@@ -14215,10 +14995,10 @@ When something fails, read the last block from the bottom up: the assertion, the
 - **Tests are very slow**: Argon2 is working as intended. Reduce the number of hashes, not the cost parameters.
 - **`created` is `None`**: the insert did not set the column and the schema has no default. Align `create_user` and `SCHEMA`.
 
-Fix the code or the test according to which one is wrong. If the test's expectation was mistaken, change the test and say why; do not weaken an assertion merely to make the suite green. Continue to Section 95 only when the suite is at `17 passed` and the real database is unchanged.
+Fix the code or the test according to which one is wrong. If the test's expectation was mistaken, change the test and say why; do not weaken an assertion merely to make the suite green. Continue to Section 97 only when the suite is at `17 passed` and the real database is unchanged.
 </details>
 
-### Section 95: Testing client-server interactions
+### Section 97: Testing client-server interactions
 
 <details>
 <summary>
@@ -14399,7 +15179,7 @@ Common failures:
 After the suite passes, the real `database/app.db` should be unchanged. When every route has been exercised through HTTP, the browser tests in the next section can build on this foundation.
 </details>
 
-### Section 96: Driving the browser from Python with Playwright
+### Section 98: Driving the browser from Python with Playwright
 
 <details>
 <summary>
@@ -14605,7 +15385,7 @@ Distinguish two kinds of failure. A **real bug** means the application behaves i
 Finally, confirm the coverage: the HTTP tests already prove routes, form handling, validation, status codes and database changes. The browser tests must prove the rest — HTMX updates, Alpine.js interactions, JavaScript errors and visible layout. Together they cover the application; neither alone is enough.
 </details>
 
-### Section 97: Understanding hosting
+### Section 99: Understanding hosting
 
 <details>
 <summary>
@@ -14711,7 +15491,7 @@ Expected: a response within a few seconds, starting with `HTTP/2 200` or `HTTP/1
 A **successful deployment** answers with the expected status and content, from another network, over HTTPS, with a clean log line. A **server error** either never reaches the app (502/503, no request in the log) or reaches it and fails (500 with a traceback). That distinction tells you whether to fix the platform configuration or the Python code.
 </details>
 
-### Section 98: Preparing for production
+### Section 100: Preparing for production
 
 <details>
 <summary>
@@ -14860,7 +15640,7 @@ app.mount(
 
 The page must refer to `/static/css/app.css`, starting with a slash. A relative `static/...` breaks on nested routes such as `/users/7/edit`. If the stylesheet still 404s, check the mount path and the URL in the layout.
 
-**5. Cookies and sessions.** Keep the `SessionMiddleware` settings from Section 91; the only change is that `https_only=COOKIE_SECURE` now follows the environment. In production, `COOKIE_SECURE=1`; the platform terminates HTTPS and forwards the request to Uvicorn. Do not set `Secure` off to "make login work" on a hosted site; fix the HTTPS route instead.
+**5. Cookies and sessions.** Keep the `SessionMiddleware` settings from Section 93; the only change is that `https_only=COOKIE_SECURE` now follows the environment. In production, `COOKIE_SECURE=1`; the platform terminates HTTPS and forwards the request to Uvicorn. Do not set `Secure` off to "make login work" on a hosted site; fix the HTTPS route instead.
 
 **6. Errors.** Add:
 
@@ -14988,7 +15768,7 @@ Expected: `Secure`, `HttpOnly` and `SameSite=Lax` on the session cookie. Over pl
 Success: startup fails without a secret, the secret appears nowhere in the response, `/boom` is generic in the browser and detailed in the log, and the record survives a restart in the intended directory.
 </details>
 
-### Section 99: Deployment and backups
+### Section 101: Deployment and backups
 
 <details>
 <summary>
@@ -15156,7 +15936,411 @@ Log in with an account that exists in the backup and search for the marker. Expe
 Success: the marker survives both restart and redeploy, the backup passes `integrity_check`, and the restore drill works on a copy with production untouched.
 </details>
 
-### Section 100: Final review and documentation
+### Section 102: Inherit and repair an existing application
+
+<details>
+<summary>
+Explain how to approach an unfamiliar codebase: read its documentation, trace one request from route to database to page, find the tests and reproduce a reported bug before changing anything.
+</summary>
+
+---
+
+Joining an unfamiliar codebase is an exercise in building a map before moving furniture. Six steps keep the work small and evidence-based.
+
+**1. Read the documentation.** Start with the README, then any `docs/` folder, `requirements.txt` or `pyproject.toml`, `.env.example`, `Makefile` and deployment notes. Look for four answers: how to install, how to run, how to test, and how configuration reaches the app. Note anything ambiguous; it is often where a future bug hides.
+
+**2. Run it as documented.** Follow the instructions exactly before adapting them. Confirm the app starts, the homepage loads and you can log in with the documented credentials. If the documented command fails, that is the first finding, not an obstacle to work around.
+
+**3. Trace one request.** Pick one visible page and follow it end to end. Find the route in `app/main.py` or a router module; note the method, path and handler. Read the handler: what form fields or query parameters it accepts, what it calls in the database layer, what it returns. Then open the data function and read the SQL. Finally open the rendering function — an htpy page, component or template — and find the elements that show the data. Write the chain down, for example `GET /users` → `users_page()` → `database.get_users()` → `pages.users_table()`. That one chain reveals the project's conventions for routing, data access, rendering and errors.
+
+**4. Map the neighbourhood.** List the entry point, the route modules, the database module, the page and component modules, the static assets and the tests. Do not read every file; read the ones the traced request touched, then the files they import.
+
+**5. Find and run the tests.** Run the full suite before changing anything and record the baseline. Open `tests/conftest.py` to see the fixtures and temporary database. Read one unit test, one HTTP test and one browser test. The suite shows what the project believes it does and which layer each belief is tested at.
+
+**6. Reproduce the reported bug.** Use the exact steps and the same starting data. Confirm the difference between expected and actual. If you cannot reproduce it, stop and ask for the missing detail: browser, account, record id or environment. If you can, capture it as a failing test before editing code.
+
+A reproduced bug is a fact; a suspected bug is a hypothesis. Change nothing until the reproduction is reliable. Only then form one hypothesis, change one thing and rerun. The debugging loop is the same one used for original code; the new part is the map you built first.
+</details>
+
+<details>
+<summary>
+Provide a small existing dashboard application with one bug (editing a record saves the wrong row) and no regression test.
+Walk through reproducing the bug, tracing it and fixing it.
+</summary>
+
+---
+
+Here is the application as its maintainer left it. Create the `database` folder first.
+
+```bash
+mkdir -p database
+```
+
+`app/database.py`:
+
+```python
+import sqlite3
+
+DATABASE_PATH = "database/dashboard.db"
+
+
+def connect():
+    connection = sqlite3.connect(DATABASE_PATH)
+    connection.row_factory = sqlite3.Row
+    return connection
+
+
+def list_records():
+    connection = connect()
+    try:
+        return connection.execute(
+            "SELECT id, title, status FROM records ORDER BY id"
+        ).fetchall()
+    finally:
+        connection.close()
+
+
+def get_record(record_id):
+    connection = connect()
+    try:
+        return connection.execute(
+            "SELECT id, title, status FROM records WHERE id = ?",
+            (record_id,),
+        ).fetchone()
+    finally:
+        connection.close()
+
+
+def update_record(record_id, title, status):
+    connection = connect()
+    try:
+        connection.execute(
+            "UPDATE records SET title = ?, status = ? WHERE id = ?",
+            (title, status, record_id),
+        )
+        connection.commit()
+    finally:
+        connection.close()
+```
+
+`app/pages.py`:
+
+```python
+from htpy import (
+    body, button, form, h1, head, html, input, link, main,
+    option, script, select, table, tbody, td, th, thead, title, tr,
+)
+
+
+def layout(content):
+    return html(lang="en")[
+        head[
+            title["Dashboard"],
+            link(
+                rel="stylesheet",
+                href="https://cdn.jsdelivr.net/npm/chota@0.9.2/dist/chota.min.css",
+            ),
+            script(src="https://unpkg.com/htmx.org@2.0.4", defer=True),
+        ],
+        body[main(class_="container")[h1["Records"], content]],
+    ]
+
+
+def record_row(record):
+    return tr(id=f"row-{record['id']}")[
+        td[str(record["id"])],
+        td[record["title"]],
+        td[record["status"]],
+        td[
+            button(
+                type="button",
+                **{
+                    "hx-get": f"/records/{record['id']}/edit",
+                    "hx-target": f"#row-{record['id']}",
+                    "hx-swap": "outerHTML",
+                },
+            )["Edit"],
+        ],
+    ]
+
+
+def edit_row(record):
+    return tr(id=f"row-{record['id']}")[
+        td[str(record["id"])],
+        td(colspan="3")[
+            form(
+                **{
+                    "hx-post": f"/records/{record['id']}",
+                    "hx-target": f"#row-{record['id']}",
+                    "hx-swap": "outerHTML",
+                },
+            )[
+                input(
+                    type="text",
+                    name="title",
+                    value=record["title"],
+                    **{"aria-label": "Title"},
+                ),
+                select(name="status", **{"aria-label": "Status"})[
+                    option(
+                        value="open",
+                        selected=record["status"] == "open",
+                    )["open"],
+                    option(
+                        value="done",
+                        selected=record["status"] == "done",
+                    )["done"],
+                ],
+                button(type="submit")["Save"],
+                button(
+                    type="button",
+                    **{
+                        "hx-get": f"/records/{record['id']}/row",
+                        "hx-target": f"#row-{record['id']}",
+                        "hx-swap": "outerHTML",
+                    },
+                )["Cancel"],
+            ],
+        ],
+    ]
+
+
+def dashboard(records):
+    return layout(
+        table(class_="striped")[
+            thead[tr[th["Id"], th["Title"], th["Status"], th[""]]],
+            tbody[[record_row(record) for record in records]],
+        ],
+    )
+```
+
+`app/main.py`:
+
+```python
+from fastapi import FastAPI, Form
+from fastapi.responses import HTMLResponse
+
+from app import database, pages
+
+app = FastAPI()
+
+
+@app.get("/", response_class=HTMLResponse)
+def dashboard():
+    return str(pages.dashboard(database.list_records()))
+
+
+@app.get("/records/{record_id}/edit", response_class=HTMLResponse)
+def edit(record_id: int):
+    return str(pages.edit_row(database.get_record(record_id)))
+
+
+@app.get("/records/{record_id}/row", response_class=HTMLResponse)
+def cancel(record_id: int):
+    return str(pages.record_row(database.get_record(record_id)))
+
+
+@app.post("/records/{record_id}", response_class=HTMLResponse)
+def save(record_id: int, title: str = Form(...), status: str = Form(...)):
+    records = database.list_records()
+    record = next(row for row in records if row["id"] == record_id)
+    position = records.index(record)
+    database.update_record(position, title, status)
+    return str(pages.record_row(database.get_record(record_id)))
+```
+
+`seed.py`:
+
+```python
+import sqlite3
+
+connection = sqlite3.connect("database/dashboard.db")
+connection.executescript("""
+DROP TABLE IF EXISTS records;
+CREATE TABLE records (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    title TEXT NOT NULL,
+    status TEXT NOT NULL
+);
+INSERT INTO records (title, status) VALUES
+    ('Write quarterly report', 'open'),
+    ('Renew domain name', 'done'),
+    ('Review pull request 41', 'open'),
+    ('Book team lunch', 'open');
+""")
+connection.commit()
+connection.close()
+```
+
+The only test covers the list view:
+
+```python
+def test_dashboard_lists_records(client):
+    response = client.get("/")
+    assert response.status_code == 200
+    assert "Write quarterly report" in response.text
+```
+
+Nothing posts an edit and checks which row changed.
+
+**Reproduce.** Run `python seed.py`, start `python -m uvicorn app.main:app --port 8000` and open `/`. Click **Edit** on row 2, **Renew domain name**, change the title to `Renew domain name (done)` and save.
+
+Expected: row 2 changes and row 1 is untouched. Actual: row 2 snaps back to its old title, and row 1 now shows `Renew domain name (done)`. Reload and the wrong write persists. In Network, the request is `POST /records/2` with the right form fields and a 200 response, so the browser sent the correct id.
+
+**Trace.** Follow the request through the code:
+
+- `hx-post="/records/2"` reaches `save(record_id=2, title=..., status=...)`.
+- `list_records()` returns rows with ids 1 to 4.
+- `record` is the row whose id is 2.
+- `records.index(record)` is **1** — its position in the list, not its id.
+- `update_record(1, title, status)` runs `UPDATE records SET ... WHERE id = ?` with `1`.
+
+So the SQL is correct, the route received the correct id, and the value passed between them is wrong. Confirm with SQLite:
+
+```bash
+sqlite3 database/dashboard.db "SELECT id, title, status FROM records ORDER BY id;"
+```
+
+Expected under the bug: id 1 has the edited title; id 2 still has `Renew domain name`. Editing the first row is worse than wrong: its position is 0, which matches no record, so the update silently changes nothing.
+
+**Fix.** Pass the route's id and remove the detour through the list:
+
+```python
+@app.post("/records/{record_id}", response_class=HTMLResponse)
+def save(record_id: int, title: str = Form(...), status: str = Form(...)):
+    database.update_record(record_id, title, status)
+    return str(pages.record_row(database.get_record(record_id)))
+```
+
+Do not change `update_record` to accept a position. Its `WHERE id = ?` is correct; ids identify rows, and positions change whenever the order or filter changes. Rerun the reproduction. Expected: only row 2 changes, and the response shows the new title.
+</details>
+
+<details>
+<summary>
+Show how to verify and document the repair: run the full test suite, add a regression test, update the documentation and write a short change note.
+</summary>
+
+---
+
+**1. Run the suite before touching the test.** From the project root:
+
+```bash
+pytest -q
+```
+
+Expected: every existing test passes, for example `6 passed`. The bug lives in a path the suite never visits, so a green baseline is normal. If something fails, fix the environment or note the pre-existing failure before adding your own test.
+
+**2. Add the regression test.** In `tests/test_dashboard.py`:
+
+```python
+def test_editing_a_record_updates_only_that_record(client, temp_db):
+    temp_db.execute("DELETE FROM records")
+    temp_db.executemany(
+        "INSERT INTO records (id, title, status) VALUES (?, ?, ?)",
+        [
+            (1, "First record", "open"),
+            (2, "Second record", "open"),
+        ],
+    )
+    temp_db.commit()
+
+    response = client.post(
+        "/records/2",
+        data={"title": "Second record (edited)", "status": "done"},
+    )
+    assert response.status_code == 200
+
+    rows = {
+        row["id"]: row
+        for row in temp_db.execute(
+            "SELECT id, title, status FROM records ORDER BY id"
+        )
+    }
+    assert rows[2]["title"] == "Second record (edited)"
+    assert rows[2]["status"] == "done"
+    assert rows[1]["title"] == "First record"
+```
+
+The test creates its own rows and asserts both halves of the rule: the requested record changed, and the neighbouring record did not. The second assertion is what makes it a regression test for this bug; checking only row 2 could pass while another row changed too. If the `temp_db` fixture creates only the users table, add the `records` schema to it or in this test.
+
+**3. Prove that the test catches the bug.** Temporarily put the two faulty lines back in `save` and run only the new test:
+
+```bash
+pytest tests/test_dashboard.py::test_editing_a_record_updates_only_that_record -q
+```
+
+Expected failure:
+
+```text
+>       assert rows[2]["title"] == "Second record (edited)"
+E       AssertionError: assert 'Second record' == 'Second record (edited)'
+```
+
+If the test passes with the bug restored, it is not exercising the path: check the URL, the form field names and that `client` uses the same `temp_db` file.
+
+**4. Restore the fix and run everything.** Expected: the new test passes, then `pytest -q` reports all tests, for example `7 passed`. Record the exact command and count where the project's docs ask for it.
+
+**5. Verify in a browser.** With the server running against the seeded database, add a Playwright test:
+
+```python
+from playwright.sync_api import expect
+
+BASE_URL = "http://127.0.0.1:8000"
+
+
+def test_editing_second_row_changes_only_that_row(page):
+    page.goto(BASE_URL + "/")
+    row = page.locator("#row-2")
+    row.get_by_role("button", name="Edit").click()
+    row.get_by_label("Title").fill("Second record (edited)")
+    row.get_by_label("Status").select_option("done")
+    row.get_by_role("button", name="Save").click()
+
+    expect(page.locator("#row-2")).to_contain_text("Second record (edited)")
+    expect(page.locator("#row-1")).to_contain_text("First record")
+```
+
+Run it with `pytest tests/test_browser.py -q`. Expected: it passes. If it times out, confirm the server is running, the port matches `BASE_URL`, and the database was seeded with ids 1 and 2.
+
+**6. Update the documentation.** Add the behaviour to the project README so the next person does not have to read the route to learn it:
+
+```markdown
+### Editing records
+
+Click **Edit** on a row, change the title or status and click **Save**. The row updates in place and other rows are unchanged. **Cancel** discards the change.
+
+The save route passes the record's database id to `update_record`, so the id in the URL selects the row that changes.
+```
+
+Also record the test command in the setup section if it is missing.
+
+**7. Write the change note.** In `CHANGELOG.md`:
+
+```markdown
+## 2026-12-07
+
+- Fixed record editing: the save route used the record's position in the
+  list instead of its database id, so saving one row changed another. It
+  now passes the route's record id to `update_record`.
+- Added a regression test that edits record 2 and asserts record 1 is
+  unchanged.
+- Documented the editing behaviour and the test command.
+```
+
+Say what a user saw, what caused it, what changed and what now prevents a repeat.
+
+**Common verification failures:**
+
+- **The new test passes with the fix reverted** means it posts to the wrong URL, uses the wrong field names, or reads a different database. Print `response.text` and query `temp_db` directly.
+- **The test errors on `no such table: records`** means the fixture did not create the schema; add it where the temporary database is built.
+- **The browser test cannot find `#row-2`** means the seed data differs or the page failed; check the server terminal and the page source.
+- **The whole suite passes but the browser flow is still wrong** means the tests cover the database or HTTP layer but not the swap; keep the browser test.
+- **The docs describe the old behaviour** means they were not updated with the fix; change them in the same commit.
+
+Success: the regression test fails on the old code and passes on the new, the full suite and the browser test are green, and the README and change note describe the repaired behaviour accurately.
+</details>
+
+### Section 103: Final review and documentation
 
 <details>
 <summary>
@@ -15333,7 +16517,7 @@ uvicorn app.main:app --host 0.0.0.0 --port $PORT
 
 Explain why `0.0.0.0` and `$PORT` are required, and that HTTPS is mandatory for a `Secure` session cookie.
 
-**Backups and restore.** Document the database path, the daily schedule, retention, and where off-site copies live. Use the script from Section 99:
+**Backups and restore.** Document the database path, the daily schedule, retention, and where off-site copies live. Use the script from Section 101:
 
 ```bash
 python scripts/backup.py
@@ -15383,7 +16567,7 @@ Run the acceptance review against a fresh environment: a new virtual environment
 
 **7. SQLite persistence.** Create a marker record, restart the server and reload. Expected: the record still exists with the same id. On a host, redeploy as well. A loss means an ephemeral filesystem or the wrong `DATABASE_PATH`.
 
-**8. Security.** Perform the Section 92 checklist. Expected: an injection string does not alter SQL, a script tag renders as text, a missing or altered CSRF token returns 403, private URLs are refused when signed out, an ordinary user gets 403 on admin actions, and no password or secret appears in the database, page source or logs.
+**8. Security.** Perform the Section 94 checklist. Expected: an injection string does not alter SQL, a script tag renders as text, a missing or altered CSRF token returns 403, private URLs are refused when signed out, an ordinary user gets 403 on admin actions, and no password or secret appears in the database, page source or logs.
 
 **9. Tests.** `pytest -q` with the server stopped. Expected: every unit and database test passes, with no skips. Start the server, then `pytest tests/test_browser.py -q`. Expected: every browser test passes. Re-run the unit suite; expected: the real database unchanged.
 
@@ -15492,7 +16676,7 @@ This is a suggested final structure, not something that must be created at the b
 
 ### The AI tutor's permanent instructions
 
-Use these instructions alongside every one of the 300 prompts.
+Use these instructions alongside every one of the 309 prompts.
 
 #### Teaching behaviour
 
